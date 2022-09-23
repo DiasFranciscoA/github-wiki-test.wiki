@@ -1,8 +1,6 @@
-
-
 # LocalPushNotification_Cancel
 
-  This function will cancel a previously registered notification (using the function [LocalPushNotification_Create](LocalPushNotification_Create.htm)), so the notification will not trigger its callback anymore.
+  This function will cancel a previously registered notification (using the function [LocalPushNotification_Create](#LocalPushNotification_Create)), so the notification will not trigger its callback anymore.
 
 <br>
 
@@ -36,7 +34,7 @@ LocalPushNotification_Create("1 hour", 3600, "Hello", json_stringify(_data));
 LocalPushNotification_Cancel("1 hour");
 
 ```
-  This will create a notification similar to the code sample of the [LocalPushNotification_Create](LocalPushNotification_Create.htm) function and afterwards will cancel the notifications. Meaning the notification will no longer trigger its callback event.
+  This will create a notification similar to the code sample of the [LocalPushNotification_Create](#LocalPushNotification_Create) function and afterwards will cancel the notifications. Meaning the notification will no longer trigger its callback event.
 
 <br><br>
 
@@ -44,8 +42,8 @@ LocalPushNotification_Cancel("1 hour");
 
 # LocalPushNotification_Create
 
-  This function creates a new push notification that will trigger after a given amount of time as passed with a given unique identifier. This unique identification string can be whatever the developer wants and is used to access the notification afterwards (for cancelling it, [LocalPushNotification_Cancel](LocalPushNotification_Cancel.htm)).
-  This function doesn&#39;t return any value but triggers an [Async Push Notification Event](https://manual-en.yoyogames.com/#t=The_Asset_Editors%2FObject_Properties%2FAsync_Events%2FPush_Notifications.htm) callback when the task is completed.
+  This function creates a new push notification that will trigger after a given amount of time as passed with a given unique identifier. This unique identification string can be whatever the developer wants and is used to access the notification afterwards (for cancelling it, [LocalPushNotification_Cancel](#LocalPushNotification_Cancel)).
+  This function doesn&#39;t return any value but triggers an [Async Push Notification Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm) callback when the task is completed.
 
 > **NOTE**
 >
@@ -123,7 +121,7 @@ if (_type == "Local")
 # LocalPushNotification_iOS_Permission_Request
 
   This function requests permission to show notifications to the user; this is required under iOS.
-  This function doesn&#39;t return any value but triggers an [Async Push Notification Event](https://manual-en.yoyogames.com/#t=The_Asset_Editors%2FObject_Properties%2FAsync_Events%2FPush_Notifications.htm) callback when the task is completed.
+  This function doesn&#39;t return any value but triggers an [Async Push Notification Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm) callback when the task is completed.
 
 > **IMPORTANT**
 >
@@ -166,7 +164,7 @@ Asynchronous Push Notification Event
 ```gml
 LocalPushNotification_iOS_Permission_Request();
 ```
-  This will request the user for local push notification permission. This callback will then be handled in the [Async Push Notification Event](https://manual-en.yoyogames.com/#t=The_Asset_Editors%2FObject_Properties%2FAsync_Events%2FPush_Notifications.htm) <b><a href="https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Steam.htm"><b></b></a></b>, as shown below.
+  This will request the user for local push notification permission. This callback will then be handled in the  [Async Push Notification Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm), as shown below.
 
 ```gml
 var _type = async_load[? "type"];
@@ -201,11 +199,11 @@ if (_type == "LocalPushNotification_iOS_Permission_Request")
 # LocalPushNotification_iOS_Permission_Status
 
   This function requests for the permission status. Note that it will not request the user for notification permission, instead it just queries the OS for the current permission status.
-  This function doesn&#39;t return any value but triggers an [Async Push Notification Event](https://manual-en.yoyogames.com/#t=The_Asset_Editors%2FObject_Properties%2FAsync_Events%2FPush_Notifications.htm) callback when the task is completed.
+  This function doesn&#39;t return any value but triggers an [Async Push Notification Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm) callback when the task is completed.
 
 > **NOTE**
 >
-> For requesting permission use [LocalPushNotification_iOS_Permission_Request](LocalPushNotification_iOS_Permission_Request.htm). 
+> For requesting permission use [LocalPushNotification_iOS_Permission_Request](#LocalPushNotification_iOS_Permission_Request). 
 
 <br>
 
@@ -235,7 +233,7 @@ Asynchronous Push Notification Event
 |----|----|----|
 |type|string|The string value <code>&quot;LocalPushNotification_iOS_Permission_Status&quot;</code>|
 |success|bool|Whether or not the task succeeded|
-|value|[PermissionStatus](../Constants/PermissionStatus.htm)|The current notification permission status|
+|value|[PermissionStatus](../Constants#PermissionStatus)|The current notification permission status|
 
 <br>
 
@@ -244,7 +242,7 @@ Asynchronous Push Notification Event
 ```gml
 LocalPushNotification_iOS_Permission_Status();
 ```
-  This will query the OS for the current permission status. This callback will then be handled in the [Async Push Notification Event](https://manual-en.yoyogames.com/#t=The_Asset_Editors%2FObject_Properties%2FAsync_Events%2FPush_Notifications.htm), as shown below.
+  This will query the OS for the current permission status. This callback will then be handled in the [Async Push Notification Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm), as shown below.
 
 ```gml
 var _type = async_load[? "type"];
@@ -269,7 +267,7 @@ if (_type == "LocalPushNotification_iOS_Permission_Status")
     }
 }
 ```
-  In the example we are check the event type against the string constant <code>LocalPushNotification_iOS_Permission_Status</code> and subsequentialy use a switch case on the value to determine what is the current status (see [PermissionStatus](../Constants/PermissionStatus.htm)).
+  In the example we are check the event type against the string constant <code>LocalPushNotification_iOS_Permission_Status</code> and subsequentialy use a switch case on the value to determine what is the current status (see [PermissionStatus](../Constants#PermissionStatus)).
 
 <br><br>
 
