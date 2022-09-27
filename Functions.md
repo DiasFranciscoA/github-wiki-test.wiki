@@ -1,5 +1,6 @@
 <a id="top"></a>
-<a /><p align="right">[Back To Top](#top)</p>
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)
 
 # LocalPushNotification_Cancel
 
@@ -37,13 +38,14 @@ LocalPushNotification_Create("1 hour", 3600, "Hello", json_stringify(_data));
 LocalPushNotification_Cancel("1 hour");
 
 ```
-  This will create a notification similar to the code sample of the [LocalPushNotification_Create](#LocalPushNotification_Create) function and afterwards will cancel the notifications. Meaning the notification will no longer trigger its callback event.
+  This will create a notification similar to the code sample of the [LocalPushNotification_Create](#LocalPushNotification_Create) function and afterwards will cancel the notifications. Meaning the notification will no longer trigger its callback event.
 
 <br><br>
 
 ---
 
-<a /><p align="right">[Back To Top](#top)</p>
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)
 
 # LocalPushNotification_Create
 
@@ -88,7 +90,7 @@ Asynchronous Push Notification Event
 
 |Key|Type|Description|
 |----|----|----|
-|type|string|The string value `"Local"`|
+|type|string|The string value `"Local"`|
 |id|string|The notification’s unique identification string|
 |title|string|The notification’s title shown in the OS|
 |message|string|The notification’s body shown in the OS|
@@ -102,18 +104,18 @@ Asynchronous Push Notification Event
 var _data = { name: "John", age: 12 };
 LocalPushNotification_Create("5 seconds", 5, "Hello", json_stringify(_data));
 ```
-  This will create a notification with a delay of five seconds and will add some data to it (the data is a struct converted to string format using [json_stringify](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_stringify.htm)). This notification will then be handled in the [Async Push Notification Event](https://manual-en.yoyogames.com/#t=The_Asset_Editors%2FObject_Properties%2FAsync_Events%2FPush_Notifications.htm), as shown below.
+  This will create a notification with a delay of five seconds and will add some data to it (the data is a struct converted to string format using [json_stringify](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_stringify.htm)). This notification will then be handled in the [Async Push Notification Event](https://manual-en.yoyogames.com/#t=The_Asset_Editors%2FObject_Properties%2FAsync_Events%2FPush_Notifications.htm), as shown below.
 
 ```gml
 var _type = async_load[? "type"];
 if (_type == "Local")
 {
-    var _title = async_load[? "title"];
-    var _message = async_load[? "message"];
+    var _title = async_load[? "title"];
+    var _message = async_load[? "message"];
 
-    var _dataJson = async_load[? "data"];
-    var _data = json_parse(_dataJson);
-    show_debug_message(_data);
+    var _dataJson = async_load[? "data"];
+    var _data = json_parse(_dataJson);
+    show_debug_message(_data);
 }
 
 ```
@@ -123,7 +125,8 @@ if (_type == "Local")
 
 ---
 
-<a /><p align="right">[Back To Top](#top)</p>
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)
 
 # LocalPushNotification_iOS_Permission_Request
 
@@ -160,7 +163,7 @@ Asynchronous Push Notification Event
 
 |Key|Type|Description|
 |----|----|----|
-|type|string|The string value `"LocalPushNotification_iOS_Permission_Request"`|
+|type|string|The string value `"LocalPushNotification_iOS_Permission_Request"`|
 |success|real|Whether or not the task succeeded|
 |value|real|Whether or not the permission has been granted|
 
@@ -171,39 +174,40 @@ Asynchronous Push Notification Event
 ```gml
 LocalPushNotification_iOS_Permission_Request();
 ```
-  This will request the user for local push notification permission. This callback will then be handled in the  [Async Push Notification Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm), as shown below.
+  This will request the user for local push notification permission. This callback will then be handled in the  [Async Push Notification Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm), as shown below.
 
 ```gml
 var _type = async_load[? "type"];
 if (_type == "LocalPushNotification_iOS_Permission_Request")
 {
-    if (!async_load[?"success"])
-    {
-        // There was a problem while requesting for permission.
-        show_debug_message("Something went wrong");
-        return;
-    }
+    if (!async_load[?"success"])
+    {
+        // There was a problem while requesting for permission.
+        show_debug_message("Something went wrong");
+        return;
+    }
 
-    if(async_load[?"value"])
-    {
-        // At this point we know we have been authorized to deliver notifications to the user.
-        global.have_permission = true;
-    }
-    else
-    {
-        // At this point we know we have been denided to deliver notifications to the user.
-        global.have_permission = false;
-    }
+    if(async_load[?"value"])
+    {
+        // At this point we know we have been authorized to deliver notifications to the user.
+        global.have_permission = true;
+    }
+    else
+    {
+        // At this point we know we have been denided to deliver notifications to the user.
+        global.have_permission = false;
+    }
 }
 
 ```
-  In the example above we check if the request was successful providing a debug message if not and we check if the permissionwas given or denied. 
+  In the example above we check if the request was successful providing a debug message if not and we check if the permissionwas given or denied. 
 
 <br><br>
 
 ---
 
-<a /><p align="right">[Back To Top](#top)</p>
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)
 
 # LocalPushNotification_iOS_Permission_Status
 
@@ -240,7 +244,7 @@ Asynchronous Push Notification Event
 
 |Key|Type|Description|
 |----|----|----|
-|type|string|The string value `"LocalPushNotification_iOS_Permission_Status"`|
+|type|string|The string value `"LocalPushNotification_iOS_Permission_Status"`|
 |success|bool|Whether or not the task succeeded|
 |value|[PermissionStatus](../Constants#PermissionStatus)|The current notification permission status|
 
@@ -251,32 +255,32 @@ Asynchronous Push Notification Event
 ```gml
 LocalPushNotification_iOS_Permission_Status();
 ```
-  This will query the OS for the current permission status. This callback will then be handled in the [Async Push Notification Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm), as shown below.
+  This will query the OS for the current permission status. This callback will then be handled in the [Async Push Notification Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm), as shown below.
 
 ```gml
 var _type = async_load[? "type"];
 if (_type == "LocalPushNotification_iOS_Permission_Status")
 {
-    iOS_permission_status =  async_load[? "value"];
-    switch(iOS_permission_status)
-    {
-        case LocalPushNotification_iOS_Permission_Status_Authorized:
-            // At this point we know we have been authorized to deliver notifications to the user.
-            break;
+    iOS_permission_status =  async_load[? "value"];
+    switch(iOS_permission_status)
+    {
+        case LocalPushNotification_iOS_Permission_Status_Authorized:
+            // At this point we know we have been authorized to deliver notifications to the user.
+            break;
 
-        case LocalPushNotification_iOS_Permission_Status_Denied:
-            // At this point we know we have been denided to deliver notifications to the user.
-            break;
+        case LocalPushNotification_iOS_Permission_Status_Denied:
+            // At this point we know we have been denided to deliver notifications to the user.
+            break;
 
-        case LocalPushNotification_iOS_Permission_Status_NotDetermined:
-            // At this point we know we haven't requested for permissions just yet
-            // We use this logic to request for the permission.
-            LocalPushNotification_iOS_Permission_Request();
-            break;
-    }
+        case LocalPushNotification_iOS_Permission_Status_NotDetermined:
+            // At this point we know we haven't requested for permissions just yet
+            // We use this logic to request for the permission.
+            LocalPushNotification_iOS_Permission_Request();
+            break;
+    }
 }
 ```
-  In the example we are check the event type against the string constant `LocalPushNotification_iOS_Permission_Status` and subsequentialy use a switch case on the value to determine what is the current status (see [PermissionStatus](../Constants#PermissionStatus)).
+  In the example we are check the event type against the string constant `LocalPushNotification_iOS_Permission_Status` and subsequentialy use a switch case on the value to determine what is the current status (see [PermissionStatus](../Constants#PermissionStatus)).
 
 <br><br>
 
