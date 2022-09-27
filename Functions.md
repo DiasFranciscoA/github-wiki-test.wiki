@@ -1,4 +1,5 @@
-<a id="top"/><p align="right">[Back To Top](#top)</p>
+<a id="top"></a>
+<a /><p align="right">[Back To Top](#top)</p>
 
 # LocalPushNotification_Cancel
 
@@ -6,7 +7,7 @@
 
 <br>
 
-#### Syntax:
+**Syntax:**
 
 ```gml
 LocalPushNotification_Cancel(uid);
@@ -18,7 +19,7 @@ LocalPushNotification_Cancel(uid);
 
 <br>
 
-#### Returns:
+**Returns:**
 
 ```gml
 N/A
@@ -26,7 +27,7 @@ N/A
 
 <br>
 
-#### Example:
+**Example:**
 
 ```gml
 var _data = { name: "John", age: 12 };
@@ -42,7 +43,7 @@ LocalPushNotification_Cancel("1 hour");
 
 ---
 
-<a/><p align="right">[Back To Top](#top)</p>
+<a /><p align="right">[Back To Top](#top)</p>
 
 # LocalPushNotification_Create
 
@@ -55,7 +56,7 @@ LocalPushNotification_Cancel("1 hour");
 
 <br>
 
-#### Syntax:
+**Syntax:**
 
 ```gml
 LocalPushNotification_Create(uid, seconds, title, message, data);
@@ -71,7 +72,7 @@ LocalPushNotification_Create(uid, seconds, title, message, data);
 
 <br>
 
-#### Returns:
+**Returns:**
 
 ```gml
 N/A
@@ -79,7 +80,7 @@ N/A
 
 <br>
 
-#### Triggers:
+**Triggers:**
 
 ```gml
 Asynchronous Push Notification Event
@@ -95,7 +96,7 @@ Asynchronous Push Notification Event
 
 <br>
 
-#### Example:
+**Example:**
 
 ```gml
 var _data = { name: "John", age: 12 };
@@ -122,7 +123,7 @@ if (_type == "Local")
 
 ---
 
-<a/><p align="right">[Back To Top](#top)</p>
+<a /><p align="right">[Back To Top](#top)</p>
 
 # LocalPushNotification_iOS_Permission_Request
 
@@ -135,7 +136,7 @@ if (_type == "Local")
 
 <br>
 
-#### Syntax:
+**Syntax:**
 
 ```gml
 LocalPushNotification_iOS_Permission_Request();
@@ -143,7 +144,7 @@ LocalPushNotification_iOS_Permission_Request();
 
 <br>
 
-#### Returns:
+**Returns:**
 
 ```gml
 N/A
@@ -151,7 +152,7 @@ N/A
 
 <br>
 
-#### Triggers:
+**Triggers:**
 
 ```gml
 Asynchronous Push Notification Event
@@ -165,7 +166,7 @@ Asynchronous Push Notification Event
 
 <br>
 
-#### Example:
+**Example:**
 
 ```gml
 LocalPushNotification_iOS_Permission_Request();
@@ -202,7 +203,7 @@ if (_type == "LocalPushNotification_iOS_Permission_Request")
 
 ---
 
-<a/><p align="right">[Back To Top](#top)</p>
+<a /><p align="right">[Back To Top](#top)</p>
 
 # LocalPushNotification_iOS_Permission_Status
 
@@ -215,7 +216,7 @@ if (_type == "LocalPushNotification_iOS_Permission_Request")
 
 <br>
 
-#### Syntax:
+**Syntax:**
 
 ```gml
 LocalPushNotification_iOS_Permission_Status();
@@ -223,7 +224,7 @@ LocalPushNotification_iOS_Permission_Status();
 
 <br>
 
-#### Returns:
+**Returns:**
 
 ```gml
 N/A
@@ -231,7 +232,7 @@ N/A
 
 <br>
 
-#### Triggers:
+**Triggers:**
 
 ```gml
 Asynchronous Push Notification Event
@@ -245,7 +246,7 @@ Asynchronous Push Notification Event
 
 <br>
 
-#### Example:
+**Example:**
 
 ```gml
 LocalPushNotification_iOS_Permission_Status();
