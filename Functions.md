@@ -1,3 +1,5 @@
+<a id="top"/><p align="right">[Back To Top](#top)</p>
+
 # LocalPushNotification_Cancel
 
   This function will cancel a previously registered notification (using the function [LocalPushNotification_Create](#LocalPushNotification_Create)), so the notification will not trigger its callback anymore.
@@ -39,6 +41,8 @@ LocalPushNotification_Cancel("1 hour");
 <br><br>
 
 ---
+
+<a/><p align="right">[Back To Top](#top)</p>
 
 # LocalPushNotification_Create
 
@@ -118,6 +122,8 @@ if (_type == "Local")
 
 ---
 
+<a/><p align="right">[Back To Top](#top)</p>
+
 # LocalPushNotification_iOS_Permission_Request
 
   This function requests permission to show notifications to the user; this is required under iOS.
@@ -195,6 +201,8 @@ if (_type == "LocalPushNotification_iOS_Permission_Request")
 <br><br>
 
 ---
+
+<a/><p align="right">[Back To Top](#top)</p>
 
 # LocalPushNotification_iOS_Permission_Status
 
