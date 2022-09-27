@@ -12,11 +12,11 @@
 
 * [LocalPushNotification_Create](../wiki/Functions#LocalPushNotification_Create)
 
-> This function replaces **`push_local_notification` **and now accepts a user generated **uid** that will refer to the created notification.
+> This function replaces **`push_local_notification`** and now accepts a user generated **uid** that will refer to the created notification.
 
 * [LocalPushNotification_Cancel](../wiki/Functions#LocalPushNotification_Cancel)
 
-> This function replaces **`push_cancel_local_notification` **and requires the uid used during the creation of the notifications.
+> This function replaces **`push_cancel_local_notification`** and requires the uid used during the creation of the notifications.
 
 ## New Functions
 
