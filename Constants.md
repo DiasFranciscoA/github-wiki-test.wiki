@@ -4,7 +4,7 @@
 
 # Permission Status
 
-  These constants specify the status of the local notifications permission and are returned by the callback event of the function [LocalPushNotification_iOS_Permission_Status](/wiki/Functions#LocalPushNotification_iOS_Permission_Status).
+  These constants specify the status of the local notifications permission and are returned by the callback event of the function [LocalPushNotification_iOS_Permission_Status](../wiki/Functions#LocalPushNotification_iOS_Permission_Status).
 
 |Leaderboard Display Type Constant|Description|
 |----|----|

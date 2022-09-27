@@ -246,7 +246,7 @@ Asynchronous Push Notification Event
 |----|----|----|
 |type|string|The string value `"LocalPushNotification_iOS_Permission_Status"`|
 |success|bool|Whether or not the task succeeded|
-|value|[PermissionStatus](/wiki/Constants#PermissionStatus)|The current notification permission status|
+|value|[PermissionStatus](../wiki/Constants#PermissionStatus)|The current notification permission status|
 
 <br>
 
@@ -280,7 +280,7 @@ if (_type == "LocalPushNotification_iOS_Permission_Status")
     }
 }
 ```
-  In the example we are check the event type against the string constant `LocalPushNotification_iOS_Permission_Status` and subsequentialy use a switch case on the value to determine what is the current status (see [PermissionStatus](/wiki/Constants#PermissionStatus)).
+  In the example we are check the event type against the string constant `LocalPushNotification_iOS_Permission_Status` and subsequentialy use a switch case on the value to determine what is the current status (see [PermissionStatus](../wiki/Constants#PermissionStatus)).
 
 <br><br>
 
