@@ -82,7 +82,7 @@
 
 > **:warning: IMPORTANT**
 >
->  You must call [steam_inventory_result_destroy](https://yal.cc/r/17/steamworks-gml/#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
+>  You must call [steam_inventory_result_destroy](#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -437,7 +437,7 @@ steam_inventory_start_purchase()
 
 > **:warning: IMPORTANT**
 >
-> You must call [steam_inventory_result_destroy](https://yal.cc/r/17/steamworks-gml/#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
+> You must call [steam_inventory_result_destroy](#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -502,7 +502,7 @@ steam_inventory_add_promo_item(item)
 
 > **:warning: IMPORTANT**
 >
-> You must call [steam_inventory_result_destroy](https://yal.cc/r/17/steamworks-gml/#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
+> You must call [steam_inventory_result_destroy](#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -567,7 +567,7 @@ steam_inventory_add_promo_items([item1,item2,item3])
 
 > **:warning: IMPORTANT**
 >
->  You must call [steam_inventory_result_destroy](https://yal.cc/r/17/steamworks-gml/#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
+>  You must call [steam_inventory_result_destroy](#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -672,7 +672,7 @@ handle = undefined;
 
 > **:warning: IMPORTANT**
 >
->  You must call [steam_inventory_result_destroy](https://yal.cc/r/17/steamworks-gml/#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
+>  You must call [steam_inventory_result_destroy](#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -743,7 +743,7 @@ steam_inventory_generate_items(arrayCreate)
 
 > **:warning: IMPORTANT**
 >
->  You must call [steam_inventory_result_destroy](https://yal.cc/r/17/steamworks-gml/#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
+>  You must call [steam_inventory_result_destroy](#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -844,7 +844,7 @@ handle = undefined;
 
 > **:warning: IMPORTANT**
 >
->  You must call [steam_inventory_result_destroy](https://yal.cc/r/17/steamworks-gml/#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
+>  You must call [steam_inventory_result_destroy](#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -908,7 +908,7 @@ handle = steam_inventory_get_items_by_id([item1, item2])
 
 > **:warning: IMPORTANT**
 >
->  You must call [steam_inventory_result_destroy](https://yal.cc/r/17/steamworks-gml/#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
+>  You must call [steam_inventory_result_destroy](#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -989,7 +989,7 @@ steam_inventory_submit_update_properties(handle)
 
 > **:warning: IMPORTANT**
 >
->  You must call [steam_inventory_result_destroy](https://yal.cc/r/17/steamworks-gml/#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
+>  You must call [steam_inventory_result_destroy](#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -1065,7 +1065,7 @@ handle = steam_inventory_transfer_item_quantity(global.apple, 2, global.oranges)
 
 > **:warning: IMPORTANT**
 >
->  You must call [steam_inventory_result_destroy](https://yal.cc/r/17/steamworks-gml/#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
+>  You must call [steam_inventory_result_destroy](#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -1836,7 +1836,7 @@ steam_inventory_submit_update_properties(handle)
 
 > **:warning: IMPORTANT**
 >
->  You must call [steam_inventory_result_destroy](https://yal.cc/r/17/steamworks-gml/#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
+>  You must call [steam_inventory_result_destroy](#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
