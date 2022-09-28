@@ -25,14 +25,14 @@
 
   The following data types are used by the leaderboard functions:
 
-* [LeaderboardEntry](DataTypes#LeaderboardEntry)
+* [LeaderboardEntry](#Leaderboard-Entry)
 
 ## Constants
 
   The following constants are used by the leaderboard functions:
 
-* [LeaderboardDisplayType](Constants#LeaderboardDisplayType)
-* [LeaderboardSortOrder](Constants#LeaderboardSortOrder)
+* [LeaderboardDisplayType](#Leaderboard-Display-Type)
+* [LeaderboardSortOrder](#Leaderboard-Sort-Order)
 
   <!-- KEYWORDS
 Steam Leaderboards
