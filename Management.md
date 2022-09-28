@@ -34,6 +34,47 @@ N/A
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
+# steam_update
+
+  This function updates the steam APIs.
+
+> **:warning: IMPORTANT**
+>
+> This function is required to be called in order for the Steamworks extension to work. We recommend you place this function in a persistent controller object that calls it inside its <span style="font-weight:bold;">Step Event.
+
+<br>
+
+**Syntax:**
+
+```gml
+steam_update();
+```
+
+<br>
+
+**Returns:**
+
+```gml
+N/A
+```
+
+<br>
+
+**Example:**
+
+```gml
+steam_update();
+```
+  The above code will update the steam APIs.
+
+
+<br><br>
+
+---
+
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
 # steam_shutdown
 
   This function shuts down the Steamworks API, releases pointers and frees memory.
@@ -76,47 +117,6 @@ if (global.is_game_restarting == false) {
 global.is_game_restarting = false;
 ```
   First we check if the game is not restarting and in that case we know we are actually ending so we call the `steam_shutdown` method.
-
-
-<br><br>
-
----
-
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-# steam_update
-
-  This function updates the steam APIs.
-
-> **:warning: IMPORTANT**
->
-> This function is required to be called in order for the Steamworks extension to work. We recommend you place this function in a persistent controller object that calls it inside its <span style="font-weight:bold;">Step Event.
-
-<br>
-
-**Syntax:**
-
-```gml
-steam_update();
-```
-
-<br>
-
-**Returns:**
-
-```gml
-N/A
-```
-
-<br>
-
-**Example:**
-
-```gml
-steam_update();
-```
-  The above code will update the steam APIs.
 
 
 <br><br>

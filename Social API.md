@@ -44,6 +44,60 @@ api_functions
 
 # steam_set_rich_presence
 
+  Sets a Rich Presence key/value for the current user that is automatically shared to all friends playing the same game.
+
+<br>
+
+**Syntax:**
+
+```gml
+steam_set_rich_presence(key, value);
+```
+
+|Argument|Type|Description|
+|----|----|----|
+|key|string|The rich presence 'key' to set|
+|value|string|The rich presence 'value' to associate|
+
+<br>
+
+**Returns:**
+
+```gml
+N/A
+```
+
+<br>
+
+**Example:**
+
+```gml
+steam_set_rich_presence("game", "MyAwesomeGame");
+steam_set_rich_presence("level", "Last");
+steam_set_rich_presence("Mood","Happy");
+
+steam_clear_rich_presence();
+
+```
+  The code sample above uses sets a couple values for the local user rich presence and after that clears this values (using a call to the [steam_clear_rich_presence](#steam_clear_rich_presence) function) meaning those will no longer show.
+
+  <!-- KEYWORDS
+steam_stats_ready
+-->
+  <!-- TAGS
+steam_stats_ready
+-->
+
+<br><br>
+
+---
+  <!--<div class="body-scroll" style="top: 150px;">-->
+
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+# steam_set_rich_presence
+
   Clears all of the current user&#39;s Rich Presence key/values.
 
 <br>
@@ -75,6 +129,55 @@ steam_clear_rich_presence();
 
 ```
   The code sample above uses [steam_set_rich_presence](#steam_set_rich_presence) to set a couple values for the local user rich presence and after that clears this values meaning those will no longer show.
+
+  <!-- KEYWORDS
+steam_stats_ready
+-->
+  <!-- TAGS
+steam_stats_ready
+-->
+
+<br><br>
+
+---
+  <!--<div class="body-scroll" style="top: 150px;">-->
+
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+# steam_user_set_played_with
+
+  Adds the given user to the &quot;recently played with&quot; list (accessed via &quot;Players&quot; - &quot;Recent games&quot;) menu in Steam overlay.
+  This is usually something to do on session start for all remote users.
+
+<br>
+
+**Syntax:**
+
+```gml
+steam_user_set_played_with(user_id);
+```
+
+|Argument|Type|Description|
+|----|----|----|
+|user_id|int64|Other player user id|
+
+<br>
+
+**Returns:**
+
+```gml
+Bool
+```
+
+<br>
+
+**Example:**
+
+```gml
+steam_user_set_played_with(anyFriendUserID)
+```
+  This code will add the specified user id to the &quot;recently played with&quot; list, of the local user.
 
   <!-- KEYWORDS
 steam_stats_ready
@@ -275,39 +378,34 @@ steam_stats_ready
 <br><br>
 
 ---
+  <!--<div class="body-scroll" style="top: 150px;">-->
 
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# steam_image_get_bgra
+# steam_image_get_size
 
-  Grabs BGRA data of the specified Steam image ID into a GameMaker buffer.
-  Returns whether successful.
-
-> **:information_source: NOTE**
->
-> The buffer should be appropriately sized in accordance with [steam_image_get_size](https://yal.cc/r/17/steamworks-gml/#steam_image_get_size) (width * height * 4).
+  Fetches dimensions for the said Steam image ID.
+  If the call succeeds, the return value is a two-element array containing width and height in pixels.
 
 <br>
 
 **Syntax:**
 
 ```gml
-steam_image_get_bgra(steam_image_id, buffer, size);
+steam_image_get_size(steam_image_id);
 ```
 
 |Argument|Type|Description|
 |----|----|----|
-|steam_image_id|int64|The steam image identifier|
-|buffer|buffer ID|The buffer where data will be written|
-|size|real|The size of the buffer supplied|
+|steam_image_id|int64|steam identifier of the image|
 
 <br>
 
 **Returns:**
 
 ```gml
-Boolean
+array
 ```
 
 <br>
@@ -316,34 +414,26 @@ Boolean
 
 ```gml
 var l_img = steam_get_user_avatar(steam_get_user_steam_id(), steam_user_avatar_size_large);
-
-// Check if avatar is ready
-if (l_img > 0)
-{
-    var l_dims = steam_image_get_size(l_img);
-    var buff_size = l_dims[0] * l_dims[1] * 4
-
-    var l_cols = buffer_create(buff_size, buffer_fixed, 1);
-
-    l_ok = steam_image_get_bgra(l_img, l_cols, buff_size);
-
-    if(!l_ok)
-    {
-        buffer_delete(l_cols);
-    }
-
-    var l_surf = surface_create(l_dims[0], l_dims[1]);
-    buffer_set_surface(l_cols, l_surf, 0);
-
-    l_sprite = sprite_create_from_surface(l_surf, 0, 0, l_dims[0], l_dims[1], false, false, 0, 0);
-
-    surface_free(l_surf);
-    buffer_delete(l_cols);
-}
-
+var l_dims = steam_image_get_size(l_img);
+var buff_size = l_dims[0] * l_dims[1] * 4
+var l_cols = buffer_create(buff_size, buffer_fixed, 1);
+l_ok = steam_image_get_rgba(l_img, l_cols, buff_size);
+if(!l_ok)
+    exit
+var l_surf = surface_create(l_dims[0], l_dims[1]);
+buffer_set_surface(l_cols, l_surf, 0);
+l_sprite = sprite_create_from_surface(l_surf, 0, 0, l_dims[0], l_dims[1], false, false, 0, 0);
+surface_free(l_surf);
+buffer_delete(l_cols);
 ```
-  In the code above we query for the current user&#39;s ([steam_get_user_steam_id](../wiki/General#steam_get_user_steam_id)) avatar data and place it inside a buffer (with the BGRA color format).
-  For a more extensive example refer to the [steam_get_user_avatar](#steam_get_user_avatar) function.
+  The above code will show a code example.
+
+  <!-- KEYWORDS
+steam_stats_ready
+-->
+  <!-- TAGS
+steam_stats_ready
+-->
 
 
 <br><br>
@@ -430,34 +520,39 @@ steam_stats_ready
 <br><br>
 
 ---
-  <!--<div class="body-scroll" style="top: 150px;">-->
 
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# steam_image_get_size
+# steam_image_get_bgra
 
-  Fetches dimensions for the said Steam image ID.
-  If the call succeeds, the return value is a two-element array containing width and height in pixels.
+  Grabs BGRA data of the specified Steam image ID into a GameMaker buffer.
+  Returns whether successful.
+
+> **:information_source: NOTE**
+>
+> The buffer should be appropriately sized in accordance with [steam_image_get_size](https://yal.cc/r/17/steamworks-gml/#steam_image_get_size) (width * height * 4).
 
 <br>
 
 **Syntax:**
 
 ```gml
-steam_image_get_size(steam_image_id);
+steam_image_get_bgra(steam_image_id, buffer, size);
 ```
 
 |Argument|Type|Description|
 |----|----|----|
-|steam_image_id|int64|steam identifier of the image|
+|steam_image_id|int64|The steam image identifier|
+|buffer|buffer ID|The buffer where data will be written|
+|size|real|The size of the buffer supplied|
 
 <br>
 
 **Returns:**
 
 ```gml
-array
+Boolean
 ```
 
 <br>
@@ -466,130 +561,35 @@ array
 
 ```gml
 var l_img = steam_get_user_avatar(steam_get_user_steam_id(), steam_user_avatar_size_large);
-var l_dims = steam_image_get_size(l_img);
-var buff_size = l_dims[0] * l_dims[1] * 4
-var l_cols = buffer_create(buff_size, buffer_fixed, 1);
-l_ok = steam_image_get_rgba(l_img, l_cols, buff_size);
-if(!l_ok)
-    exit
-var l_surf = surface_create(l_dims[0], l_dims[1]);
-buffer_set_surface(l_cols, l_surf, 0);
-l_sprite = sprite_create_from_surface(l_surf, 0, 0, l_dims[0], l_dims[1], false, false, 0, 0);
-surface_free(l_surf);
-buffer_delete(l_cols);
-```
-  The above code will show a code example.
 
-  <!-- KEYWORDS
-steam_stats_ready
--->
-  <!-- TAGS
-steam_stats_ready
--->
+// Check if avatar is ready
+if (l_img > 0)
+{
+    var l_dims = steam_image_get_size(l_img);
+    var buff_size = l_dims[0] * l_dims[1] * 4
 
+    var l_cols = buffer_create(buff_size, buffer_fixed, 1);
 
-<br><br>
+    l_ok = steam_image_get_bgra(l_img, l_cols, buff_size);
 
----
-  <!--<div class="body-scroll" style="top: 150px;">-->
+    if(!l_ok)
+    {
+        buffer_delete(l_cols);
+    }
 
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
+    var l_surf = surface_create(l_dims[0], l_dims[1]);
+    buffer_set_surface(l_cols, l_surf, 0);
 
-# steam_set_rich_presence
+    l_sprite = sprite_create_from_surface(l_surf, 0, 0, l_dims[0], l_dims[1], false, false, 0, 0);
 
-  Sets a Rich Presence key/value for the current user that is automatically shared to all friends playing the same game.
-
-<br>
-
-**Syntax:**
-
-```gml
-steam_set_rich_presence(key, value);
-```
-
-|Argument|Type|Description|
-|----|----|----|
-|key|string|The rich presence 'key' to set|
-|value|string|The rich presence 'value' to associate|
-
-<br>
-
-**Returns:**
-
-```gml
-N/A
-```
-
-<br>
-
-**Example:**
-
-```gml
-steam_set_rich_presence("game", "MyAwesomeGame");
-steam_set_rich_presence("level", "Last");
-steam_set_rich_presence("Mood","Happy");
-
-steam_clear_rich_presence();
+    surface_free(l_surf);
+    buffer_delete(l_cols);
+}
 
 ```
-  The code sample above uses sets a couple values for the local user rich presence and after that clears this values (using a call to the [steam_clear_rich_presence](#steam_clear_rich_presence) function) meaning those will no longer show.
+  In the code above we query for the current user&#39;s ([steam_get_user_steam_id](../wiki/General#steam_get_user_steam_id)) avatar data and place it inside a buffer (with the BGRA color format).
+  For a more extensive example refer to the [steam_get_user_avatar](#steam_get_user_avatar) function.
 
-  <!-- KEYWORDS
-steam_stats_ready
--->
-  <!-- TAGS
-steam_stats_ready
--->
-
-<br><br>
-
----
-  <!--<div class="body-scroll" style="top: 150px;">-->
-
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-# steam_user_set_played_with
-
-  Adds the given user to the &quot;recently played with&quot; list (accessed via &quot;Players&quot; - &quot;Recent games&quot;) menu in Steam overlay.
-  This is usually something to do on session start for all remote users.
-
-<br>
-
-**Syntax:**
-
-```gml
-steam_user_set_played_with(user_id);
-```
-
-|Argument|Type|Description|
-|----|----|----|
-|user_id|int64|Other player user id|
-
-<br>
-
-**Returns:**
-
-```gml
-Bool
-```
-
-<br>
-
-**Example:**
-
-```gml
-steam_user_set_played_with(anyFriendUserID)
-```
-  This code will add the specified user id to the &quot;recently played with&quot; list, of the local user.
-
-  <!-- KEYWORDS
-steam_stats_ready
--->
-  <!-- TAGS
-steam_stats_ready
--->
 
 <br><br>
 

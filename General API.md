@@ -36,16 +36,16 @@ api_functions
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# steam_available_languages
+# steam_initialised
 
-  This function can be used to retrieve a list of all available languages for Steam. The returned value is simply a comma-separated list of languages.
+  When using the Steam API, this function can be called to check that the Steam client API has been initialised correctly before any doing any further calls to Steam specific functions in your game.
 
 <br>
 
 **Syntax:**
 
 ```gml
-steam_available_languages();
+steam_initialised();
 ```
 
 <br>
@@ -53,7 +53,7 @@ steam_available_languages();
 **Returns:**
 
 ```gml
-String
+Bool
 ```
 
 <br>
@@ -61,15 +61,22 @@ String
 **Example:**
 
 ```gml
-language = steam_available_languages();
+global.steam_api = false;
+if (steam_initialised())
+{
+    if (steam_stats_ready() && steam_is_overlay_enabled())
+    {
+        global.steam_api = true;
+    }
+}
 ```
-  The above gets the available languages for Steam as a string and stores it in a variable.
+  The above code will set a global variable to <tt>true</tt> if the Steam client API is correctly initialised, along with the Steam statistics and overlay functionality, or it will set the variable to <tt>false</tt> otherwise.
 
   <!-- KEYWORDS
-steam_available_languages
+steam_initialised
 -->
   <!-- TAGS
-steam_available_languages
+steam_initialised
 -->
 
 <br><br>
@@ -80,16 +87,16 @@ steam_available_languages
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# steam_current_game_language
+# steam_stats_ready
 
-  This function is used retrieve the current language that Steam is using (as a string), for example &quot;english&quot;.
+  When using the Steam API, this function can be called to check that the Steam client API has correctly initialised the statistics for your game.
 
 <br>
 
 **Syntax:**
 
 ```gml
-steam_current_game_language();
+steam_stats_ready();
 ```
 
 <br>
@@ -97,7 +104,7 @@ steam_current_game_language();
 **Returns:**
 
 ```gml
-String
+Bool
 ```
 
 <br>
@@ -105,17 +112,23 @@ String
 **Example:**
 
 ```gml
-language = steam_current_game_language();
+global.steam_api = false;
+if steam_initialised()
+{
+    if steam_stats_ready() && steam_is_overlay_enabled()
+    {
+        global.steam_api = true;
+    }
+}
 ```
-  The above code gets the language used for the current game.
+  The above code will set a global variable to <tt>true</tt> if the Steam client API is correctly initialised, along with the Steam statistics and overlay functionality, or it will set the variable to <tt>false</tt> otherwise.
 
   <!-- KEYWORDS
-steam_current_game_language
+steam_stats_ready
 -->
   <!-- TAGS
-steam_current_game_language
+steam_stats_ready
 -->
-
 
 <br><br>
 
@@ -170,6 +183,98 @@ steam_get_app_id
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
+# steam_get_user_account_id
+
+  This function is used retrieve the unique User ID that Steam assigns to each user, which is required for using some of the [User Generated Content](../wiki/UGC#UGC) functions.
+
+<br>
+
+**Syntax:**
+
+```gml
+steam_get_user_account_id();
+```
+
+<br>
+
+**Returns:**
+
+```gml
+Real
+```
+
+<br>
+
+**Example:**
+
+```gml
+global.user_id = steam_get_user_account_id();
+```
+  The above code gets the unique user ID for the person who owns the game and stores it in a global variable.
+
+  <!-- KEYWORDS
+steam_get_user_account_id
+-->
+  <!-- TAGS
+steam_get_user_account_id
+-->
+
+
+<br><br>
+
+---
+  <!--<div class="body-scroll" style="top: 150px;">-->
+
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+# steam_get_user_steam_id
+
+  You can use this function to return the unique Steam user id of the user currently logged into the Steam client. If you need to get the user&#39;s on screen user name you should refer to the function [steam_get_persona_name](#steam_get_persona_name).
+
+<br>
+
+**Syntax:**
+
+```gml
+steam_get_user_steam_id();
+```
+
+<br>
+
+**Returns:**
+
+```gml
+int64
+```
+
+<br>
+
+**Example:**
+
+```gml
+if steam_initialised()
+{
+    global.u_id = steam_get_user_steam_id();
+}
+```
+  The above code will set a global variable to the current users unique Steam ID if the Steam client API is correctly initialised.
+
+  <!-- KEYWORDS
+steam_get_user_steam_id
+-->
+  <!-- TAGS
+steam_get_user_steam_id
+-->
+
+<br><br>
+
+---
+  <!--<div class="body-scroll" style="top: 150px;">-->
+
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
 # steam_get_persona_name
 
   You can use this function to return the user name of the user currently logged into the Steam client. This is the visible screen name and <i>not</i> the unique user id (this can be found using the function [steam_get_user_steam_id](#steam_get_user_steam_id)).
@@ -208,51 +313,6 @@ steam_get_persona_name
   <!-- TAGS
 steam_get_persona_name
 -->
-
-<br><br>
-
----
-  <!--<div class="body-scroll" style="top: 150px;">-->
-
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-# steam_get_user_account_id
-
-  This function is used retrieve the unique User ID that Steam assigns to each user, which is required for using some of the [User Generated Content](../wiki/UGC#UGC) functions.
-
-<br>
-
-**Syntax:**
-
-```gml
-steam_get_user_account_id();
-```
-
-<br>
-
-**Returns:**
-
-```gml
-Real
-```
-
-<br>
-
-**Example:**
-
-```gml
-global.user_id = steam_get_user_account_id();
-```
-  The above code gets the unique user ID for the person who owns the game and stores it in a global variable.
-
-  <!-- KEYWORDS
-steam_get_user_account_id
--->
-  <!-- TAGS
-steam_get_user_account_id
--->
-
 
 <br><br>
 
@@ -326,111 +386,16 @@ steam_get_user_persona_name
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# steam_get_user_persona_name_sync
+# steam_is_user_logged_on
 
-  Gets the specified user&#39;s persona (display) name.
-
-<br>
-
-**Syntax:**
-
-```gml
-steam_get_user_persona_name_sync(user_id);
-```
-
-|Argument|Type|Description|
-|----|----|----|
-|user_id|int64|The Steam ID of the other user.|
-
-<br>
-
-**Returns:**
-
-```gml
-String
-```
-
-<br>
-
-**Example:**
-
-```gml
-var friendName = steam_get_user_persona_name_sync(anyFriendUserID)
-```
-  The above code will show a code example.
-
-  <!-- KEYWORDS
-steam_stats_ready
--->
-  <!-- TAGS
-steam_stats_ready
--->
-
-<br><br>
-
----
-  <!--<div class="body-scroll" style="top: 150px;">-->
-
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-# steam_get_user_steam_id
-
-  You can use this function to return the unique Steam user id of the user currently logged into the Steam client. If you need to get the user&#39;s on screen user name you should refer to the function [steam_get_persona_name](#steam_get_persona_name).
+  This function will return `true` if the Steam client currently has a live connection to the Steam servers. If it returns `false`, it means there is no active connection due to either a networking issue on the local machine, or the Steam server being down or busy.
 
 <br>
 
 **Syntax:**
 
 ```gml
-steam_get_user_steam_id();
-```
-
-<br>
-
-**Returns:**
-
-```gml
-int64
-```
-
-<br>
-
-**Example:**
-
-```gml
-if steam_initialised()
-{
-    global.u_id = steam_get_user_steam_id();
-}
-```
-  The above code will set a global variable to the current users unique Steam ID if the Steam client API is correctly initialised.
-
-  <!-- KEYWORDS
-steam_get_user_steam_id
--->
-  <!-- TAGS
-steam_get_user_steam_id
--->
-
-<br><br>
-
----
-  <!--<div class="body-scroll" style="top: 150px;">-->
-
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-# steam_initialised
-
-  When using the Steam API, this function can be called to check that the Steam client API has been initialised correctly before any doing any further calls to Steam specific functions in your game.
-
-<br>
-
-**Syntax:**
-
-```gml
-steam_initialised();
+steam_is_user_logged_on();
 ```
 
 <br>
@@ -446,22 +411,107 @@ Bool
 **Example:**
 
 ```gml
-global.steam_api = false;
-if (steam_initialised())
+if (steam_is_user_logged_on())
 {
-    if (steam_stats_ready() && steam_is_overlay_enabled())
-    {
-        global.steam_api = true;
-    }
+    global.user_id = steam_get_user_account_id();
 }
 ```
-  The above code will set a global variable to <tt>true</tt> if the Steam client API is correctly initialised, along with the Steam statistics and overlay functionality, or it will set the variable to <tt>false</tt> otherwise.
+  The above code will check to see if the user is logged onto the Steam server and if it stores the user ID in a global variable.
 
   <!-- KEYWORDS
-steam_initialised
+steam_is_user_logged_on
 -->
   <!-- TAGS
-steam_initialised
+steam_is_user_logged_on
+-->
+
+<br><br>
+
+---
+  <!--<div class="body-scroll" style="top: 150px;">-->
+
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+# steam_current_game_language
+
+  This function is used retrieve the current language that Steam is using (as a string), for example &quot;english&quot;.
+
+<br>
+
+**Syntax:**
+
+```gml
+steam_current_game_language();
+```
+
+<br>
+
+**Returns:**
+
+```gml
+String
+```
+
+<br>
+
+**Example:**
+
+```gml
+language = steam_current_game_language();
+```
+  The above code gets the language used for the current game.
+
+  <!-- KEYWORDS
+steam_current_game_language
+-->
+  <!-- TAGS
+steam_current_game_language
+-->
+
+
+<br><br>
+
+---
+  <!--<div class="body-scroll" style="top: 150px;">-->
+
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+# steam_available_languages
+
+  This function can be used to retrieve a list of all available languages for Steam. The returned value is simply a comma-separated list of languages.
+
+<br>
+
+**Syntax:**
+
+```gml
+steam_available_languages();
+```
+
+<br>
+
+**Returns:**
+
+```gml
+String
+```
+
+<br>
+
+**Example:**
+
+```gml
+language = steam_available_languages();
+```
+  The above gets the available languages for Steam as a string and stores it in a variable.
+
+  <!-- KEYWORDS
+steam_available_languages
+-->
+  <!-- TAGS
+steam_available_languages
 -->
 
 <br><br>
@@ -511,53 +561,6 @@ if (steam_is_subscribed())
 <br><br>
 
 ---
-  <!--<div class="body-scroll" style="top: 150px;">-->
-
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-# steam_is_user_logged_on
-
-  This function will return `true` if the Steam client currently has a live connection to the Steam servers. If it returns `false`, it means there is no active connection due to either a networking issue on the local machine, or the Steam server being down or busy.
-
-<br>
-
-**Syntax:**
-
-```gml
-steam_is_user_logged_on();
-```
-
-<br>
-
-**Returns:**
-
-```gml
-Bool
-```
-
-<br>
-
-**Example:**
-
-```gml
-if (steam_is_user_logged_on())
-{
-    global.user_id = steam_get_user_account_id();
-}
-```
-  The above code will check to see if the user is logged onto the Steam server and if it stores the user ID in a global variable.
-
-  <!-- KEYWORDS
-steam_is_user_logged_on
--->
-  <!-- TAGS
-steam_is_user_logged_on
--->
-
-<br><br>
-
----
 
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
@@ -591,57 +594,6 @@ steam_set_warning_message_hook();
 ```
   The above code start Steamworks logging messages in console.
 
-
-<br><br>
-
----
-  <!--<div class="body-scroll" style="top: 150px;">-->
-
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-# steam_stats_ready
-
-  When using the Steam API, this function can be called to check that the Steam client API has correctly initialised the statistics for your game.
-
-<br>
-
-**Syntax:**
-
-```gml
-steam_stats_ready();
-```
-
-<br>
-
-**Returns:**
-
-```gml
-Bool
-```
-
-<br>
-
-**Example:**
-
-```gml
-global.steam_api = false;
-if steam_initialised()
-{
-    if steam_stats_ready() && steam_is_overlay_enabled()
-    {
-        global.steam_api = true;
-    }
-}
-```
-  The above code will set a global variable to <tt>true</tt> if the Steam client API is correctly initialised, along with the Steam statistics and overlay functionality, or it will set the variable to <tt>false</tt> otherwise.
-
-  <!-- KEYWORDS
-steam_stats_ready
--->
-  <!-- TAGS
-steam_stats_ready
--->
 
 <br><br>
 
