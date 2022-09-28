@@ -1,4 +1,5 @@
 <a id="top"></a>
+<a id="top"></a>
 <!--<div class="body-scroll" style="top: 150px;">-->
 
 <!-- Page HTML do not touch -->
@@ -25,14 +26,14 @@
 
   The following data types are used by the leaderboard functions:
 
-* [LeaderboardEntry](#Leaderboard-Entry)
+* [LeaderboardEntry](DataTypes#LeaderboardEntry)
 
 ## Constants
 
   The following constants are used by the leaderboard functions:
 
-* [LeaderboardDisplayType](#Leaderboard-Display-Type)
-* [LeaderboardSortOrder](#Leaderboard-Sort-Order)
+* [LeaderboardDisplayType](Constants#LeaderboardDisplayType)
+* [LeaderboardSortOrder](Constants#LeaderboardSortOrder)
 
   <!-- KEYWORDS
 Steam Leaderboards
