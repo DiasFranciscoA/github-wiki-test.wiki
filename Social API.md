@@ -247,7 +247,7 @@ for (var i = 0; i < info_num; i++)
     }
 }
 ```
-  The above code will check all you friends to see if anyone of them is playing the same game as you are ([steam_get_app_id](../wiki/General#steam_get_app_id)) and check if they have an open lobbies and if so we can request to join the lobby they are in using [steam_lobby_join_id](../wiki/Lobbies/Functions/Current#steam_lobby_join_id).
+  The above code will check all you friends to see if anyone of them is playing the same game as you are ([steam_get_app_id](#steam_get_app_id)) and check if they have an open lobbies and if so we can request to join the lobby they are in using [steam_lobby_join_id](#steam_lobby_join_id).
 
   <!-- KEYWORDS
 steam_stats_ready
@@ -345,7 +345,7 @@ if (l_img > 0)
 }
 
 ```
-  In the code above we query for the current user&#39;s ([steam_get_user_steam_id](../wiki/General#steam_get_user_steam_id)) avatar, this function this function will either return:
+  In the code above we query for the current user&#39;s ([steam_get_user_steam_id](#steam_get_user_steam_id)) avatar, this function this function will either return:
 
 * the handle to the function (return value greater than zero): in this case we follow by getting size information ([steam_image_get_size](#steam_image_get_size)), creating a buffer and and getting the avatar image RBGA data into the buffer ([steam_image_get_rgba](#steam_image_get_rgba)) and lastely creating a sprite from said buffer.
 * no handle at all (return value equal to zero): in this case there is no avatar image for the specified used.
@@ -507,7 +507,7 @@ if (l_img > 0)
 }
 
 ```
-  In the code above we query for the current user&#39;s ([steam_get_user_steam_id](../wiki/General#steam_get_user_steam_id)) avatar data and place it inside a buffer (with the RGBA color format).
+  In the code above we query for the current user&#39;s ([steam_get_user_steam_id](#steam_get_user_steam_id)) avatar data and place it inside a buffer (with the RGBA color format).
   For a more extensive example refer to the [steam_get_user_avatar](#steam_get_user_avatar) function.
 
   <!-- KEYWORDS
@@ -587,7 +587,7 @@ if (l_img > 0)
 }
 
 ```
-  In the code above we query for the current user&#39;s ([steam_get_user_steam_id](../wiki/General#steam_get_user_steam_id)) avatar data and place it inside a buffer (with the BGRA color format).
+  In the code above we query for the current user&#39;s ([steam_get_user_steam_id](#steam_get_user_steam_id)) avatar data and place it inside a buffer (with the BGRA color format).
   For a more extensive example refer to the [steam_get_user_avatar](#steam_get_user_avatar) function.
 
 

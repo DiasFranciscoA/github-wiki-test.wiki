@@ -140,7 +140,7 @@ steam_stats_ready
 
 # steam_get_app_id
 
-  This function is used retrieve the unique app ID that Steam assigns for your game, which is required for using some of the [User Generated Content](../wiki/UGC#UGC) functions.
+  This function is used retrieve the unique app ID that Steam assigns for your game, which is required for using some of the [User Generated Content](#UGC) functions.
 
 <br>
 
@@ -185,7 +185,7 @@ steam_get_app_id
 
 # steam_get_user_account_id
 
-  This function is used retrieve the unique User ID that Steam assigns to each user, which is required for using some of the [User Generated Content](../wiki/UGC#UGC) functions.
+  This function is used retrieve the unique User ID that Steam assigns to each user, which is required for using some of the [User Generated Content](#UGC) functions.
 
 <br>
 

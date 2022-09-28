@@ -240,7 +240,7 @@ steam_net_packet_send(user_id, buffer, size, packet_type)
 |**user_id**|int64|The target user to send the packet to|
 |**buffer**|real|Buffer that contains the raw byte array for the packet data to send|
 |size|real|The size of data to send (default -1, sends the entire buffer) :eight_pointed_black_star: OPTIONAL|
-|packet_type|[PacketType](../wiki/../wiki/Constants#PacketType)|The type of packet to be used :eight_pointed_black_star: OPTIONAL|
+|packet_type|[PacketType](#PacketType)|The type of packet to be used :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -284,7 +284,7 @@ steam_net_packet_set_type(protocol);
 
 |Argument|Type|Description|
 |----|----|----|
-|protocol|[PacketType](../wiki/../wiki/Constants#PacketType)|The default connection protocol to be used|
+|protocol|[PacketType](#PacketType)|The default connection protocol to be used|
 
 <br>
 
@@ -402,7 +402,7 @@ if (global.chat_closed)
 
 # steam_net_set_auto_accept_p2p_sessions
 
-  Sets whether to auto-accept session requests coming from players in the same lobby. This is enabled by default for convenience. If you disable it, you will need to handle the async event when someone uses the [steam_lobby_join_id](../wiki/../wiki/../wiki/Lobbies/Functions/Current#steam_lobby_join_id) function.
+  Sets whether to auto-accept session requests coming from players in the same lobby. This is enabled by default for convenience. If you disable it, you will need to handle the async event when someone uses the [steam_lobby_join_id](#steam_lobby_join_id) function.
 
 <br>
 
@@ -464,7 +464,7 @@ if (async_load[?"event_type"] == "lobby_join_requested")
 
 # Packet Type
 
-  These constants specify the type of a steam packet and should be used with the function [steam_net_packet_set_type](../wiki/Functions/Packet_IO#steam_net_packet_set_type).
+  These constants specify the type of a steam packet and should be used with the function [steam_net_packet_set_type](#steam_net_packet_set_type).
 
 |Packet Type Constant|Description|
 |----|----|

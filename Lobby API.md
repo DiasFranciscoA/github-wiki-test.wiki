@@ -131,7 +131,7 @@ steam_lobby_create(type, max_members);
 
 |Argument|Type|Description|
 |----|----|----|
-|type|[LobbyType](../wiki/../wiki/Constants#LobbyType)|Constant that indicate the status of the lobby|
+|type|[LobbyType](#LobbyType)|Constant that indicate the status of the lobby|
 |max_members|real|Indicates the maximum allowed number of users in the lobby (including the lobby's creator)|
 
 <br>
@@ -750,7 +750,7 @@ if (type == "lobby_chat_message")
 }
 
 ```
-  In the example we are simply caching the data into variables notice that use use the function [steam_get_user_persona_name_sync](../wiki/../wiki/../wiki/General#steam_get_user_persona_name_sync) and [steam_lobby_get_chat_message_text](#steam_lobby_get_chat_message_text) to get both the user name and the text inside the message, respectively.
+  In the example we are simply caching the data into variables notice that use use the function [steam_get_user_persona_name_sync](#steam_get_user_persona_name_sync) and [steam_lobby_get_chat_message_text](#steam_lobby_get_chat_message_text) to get both the user name and the text inside the message, respectively.
 
 
 <br><br>
@@ -826,7 +826,7 @@ if (type == "lobby_chat_message")
 }
 
 ```
-  In the example we are simply caching the data into variables notice that use use the function [steam_get_user_persona_name_sync](../wiki/../wiki/../wiki/General#steam_get_user_persona_name_sync) and [steam_lobby_get_chat_message_data](#steam_lobby_send_chat_message-copy) to get both the user name and the data inside the message, respectively.
+  In the example we are simply caching the data into variables notice that use use the function [steam_get_user_persona_name_sync](#steam_get_user_persona_name_sync) and [steam_lobby_get_chat_message_data](#steam_lobby_send_chat_message-copy) to get both the user name and the data inside the message, respectively.
 
 
 <br><br>
@@ -1003,7 +1003,7 @@ steam_lobby_set_type(type)
 
 |Argument|Type|Description|
 |----|----|----|
-|type|[LobbyType](../wiki/../wiki/Constants#LobbyType)|The lobby visibility|
+|type|[LobbyType](#LobbyType)|The lobby visibility|
 
 <br>
 
@@ -1044,7 +1044,7 @@ steam_lobby_list_add_distance_filter(mode);
 
 |Argument|Type|Description|
 |----|----|----|
-|mode|[LobbyFilterDistanceMode](../wiki/../wiki/Constants#LobbyFilterDistanceMode)|Distance filter to be applied|
+|mode|[LobbyFilterDistanceMode](#LobbyFilterDistanceMode)|Distance filter to be applied|
 
 <br>
 
@@ -1145,7 +1145,7 @@ steam_lobby_list_add_numerical_filter(key, value, comparison_type)
 |----|----|----|
 |key|string|The filter key name to match|
 |value|real|The number to compare.|
-|comparison_type|[LobbyFilterComparisonType](../wiki/../wiki/Constants#LobbyFilterComparisonType)|The type of comparison to make.|
+|comparison_type|[LobbyFilterComparisonType](#LobbyFilterComparisonType)|The type of comparison to make.|
 
 <br>
 
@@ -1196,7 +1196,7 @@ steam_lobby_list_add_string_filter(key, value, comparison_type)
 |----|----|----|
 |key|string|The filter key name to match|
 |value|string|The string to compare|
-|comparison_type|[LobbyFilterComparisonType](../wiki/../wiki/Constants#LobbyFilterComparisonType)|The type of comparison to make (strings only accepts equal or not equal comparison)|
+|comparison_type|[LobbyFilterComparisonType](#LobbyFilterComparisonType)|The type of comparison to make (strings only accepts equal or not equal comparison)|
 
 <br>
 
@@ -1703,17 +1703,17 @@ if (type == "lobby_list")
 
   These constants specify the comparison type when applying a filter to a lobby list request by calling the following functions:
 
-* [steam_lobby_list_add_numerical_filter](../wiki/Functions/Matchmaking#steam_lobby_list_add_numerical_filter)
-* [steam_lobby_list_add_string_filter](../wiki/Functions/Matchmaking#steam_lobby_list_add_string_filter)
+* [steam_lobby_list_add_numerical_filter](#steam_lobby_list_add_numerical_filter)
+* [steam_lobby_list_add_string_filter](#steam_lobby_list_add_string_filter)
 
 |Lobby Filter Comparison Type Constant|Description|
 |----|----|
 |`steam_lobby_list_filter_eq`|Equal (==).|
 |`steam_lobby_list_filter_ne`|Not-equal (!=)|
-|`steam_lobby_list_filter_lt`|Less-than (<), only applies to [steam_lobby_list_add_numerical_filter](../wiki/Functions/Matchmaking#steam_lobby_list_add_numerical_filter)|
-|`steam_lobby_list_filter_gt`|Greater-than (>), only applies to [steam_lobby_list_add_numerical_filter](../wiki/Functions/Matchmaking#steam_lobby_list_add_numerical_filter)|
-|`steam_lobby_list_filter_le`|Less-than-or-equal (<=), only applies to [steam_lobby_list_add_numerical_filter](../wiki/Functions/Matchmaking#steam_lobby_list_add_numerical_filter)|
-|`steam_lobby_list_filter_ge`|Greater-than-or-equal (>=), only applies to [steam_lobby_list_add_numerical_filter](../wiki/Functions/Matchmaking#steam_lobby_list_add_numerical_filter)|
+|`steam_lobby_list_filter_lt`|Less-than (<), only applies to [steam_lobby_list_add_numerical_filter](#steam_lobby_list_add_numerical_filter)|
+|`steam_lobby_list_filter_gt`|Greater-than (>), only applies to [steam_lobby_list_add_numerical_filter](#steam_lobby_list_add_numerical_filter)|
+|`steam_lobby_list_filter_le`|Less-than-or-equal (<=), only applies to [steam_lobby_list_add_numerical_filter](#steam_lobby_list_add_numerical_filter)|
+|`steam_lobby_list_filter_ge`|Greater-than-or-equal (>=), only applies to [steam_lobby_list_add_numerical_filter](#steam_lobby_list_add_numerical_filter)|
 
 
 <br><br>
@@ -1725,7 +1725,7 @@ if (type == "lobby_list")
 
 # Lobby Filter Distance Mode
 
-  These constants specify the distance mode to be used when applying a filter to a lobby list request by calling the [steam_lobby_list_add_distance_filter](../wiki/Functions/Matchmaking#steam_lobby_list_add_distance_filter) function.
+  These constants specify the distance mode to be used when applying a filter to a lobby list request by calling the [steam_lobby_list_add_distance_filter](#steam_lobby_list_add_distance_filter) function.
 
 |Constant|Description|
 |----|----|
@@ -1744,7 +1744,7 @@ if (type == "lobby_list")
 
 # Lobby Type
 
-  These constants specify the type of lobby should be used creating a new lobby using the [steam_lobby_create](../wiki/Functions/Current#steam_lobby_create) function.
+  These constants specify the type of lobby should be used creating a new lobby using the [steam_lobby_create](#steam_lobby_create) function.
 
 |Lobby Type Constant|Description|
 |----|----|

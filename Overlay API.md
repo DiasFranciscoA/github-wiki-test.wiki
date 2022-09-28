@@ -310,7 +310,7 @@ steam_activate_overlay_store
 # steam_activate_overlay_user
 
   This function will open the Steam overlay to one of the chosen dialogues relating to the user ID given.
-  Note that Steam IDs can be large numbers and so you may need to cast your ID value as an [int64()](../wiki/../wiki/../wiki/Variable_Functions#int64) before supplying it to the function.
+  Note that Steam IDs can be large numbers and so you may need to cast your ID value as an [int64()](#int64) before supplying it to the function.
 
 <br>
 
@@ -466,7 +466,7 @@ steam_stats_ready
 
 # Overlay Type
 
-  These constants specify the type of overlay to be activated when using the function [steam_activate_overlay](../wiki#steam_activate_overlay).
+  These constants specify the type of overlay to be activated when using the function [steam_activate_overlay](..#steam_activate_overlay).
 
 |Overlay Type Constant|Description|
 |----|----|
@@ -487,7 +487,7 @@ steam_stats_ready
 
 # Overlay Notification Position
 
-  These constants specify the position of the notification overlay onscreen an should be used with the function [steam_set_overlay_notification_position](../wiki#steam_set_overlay_notification_position).
+  These constants specify the position of the notification overlay onscreen an should be used with the function [steam_set_overlay_notification_position](..#steam_set_overlay_notification_position).
 
 |Overlay Notification Position Constant|Description|
 |----|----|
