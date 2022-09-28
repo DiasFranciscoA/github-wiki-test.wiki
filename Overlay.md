@@ -26,8 +26,8 @@
 
   This section also provides the following constants to use with the functions:
 
-* [OverlayType](Constants#OverlayType)
-* [OverlayNotificationPosition](Constants#OverlayNotificationPosition)
+* [OverlayType](#OverlayType)
+* [OverlayNotificationPosition](#OverlayNotificationPosition)
 
   <!-- KEYWORDS
 Steam Overlay
@@ -156,7 +156,7 @@ steam_activate_overlay(overlay_type);
 
 |Argument|Type|Description|
 |----|----|----|
-|overlay_type|constant.OverlayType|The page index of the Steam API UI to show (see [OverlayType](Constants#OverlayType) constants).|
+|overlay_type|constant.OverlayType|The page index of the Steam API UI to show (see [OverlayType](#OverlayType) constants).|
 
 <br>
 
@@ -432,7 +432,7 @@ steam_set_overlay_notification_position(position);
 
 |Argument|Type|Description|
 |----|----|----|
-|position|[OverlayNotificationPosition](Constants#OverlayNotificationPosition)|A constant that indicates the position where the notification overlay should render|
+|position|[OverlayNotificationPosition](#OverlayNotificationPosition)|A constant that indicates the position where the notification overlay should render|
 
 <br>
 

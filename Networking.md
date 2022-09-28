@@ -30,7 +30,7 @@
 
   These are the constants used by this API:
 
-* [PacketType](Constants#PacketType)
+* [PacketType](#PacketType)
 
 
 <br><br>

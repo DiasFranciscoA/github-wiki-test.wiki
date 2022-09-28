@@ -58,7 +58,7 @@
 
   These are the constants used by this API:
 
-* [InventoryResultStatus](Constants#InventoryResultStatus)
+* [InventoryResultStatus](#InventoryResultStatus)
 
 ## Structures
 
@@ -121,7 +121,7 @@ Asynchronous Steam Event
 |----|----|----|
 |event_type|string|The string value `"inventory_result_ready"`|
 |success|bool|Whether the async action succeeded|
-|result|[InventoryResultStatus](Constants#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
+|result|[InventoryResultStatus](#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
 |handle|real|The associated async result ID, which can be used to tell apart what result this event is for.|
 
 <br>
@@ -343,7 +343,7 @@ Asynchronous Steam Event
 |----|----|----|
 |event_type|string|The string value `"inventory_request_prices"`|
 |success|bool|Whether the async action succeeded|
-|result|[InventoryResultStatus](Constants#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
+|result|[InventoryResultStatus](#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
 |currency|string|The string representing the user's [local currency](https://partner.steamgames.com/doc/store/pricing/currencies) code.|
 
 <br>
@@ -475,7 +475,7 @@ Asynchronous Steam Event
 |----|----|----|
 |event_type|string|The string value `"inventory_result_ready"`|
 |success|bool|Whether the async action succeeded|
-|result|[InventoryResultStatus](Constants#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
+|result|[InventoryResultStatus](#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
 |handle|real|The associated async result ID, which can be used to tell apart what result this event is for.|
 
 <br>
@@ -540,7 +540,7 @@ Asynchronous Steam Event
 |----|----|----|
 |event_type|string|The string value `"inventory_result_ready"`|
 |success|bool|Whether the async action succeeded|
-|result|[InventoryResultStatus](Constants#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
+|result|[InventoryResultStatus](#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
 |handle|real|The associated async result ID, which can be used to tell apart what result this event is for.|
 
 <br>
@@ -606,7 +606,7 @@ Asynchronous Steam Event
 |----|----|----|
 |event_type|string|The string value `"inventory_result_ready"`|
 |success|bool|Whether the async action succeeded|
-|result|[InventoryResultStatus](Constants#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
+|result|[InventoryResultStatus](#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
 |handle|real|The associated async result ID, which can be used to tell apart what result this event is for.|
 
 <br>
@@ -710,7 +710,7 @@ Asynchronous Steam Event
 |----|----|----|
 |event_type|string|The string value `"inventory_result_ready"`|
 |success|bool|Whether the async action succeeded|
-|result|[InventoryResultStatus](Constants#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
+|result|[InventoryResultStatus](#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
 |handle|real|The associated async result ID, which can be used to tell apart what result this event is for.|
 
 <br>
@@ -777,7 +777,7 @@ Asynchronous Steam Event
 |----|----|----|
 |event_type|string|The string value `"inventory_result_ready"`|
 |success|bool|Whether the async action succeeded|
-|result|[InventoryResultStatus](Constants#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
+|result|[InventoryResultStatus](#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
 |handle|real|The associated async result ID, which can be used to tell apart what result this event is for.|
 
 > **:eight_pointed_black_star: OPTIONAL**
@@ -882,7 +882,7 @@ Asynchronous Steam Event
 |----|----|----|
 |event_type|string|The string value `"inventory_result_ready"`|
 |success|bool|Whether the async action succeeded|
-|result|[InventoryResultStatus](Constants#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
+|result|[InventoryResultStatus](#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
 |handle|real|The associated async result ID, which can be used to tell apart what result this event is for.|
 
 <br>
@@ -946,7 +946,7 @@ Asynchronous Steam Event
 |----|----|----|
 |event_type|string|The string value `"inventory_result_ready"`|
 |success|bool|Whether the async action succeeded|
-|result|[InventoryResultStatus](Constants#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
+|result|[InventoryResultStatus](#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
 |handle|real|The associated async result ID, which can be used to tell apart what result this event is for.|
 
 <br>
@@ -1029,7 +1029,7 @@ Asynchronous Steam Event
 |----|----|----|
 |event_type|string|The string value `"inventory_result_ready"`|
 |success|bool|Whether the async action succeeded|
-|result|[InventoryResultStatus](Constants#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
+|result|[InventoryResultStatus](#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
 |handle|real|The associated async result ID, which can be used to tell apart what result this event is for.|
 
 <br>
@@ -1103,7 +1103,7 @@ Asynchronous Steam Event
 |----|----|----|
 |event_type|string|The string value `"inventory_result_ready"`|
 |success|bool|Whether the async action succeeded|
-|result|[InventoryResultStatus](Constants#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
+|result|[InventoryResultStatus](#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
 |handle|real|The associated async result ID, which can be used to tell apart what result this event is for.|
 
 <br>
@@ -1874,7 +1874,7 @@ Asynchronous Steam Event
 |----|----|----|
 |event_type|string|The string value `"inventory_result_ready"`|
 |success|bool|Whether the async action succeeded|
-|result|[InventoryResultStatus](Constants#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
+|result|[InventoryResultStatus](#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
 |handle|real|The associated async result ID, which can be used to tell apart what result this event is for.|
 
 <br>

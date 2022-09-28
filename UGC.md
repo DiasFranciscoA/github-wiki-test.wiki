@@ -89,12 +89,12 @@
 
   This section also provides a set of constants to be used along side the functions provided above:
 
-* [UGCFileType](Constants#UGCFileType)
-* [UGCFileVisibility](Constants#UGCFileVisibility)
-* [UGCListSortOrder](Constants#UGCListSortOrder)
-* [UGCListType](Constants#UGCListType)
-* [UGCMatchType](Constants#UGCMatchType)
-* [UGCQueryType](Constants#UGCQueryType)
+* [UGCFileType](#UGCFileType)
+* [UGCFileVisibility](#UGCFileVisibility)
+* [UGCListSortOrder](#UGCListSortOrder)
+* [UGCListType](#UGCListType)
+* [UGCMatchType](#UGCMatchType)
+* [UGCQueryType](#UGCQueryType)
 
   <!-- KEYWORDS
 Steam UGC
@@ -238,7 +238,7 @@ steam_ugc_create_item(consumer_app_id, file_type);
 |Argument|Type|Description|
 |----|----|----|
 |consumer_app_id|integer|The unique App ID for your game on Steam.|
-|file_type|constant.UGCFileType|One of the available file type constants (see [UGCFileType](Constants#UGCFileType) constants).|
+|file_type|constant.UGCFileType|One of the available file type constants (see [UGCFileType](#UGCFileType) constants).|
 
 <br>
 
@@ -546,7 +546,7 @@ steam_ugc_set_item_description
 
 # steam_ugc_set_item_visibility
 
-  This function will set the visibility of the given item, using one of the [UGCFileVisibility](Constants#UGCFileVisibility) constants.
+  This function will set the visibility of the given item, using one of the [UGCFileVisibility](#UGCFileVisibility) constants.
   The function will return `true` if the API was successfully accessed and `false` if there was an issue.
 
 <br>
@@ -560,7 +560,7 @@ steam_ugc_set_item_visibility(ugc_update_handle, visibility);
 |Argument|Type|Description|
 |----|----|----|
 |ugc_update_handle|real|The unique handle for the UGC to be updated (returned from [steam_ugc_start_item_update](#steam_ugc_start_item_update))|
-|visibility|constant.UGCFileVisibility|The visibility to be used for the item (see [UGCFileVisibility](Constants#UGCFileVisibility) constant)|
+|visibility|constant.UGCFileVisibility|The visibility to be used for the item (see [UGCFileVisibility](#UGCFileVisibility) constant)|
 
 <br>
 
@@ -1339,7 +1339,7 @@ Asynchronous Steam Event
 |time_created|real|The time the item was first created|
 |time_uploaded|real|The last time the item was updated|
 |time_added_to_user_list|real|The time that the item was subscribed to|
-|visibility|constant.UGCFileVisibility|The visibility of the item (see [UGCFileVisibility](Constants#UGCFileVisibility) constant)|
+|visibility|constant.UGCFileVisibility|The visibility of the item (see [UGCFileVisibility](#UGCFileVisibility) constant)|
 |banned|bool|Whether the item has been banned or not|
 |accepted_for_use|bool|Whether the item has been accepted for use or not|
 |tags_truncated|array|Short version of the tags as an array|
@@ -1399,7 +1399,7 @@ steam_ugc_request_item_details
 
 # steam_ugc_create_query_user
 
-  This function can be used to query the UGC data base. The function automatically uses the default ID for the app, user and assumes that the query is being done by the consumer (rather than the creator). The function requires you to use the following constants for the type of data to query ([UGCListType](Constants#UGCListType)), the type of item to match ([UGCMatchType](Constants#UGCMatchType)) and the order in which the returned items will be sorted ([UGCListSortOrder](Constants#UGCListSortOrder)), as well as a page number - note that a query will return a <i>maximum</i> number of 50 items.
+  This function can be used to query the UGC data base. The function automatically uses the default ID for the app, user and assumes that the query is being done by the consumer (rather than the creator). The function requires you to use the following constants for the type of data to query ([UGCListType](#UGCListType)), the type of item to match ([UGCMatchType](#UGCMatchType)) and the order in which the returned items will be sorted ([UGCListSortOrder](#UGCListSortOrder)), as well as a page number - note that a query will return a <i>maximum</i> number of 50 items.
   The function returns a unique query handle value which should be stored in a variable for use in the other query functions. Note that this function only prepares the query but does not actually send it - for that you must call the function [steam_ugc_send_query](#steam_ugc_send_query) - and you can use further `steam_ugc_query_*()` functions to refine the search request before it is actually sent.
 
 <br>
@@ -1412,9 +1412,9 @@ steam_ugc_create_query_user(list_type, match_type, sort_order, page);
 
 |Argument|Type|Description|
 |----|----|----|
-|list_type|constant.UGCListType|The type of data list to create (see [UGCListType](Constants#UGCListType) constants)|
-|match_type|constant.UGCMatchType|The type of UGC items to query (see [UGCMatchType](Constants#UGCMatchType) constants)|
-|sort_order|constant.UGCListSortOrder|The way that data should be ordered (see [UGCListSortOrder](Constants#UGCListSortOrder) constants)|
+|list_type|constant.UGCListType|The type of data list to create (see [UGCListType](#UGCListType) constants)|
+|match_type|constant.UGCMatchType|The type of UGC items to query (see [UGCMatchType](#UGCMatchType) constants)|
+|sort_order|constant.UGCListSortOrder|The way that data should be ordered (see [UGCListSortOrder](#UGCListSortOrder) constants)|
 |page|real|The page number to query.|
 
 <br>
@@ -1479,7 +1479,7 @@ steam_ugc_create_query_user
 
 # steam_ugc_create_query_user_ex
 
-  This function can be used to query the UGC data base. The function requires the ID value for the user and the ID of the game that is going to consume the item and/or the ID of the game that created the item. You also need to use the following constants for the type of data to query ([UGCListType](Constants#UGCListType)), the type of item to query ([UGCMatchType](Constants#UGCMatchType)) and the order in which the returned items will be sorted ([UGCListSortOrder](Constants#UGCListSortOrder)), as well as a page number - note that a query will return a <i>maximum</i> number of 50 items.
+  This function can be used to query the UGC data base. The function requires the ID value for the user and the ID of the game that is going to consume the item and/or the ID of the game that created the item. You also need to use the following constants for the type of data to query ([UGCListType](#UGCListType)), the type of item to query ([UGCMatchType](#UGCMatchType)) and the order in which the returned items will be sorted ([UGCListSortOrder](#UGCListSortOrder)), as well as a page number - note that a query will return a <i>maximum</i> number of 50 items.
   The function returns a unique query handle value which should be stored in a variable for use in the other query functions. Note that this function only prepares the query but does not actually send it - for that you must call the function [steam_ugc_send_query](#steam_ugc_send_query) - and you can use further `steam_ugc_query_*()` functions to refine the search request before it is actually sent.
 
 <br>
@@ -1492,9 +1492,9 @@ steam_ugc_create_query_user_ex(list_type, match_type, sort_order, page, account_
 
 |Argument|Type|Description|
 |----|----|----|
-|list_type|constant.UGCListType|The type of data list to create (see [UGCListType](Constants#UGCListType) constants)|
-|match_type|constant.UGCMatchType|The type of UGC items to query (see [UGCMatchType](Constants#UGCMatchType) constants)|
-|sort_order|constant.UGCListSortOrder|The way that data should be ordered (see [UGCListSortOrder](Constants#UGCListSortOrder) constants)|
+|list_type|constant.UGCListType|The type of data list to create (see [UGCListType](#UGCListType) constants)|
+|match_type|constant.UGCMatchType|The type of UGC items to query (see [UGCMatchType](#UGCMatchType) constants)|
+|sort_order|constant.UGCListSortOrder|The way that data should be ordered (see [UGCListSortOrder](#UGCListSortOrder) constants)|
 |page|real|The page number to query|
 |account_id|real|The Steam account ID|
 |creator_app_id|real|The item creator app ID|
@@ -1562,7 +1562,7 @@ steam_ugc_create_query_user_ex
 
 # steam_ugc_create_query_all
 
-  This function can be used to query the UGC data base using some predefined query types. The function requires the following constants for the type of query to create ([UGCQueryType](Constants#UGCQueryType)), the type of item to match ([UGCMatchType](Constants#UGCMatchType)) and the page number to query - note that a query will return a <i>maximum</i> number of 50 items.
+  This function can be used to query the UGC data base using some predefined query types. The function requires the following constants for the type of query to create ([UGCQueryType](#UGCQueryType)), the type of item to match ([UGCMatchType](#UGCMatchType)) and the page number to query - note that a query will return a <i>maximum</i> number of 50 items.
   The function returns a unique query handle value which should be stored in a variable for use in the other query functions. Note that this function only prepares the query but does not actually send it - for that you must call the function [steam_ugc_send_query](#steam_ugc_send_query) - and you can use further `steam_ugc_query_*()` functions to refine the search request before it is actually sent.
 
 <br>
@@ -1575,8 +1575,8 @@ steam_ugc_create_query_all(query_type, match_type, page);
 
 |Argument|Type|Description|
 |----|----|----|
-|query_type|constant.UGCQueryType|The type of query to create (see [UGCQueryType](Constants#UGCQueryType) constants)|
-|match_type|constant.UGCMatchType|The type of UGC items to query (see [UGCMatchType](Constants#UGCMatchType) constants)|
+|query_type|constant.UGCQueryType|The type of query to create (see [UGCQueryType](#UGCQueryType) constants)|
+|match_type|constant.UGCMatchType|The type of UGC items to query (see [UGCMatchType](#UGCMatchType) constants)|
 |page|real|The page number to query|
 
 <br>
@@ -1637,7 +1637,7 @@ steam_ugc_create_query_all
 
 # steam_ugc_create_query_all_ex
 
-  This function can be used to query the UGC data base. The function requires the ID of the game that is going to consume the item and/or the ID of the game that created the item, and you need to use the following constants for the type of query to create ([UGCQueryType](Constants#UGCQueryType)), the type of item to match ([UGCMatchType](Constants#UGCMatchType)) and the page number to query. Note that a query will return a <i>maximum</i> number of 50 items.
+  This function can be used to query the UGC data base. The function requires the ID of the game that is going to consume the item and/or the ID of the game that created the item, and you need to use the following constants for the type of query to create ([UGCQueryType](#UGCQueryType)), the type of item to match ([UGCMatchType](#UGCMatchType)) and the page number to query. Note that a query will return a <i>maximum</i> number of 50 items.
   The function returns a unique query handle value which should be stored in a variable for use in the other query functions. Note that this function only prepares the query but does not actually send it - for that you must call the function [steam_ugc_send_query](#steam_ugc_send_query) - and you can use further `steam_ugc_query_*()` functions to refine the search request before it is actually sent.
 
 <br>
@@ -1650,8 +1650,8 @@ steam_ugc_create_query_all_ex(query_type, match_type, page, creator_app_id, cons
 
 |Argument|Type|Description|
 |----|----|----|
-|query_type|constant.UGCQueryType|The type of query to create (see [UGCQueryType](Constants#UGCQueryType) constants)|
-|match_type|constant.UGCMatchType|The type of UGC items to query (see  [UGCMatchType](Constants#UGCMatchType) constants)|
+|query_type|constant.UGCQueryType|The type of query to create (see [UGCQueryType](#UGCQueryType) constants)|
+|match_type|constant.UGCMatchType|The type of UGC items to query (see  [UGCMatchType](#UGCMatchType) constants)|
 |page|real|The page number to query|
 |creator_app_id|integer|The item creator app ID|
 |consumer_app_id|integer|The consumer app ID|
@@ -1878,7 +1878,7 @@ steam_ugc_query_set_search_text
 
 # steam_ugc_query_set_ranked_by_trend_days
 
-  This function can be used to further filter any UGC query made using the `ugc_query_RankedByTrend` constant ([UGCQueryType](Constants#UGCQueryType)), specifically to search over a number of days. The query handle is the value returned when you created the query (using, for example, [steam_ugc_create_query_user](#steam_ugc_create_query_user)) and the second argument is the number of days over which you want the query to run.
+  This function can be used to further filter any UGC query made using the `ugc_query_RankedByTrend` constant ([UGCQueryType](#UGCQueryType)), specifically to search over a number of days. The query handle is the value returned when you created the query (using, for example, [steam_ugc_create_query_user](#steam_ugc_create_query_user)) and the second argument is the number of days over which you want the query to run.
   The function will return `true` if the query filter was correctly set, or `false` otherwise.
 
 <br>
@@ -2259,7 +2259,7 @@ Asynchronous Steam Event
 |time_created|real|The time the item was first created|
 |time_uploaded|real|The last time the item was updated|
 |time_added_to_user_list|real|The time that the item was subscribed to|
-|visibility|constant.UGCFileVisibility|The visibility of the item (see [UGCFileVisibility](Constants#UGCFileVisibility) constant)|
+|visibility|constant.UGCFileVisibility|The visibility of the item (see [UGCFileVisibility](#UGCFileVisibility) constant)|
 |banned|bool|Whether the item has been banned or not|
 |accepted_for_use|bool|Whether the item has been accepted for use or not|
 |tags_truncated|array|Short version of the tags as an array|

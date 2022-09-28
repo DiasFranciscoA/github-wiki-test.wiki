@@ -52,9 +52,9 @@
 
   These are the constants used by this API:
 
-* [LobbyFilterComparisonType](Constants#LobbyFilterComparisonType)
-* [LobbyFilterDistanceMode](Constants#LobbyFilterDistanceMode)
-* [LobbyType](Constants#LobbyType)
+* [LobbyFilterComparisonType](#LobbyFilterComparisonType)
+* [LobbyFilterDistanceMode](#LobbyFilterDistanceMode)
+* [LobbyType](#LobbyType)
 
 
 <br><br>

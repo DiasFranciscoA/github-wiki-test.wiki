@@ -26,14 +26,14 @@
 
   The following data types are used by the leaderboard functions:
 
-* [LeaderboardEntry](DataTypes#LeaderboardEntry)
+* [LeaderboardEntry](#LeaderboardEntry)
 
 ## Constants
 
   The following constants are used by the leaderboard functions:
 
-* [LeaderboardDisplayType](Constants#LeaderboardDisplayType)
-* [LeaderboardSortOrder](Constants#LeaderboardSortOrder)
+* [LeaderboardDisplayType](#LeaderboardDisplayType)
+* [LeaderboardSortOrder](#LeaderboardSortOrder)
 
   <!-- KEYWORDS
 Steam Leaderboards
@@ -52,7 +52,7 @@ leaderboard_functions
 
 # steam_create_leaderboard
 
-  With this function you can create a new leaderboard for your game. The first argument is a string which defines the name of your leaderboard, and this name should be used in any further function calls relating to the leaderboard being created. You can then define the sort order (see [LeaderboardSortOrder](Constants#LeaderboardSortOrder) constants) as well as the way in which the information is displayed (see [LeaderboardDisplayType](Constants#LeaderboardDisplayType) constants).
+  With this function you can create a new leaderboard for your game. The first argument is a string which defines the name of your leaderboard, and this name should be used in any further function calls relating to the leaderboard being created. You can then define the sort order (see [LeaderboardSortOrder](#LeaderboardSortOrder) constants) as well as the way in which the information is displayed (see [LeaderboardDisplayType](#LeaderboardDisplayType) constants).
   This is an asynchronous function that will trigger the [Steam Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Steam.htm) when the task is finished.
 
 > **:information_source: NOTE**
@@ -70,8 +70,8 @@ steam_create_leaderboard(lb_name, sort_order, display_type);
 |Argument|Type|Description|
 |----|----|----|
 |lb_name|string|The name of the leaderboard that you are creating|
-|sort_order|LeaderboardSortOrder constant|The method for sorting the leaderboard entries (see [LeaderboardSortOrder](Constants#LeaderboardSortOrder) constants)|
-|display_type|LeaderboardDisplayType constant|The way to display the leaderboard to the user (see [LeaderboardDisplayType](Constants#LeaderboardDisplayType) constants)|
+|sort_order|LeaderboardSortOrder constant|The method for sorting the leaderboard entries (see [LeaderboardSortOrder](#LeaderboardSortOrder) constants)|
+|display_type|LeaderboardDisplayType constant|The way to display the leaderboard to the user (see [LeaderboardDisplayType](#LeaderboardDisplayType) constants)|
 
 <br>
 
@@ -613,7 +613,7 @@ Asynchronous Steam Event
 |status|int64|The status code if download fails|
 |lb_name|string|The name of the leaderboard|
 |num_entries|real|The number of returned entries|
-|entries|string|A json formatted string with all the downloaded entries (see  [LeaderboardEntry](DataTypes#LeaderboardEntry) for details)|
+|entries|string|A json formatted string with all the downloaded entries (see  [LeaderboardEntry](#LeaderboardEntry) for details)|
 
 <br>
 
@@ -719,7 +719,7 @@ Asynchronous Steam Event
 |status|int64|The status code if download fails|
 |lb_name|string|The name of the leaderboard|
 |num_entries|real|The number of returned entries|
-|entries|string|A json formatted string with all the downloaded entries (see  [LeaderboardEntry](DataTypes#LeaderboardEntry) for details)|
+|entries|string|A json formatted string with all the downloaded entries (see  [LeaderboardEntry](#LeaderboardEntry) for details)|
 
 <br>
 
@@ -789,7 +789,7 @@ Asynchronous Steam Event
 |status|int64|The status code if download fails|
 |lb_name|string|The name of the leaderboard|
 |num_entries|real|The number of returned entries|
-|entries|string|A json formatted string with all the downloaded entries (see  [LeaderboardEntry](DataTypes#LeaderboardEntry) for details)|
+|entries|string|A json formatted string with all the downloaded entries (see  [LeaderboardEntry](#LeaderboardEntry) for details)|
 
 <br>
 

@@ -287,7 +287,7 @@ steam_get_user_avatar(userID, avatar_size);
 |Argument|Type|Description|
 |----|----|----|
 |userID|int64|The user Steam unique identifier|
-|avatar_size|[AvatarSize](Constants#AvatarSize)|The size of the avatar to be requested|
+|avatar_size|[AvatarSize](#AvatarSize)|The size of the avatar to be requested|
 
 <br>
 
