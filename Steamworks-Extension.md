@@ -30,7 +30,7 @@
 
   There are a great number of different functions related to the Steam API. We&#39;ve split them up into the following sections to make it easier to navigate:
 
-* [General Steam API](General#General)
+* [General Steam API](General-API#General)
 * [The Steam Overlay](Overlay-API#Overlay)
 * [Leaderboards](Leaderboards-API#Leaderboards)
 * [Achievements And Statistics](Stats-and-Achievements-API#Stats-and-Achievements)
