@@ -31,15 +31,15 @@
   There are a great number of different functions related to the Steam API. We&#39;ve split them up into the following sections to make it easier to navigate:
 
 * [General Steam API](General#General)
-* [The Steam Overlay](Overlay API#Overlay)
-* [Leaderboards](Leaderboards API#Leaderboards)
+* [The Steam Overlay](Overlay-API#Overlay)
+* [Leaderboards](Leaderboards-API#Leaderboards)
 * [Achievements And Statistics](Stats_and_Achievements#Stats_and_Achievements)
-* [Steam Cloud](Cloud API#Cloud)
-* [DLC (Downloadable Content)](DLC API#DLC)
-* [UGC (User Generated Content)](UGC API#UGC)
-* [Social](Social API#Social) :information_source: NEW
-* [Inventory](Inventory API#Inventory) :information_source: NEW
-* [Networking](Networking API#Networking) :information_source: NEW
+* [Steam Cloud](Cloud-API#Cloud)
+* [DLC (Downloadable Content)](DLC#DLC)
+* [UGC (User Generated Content)](UGC-API#UGC)
+* [Social](Social-API#Social) :information_source: NEW
+* [Inventory](Inventory-API#Inventory) :information_source: NEW
+* [Networking](Networking-API#Networking) :information_source: NEW
 
   <!-- KEYWORDS
 Steam
