@@ -2389,7 +2389,7 @@ steam_ugc_download
 
 # UGCFileType
 
-  These constants specify the way that a shared file will be shared with the community and should be used while creating a new item with [steam_ugc_create_item](..#steam_ugc_create_item).
+  These constants specify the way that a shared file will be shared with the community and should be used while creating a new item with [steam_ugc_create_item](#steam_ugc_create_item).
 
 > **:information_source: NOTE**
 >
@@ -2410,7 +2410,7 @@ steam_ugc_download
 
 # UGCFileVisibility
 
-  These constants specify possible visibility states that a Workshop item can be in. They are used with the function [steam_ugc_set_item_visibility](..#steam_ugc_set_item_visibility) and are an async callback parameter for the functions [steam_ugc_request_item_details](..#steam_ugc_request_item_details) and [steam_ugc_send_query](..#steam_ugc_send_query).
+  These constants specify possible visibility states that a Workshop item can be in. They are used with the function [steam_ugc_set_item_visibility](#steam_ugc_set_item_visibility) and are an async callback parameter for the functions [steam_ugc_request_item_details](#steam_ugc_request_item_details) and [steam_ugc_send_query](#steam_ugc_send_query).
 
 > **:information_source: NOTE**
 >
@@ -2434,8 +2434,8 @@ steam_ugc_download
 
   These constants specify the sorting order of user published UGC lists from queries created using one of the following functions:
 
-* [steam_ugc_create_query_user](..#steam_ugc_create_query_user)
-* [steam_ugc_create_query_user_ex](..#steam_ugc_create_query_user_ex)
+* [steam_ugc_create_query_user](#steam_ugc_create_query_user)
+* [steam_ugc_create_query_user_ex](#steam_ugc_create_query_user_ex)
 
 > **:information_source: NOTE**
 >
@@ -2463,8 +2463,8 @@ steam_ugc_download
 
   These constants specify the type of published UGC list to obtain from queries created using one of the following functions:
 
-* [steam_ugc_create_query_user](..#steam_ugc_create_query_user)
-* [steam_ugc_create_query_user_ex](..#steam_ugc_create_query_user_ex) 
+* [steam_ugc_create_query_user](#steam_ugc_create_query_user)
+* [steam_ugc_create_query_user_ex](#steam_ugc_create_query_user_ex) 
 
 > **:information_source: NOTE**
 >
@@ -2494,10 +2494,10 @@ steam_ugc_download
 
   These constants specify the types of UGC to obtain from queries created using one of the following function:
 
-* [steam_ugc_create_query_all](..#steam_ugc_create_query_all)
-* [steam_ugc_create_query_all_ex](..#steam_ugc_create_query_all_ex)
-* [steam_ugc_create_query_user](..#steam_ugc_create_query_user)
-* [steam_ugc_create_query_user_ex](..#steam_ugc_create_query_user_ex)
+* [steam_ugc_create_query_all](#steam_ugc_create_query_all)
+* [steam_ugc_create_query_all_ex](#steam_ugc_create_query_all_ex)
+* [steam_ugc_create_query_user](#steam_ugc_create_query_user)
+* [steam_ugc_create_query_user_ex](#steam_ugc_create_query_user_ex)
 
 > **:information_source: NOTE**
 >
@@ -2530,8 +2530,8 @@ steam_ugc_download
 
   These constants specify the sorting and filtering for queries across all available UGC, and are to be used with the following functions:
 
-* [steam_ugc_create_query_all](..#steam_ugc_create_query_all)
-* [steam_ugc_create_query_all_ex](..#steam_ugc_create_query_all_ex)
+* [steam_ugc_create_query_all](#steam_ugc_create_query_all)
+* [steam_ugc_create_query_all_ex](#steam_ugc_create_query_all_ex)
 
 > **:information_source: NOTE**
 >
@@ -2542,14 +2542,14 @@ steam_ugc_download
 |`ugc_query_RankedByVote`|Sort by vote popularity all-time|
 |`ugc_query_RankedByPublicationDate`|Sort by publication date descending|
 |`ugc_query_AcceptedForGameRankedByAcceptanceDate`|Sort by date accepted (for mtx items)|
-|`ugc_query_RankedByTrend`|Sort by vote popularity within the given "trend" period (set in [steam_ugc_query_set_ranked_by_trend_days](..#steam_ugc_query_set_ranked_by_trend_days))|
+|`ugc_query_RankedByTrend`|Sort by vote popularity within the given "trend" period (set in [steam_ugc_query_set_ranked_by_trend_days](#steam_ugc_query_set_ranked_by_trend_days))|
 |`ugc_query_FavoritedByFriendsRankedByPublicationDate`|Filter to items the user's friends have favorited, sorted by publication date descending|
 |`ugc_query_CreatedByFriendsRankedByPublicationDate`|Filter to items created by friends, sorted by publication date descending|
 |`ugc_query_RankedByNumTimesReported`|Sort by report weight descending|
 |`ugc_query_CreatedByFollowedUsersRankedByPublicationDate`|Filter to items created by users that the current user has followed, sorted by publication date descending|
 |`ugc_query_NotYetRated`|Filtered to the user's voting queue|
 |`ugc_query_RankedByTotalVotesAsc`|Sort by total # of votes ascending (used internally for building the user's voting queue)|
-|`ugc_query_RankedByVotesUp`|Sort by number of votes up descending. Will use the "trend" period if specified (set in [steam_ugc_query_set_ranked_by_trend_days](..#steam_ugc_query_set_ranked_by_trend_days))|
+|`ugc_query_RankedByVotesUp`|Sort by number of votes up descending. Will use the "trend" period if specified (set in [steam_ugc_query_set_ranked_by_trend_days](#steam_ugc_query_set_ranked_by_trend_days))|
 |`ugc_query_RankedByTextSearch`|Sort by keyword text search relevancy|
 
 

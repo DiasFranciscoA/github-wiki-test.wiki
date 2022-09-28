@@ -467,7 +467,7 @@ steam_stats_ready
 
 # OverlayType
 
-  These constants specify the type of overlay to be activated when using the function [steam_activate_overlay](..#steam_activate_overlay).
+  These constants specify the type of overlay to be activated when using the function [steam_activate_overlay](#steam_activate_overlay).
 
 |Overlay Type Constant|Description|
 |----|----|
@@ -488,7 +488,7 @@ steam_stats_ready
 
 # OverlayNotificationPosition
 
-  These constants specify the position of the notification overlay onscreen an should be used with the function [steam_set_overlay_notification_position](..#steam_set_overlay_notification_position).
+  These constants specify the position of the notification overlay onscreen an should be used with the function [steam_set_overlay_notification_position](#steam_set_overlay_notification_position).
 
 |Overlay Notification Position Constant|Description|
 |----|----|

@@ -1915,11 +1915,11 @@ steam_inventory_submit_update_properties(handle)
 
   These constants represent the status of an inventory result async event, and are returned by the async events of the following functions:
 
-* [steam_inventory_add_promo_item](..#steam_inventory_add_promo_item)
-* [steam_inventory_add_promo_items](..#steam_inventory_add_promo_items)
-* [steam_inventory_consume_item](..#steam_inventory_consume_item)
-* [steam_inventory_exchange_items](..#steam_inventory_exchange_items)
-* [steam_inventory_get_all_items](..#steam_inventory_get_all_items)
+* [steam_inventory_add_promo_item](#steam_inventory_add_promo_item)
+* [steam_inventory_add_promo_items](#steam_inventory_add_promo_items)
+* [steam_inventory_consume_item](#steam_inventory_consume_item)
+* [steam_inventory_exchange_items](#steam_inventory_exchange_items)
+* [steam_inventory_get_all_items](#steam_inventory_get_all_items)
 
 |Inventory Result Status Constant|Description|
 |----|----|
@@ -1946,7 +1946,7 @@ steam_inventory_submit_update_properties(handle)
 
   This struct is used as an argument when performing a call to the following functions
 
-* [steam_inventory_exchange_items](..#steam_inventory_exchange_items)
+* [steam_inventory_exchange_items](#steam_inventory_exchange_items)
 
   and it contains the following details about an item consumption:
 
@@ -1967,9 +1967,9 @@ steam_inventory_submit_update_properties(handle)
 
   This struct is used as an argument when performing a call to the following functions
 
-* [steam_inventory_exchange_items](..#steam_inventory_exchange_items)
-* [steam_inventory_generate_items](..#steam_inventory_exchange_items-copy)
-* [steam_inventory_start_purchase](..#steam_inventory_start_purchase)
+* [steam_inventory_exchange_items](#steam_inventory_exchange_items)
+* [steam_inventory_generate_items](#steam_inventory_exchange_items-copy)
+* [steam_inventory_start_purchase](#steam_inventory_start_purchase)
 
   and it contains the following details about an item creation/purchase:
 
