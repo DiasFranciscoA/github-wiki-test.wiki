@@ -35,7 +35,7 @@
 * [Leaderboards](Leaderboards-API#Leaderboards)
 * [Achievements And Statistics](Stats_and_Achievements#Stats_and_Achievements)
 * [Steam Cloud](Cloud-API#Cloud)
-* [DLC (Downloadable Content)](DLC#DLC)
+* [DLC (Downloadable Content)](DLC-API#DLC)
 * [UGC (User Generated Content)](UGC-API#UGC)
 * [Social](Social-API#Social) :information_source: NEW
 * [Inventory](Inventory-API#Inventory) :information_source: NEW
