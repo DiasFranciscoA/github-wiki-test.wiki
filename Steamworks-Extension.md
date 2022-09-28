@@ -33,7 +33,7 @@
 * [General Steam API](General#General)
 * [The Steam Overlay](Overlay-API#Overlay)
 * [Leaderboards](Leaderboards-API#Leaderboards)
-* [Achievements And Statistics](Stats_and_Achievements#Stats_and_Achievements)
+* [Achievements And Statistics](Stats-and-Achievements-API#Stats-and-Achievements)
 * [Steam Cloud](Cloud-API#Cloud)
 * [DLC (Downloadable Content)](DLC-API#DLC)
 * [UGC (User Generated Content)](UGC-API#UGC)
