@@ -1724,7 +1724,7 @@ if (type == "lobby_list")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# Lobby Filter Distance Mode
+# LobbyFilterDistanceMode
 
   These constants specify the distance mode to be used when applying a filter to a lobby list request by calling the [steam_lobby_list_add_distance_filter](#steam_lobby_list_add_distance_filter) function.
 
@@ -1743,7 +1743,7 @@ if (type == "lobby_list")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# Lobby Type
+# LobbyType
 
   These constants specify the type of lobby should be used creating a new lobby using the [steam_lobby_create](#steam_lobby_create) function.
 

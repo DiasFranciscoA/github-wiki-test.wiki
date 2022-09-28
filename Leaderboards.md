@@ -814,7 +814,7 @@ steam_download_friends_scores
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# Leaderboard Entry
+# LeaderboardEntry
 
   A leaderboard entry is represented by a json formatted string that can be returned by the async callback event of the following functions:
 
@@ -844,7 +844,7 @@ steam_download_friends_scores
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# Leaderboard Display Type
+# LeaderboardDisplayType
 
   These constants specify the display type of a leaderboard and should be used with the function [steam_create_leaderboard](..#steam_create_leaderboard).
 
@@ -863,7 +863,7 @@ steam_download_friends_scores
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# Leaderboard Sort Order
+# LeaderboardSortOrder
 
   These constants specify the sort order of a leaderboard and should be used with the function [steam_create_leaderboard](..#steam_create_leaderboard).
 

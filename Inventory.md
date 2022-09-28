@@ -1911,7 +1911,7 @@ steam_inventory_submit_update_properties(handle)
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# Inventory Result Status
+# InventoryResultStatus
 
   These constants represent the status of an inventory result async event, and are returned by the async events of the following functions:
 
@@ -1942,7 +1942,7 @@ steam_inventory_submit_update_properties(handle)
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# Inventory Item Consumption Data
+# InventoryItemConsumptionData
 
   This struct is used as an argument when performing a call to the following functions
 
@@ -1963,7 +1963,7 @@ steam_inventory_submit_update_properties(handle)
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# Inventory Item Creation Data
+# InventoryItemCreationData
 
   This struct is used as an argument when performing a call to the following functions
 

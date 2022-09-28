@@ -465,7 +465,7 @@ steam_stats_ready
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# Overlay Type
+# OverlayType
 
   These constants specify the type of overlay to be activated when using the function [steam_activate_overlay](..#steam_activate_overlay).
 
@@ -486,7 +486,7 @@ steam_stats_ready
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# Overlay Notification Position
+# OverlayNotificationPosition
 
   These constants specify the position of the notification overlay onscreen an should be used with the function [steam_set_overlay_notification_position](..#steam_set_overlay_notification_position).
 

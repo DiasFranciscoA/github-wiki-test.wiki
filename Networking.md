@@ -463,7 +463,7 @@ if (async_load[?"event_type"] == "lobby_join_requested")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# Packet Type
+# PacketType
 
   These constants specify the type of a steam packet and should be used with the function [steam_net_packet_set_type](#steam_net_packet_set_type).
 

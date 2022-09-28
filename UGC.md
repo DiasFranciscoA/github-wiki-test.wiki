@@ -2387,7 +2387,7 @@ steam_ugc_download
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# UGC File Type
+# UGCFileType
 
   These constants specify the way that a shared file will be shared with the community and should be used while creating a new item with [steam_ugc_create_item](..#steam_ugc_create_item).
 
@@ -2408,7 +2408,7 @@ steam_ugc_download
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# UGC File Visibility
+# UGCFileVisibility
 
   These constants specify possible visibility states that a Workshop item can be in. They are used with the function [steam_ugc_set_item_visibility](..#steam_ugc_set_item_visibility) and are an async callback parameter for the functions [steam_ugc_request_item_details](..#steam_ugc_request_item_details) and [steam_ugc_send_query](..#steam_ugc_send_query).
 
@@ -2430,7 +2430,7 @@ steam_ugc_download
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# UGC List Sort Order
+# UGCListSortOrder
 
   These constants specify the sorting order of user published UGC lists from queries created using one of the following functions:
 
@@ -2459,7 +2459,7 @@ steam_ugc_download
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# UGC List Type
+# UGCListType
 
   These constants specify the type of published UGC list to obtain from queries created using one of the following functions:
 
@@ -2490,7 +2490,7 @@ steam_ugc_download
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# UGC Match Type
+# UGCMatchType
 
   These constants specify the types of UGC to obtain from queries created using one of the following function:
 
@@ -2526,7 +2526,7 @@ steam_ugc_download
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# UGC Query Type (Sorting &amp; Filtering)
+# UGCQueryType (Sorting &amp; Filtering)
 
   These constants specify the sorting and filtering for queries across all available UGC, and are to be used with the following functions:
 
