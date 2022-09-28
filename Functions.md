@@ -1,12 +1,11 @@
 <a id="top"></a>
-<!--<div class="body-scroll" style="top: 150px;">-->
-
+<a id="top"></a>
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# Stats and Achievements
+# steam_net_accept_p2p_session
 
-  The Steam Stats and Achievements API provides an easy way for your game to provide persistent, roaming achievement and statistics tracking for your users. The user&#39;s data is associated with their Steam account, and each user&#39;s achievements and statistics can be formatted and displayed in their Steam Community Profile.
+  Accepts a P2P session request from the specified user. Returns whether successful or not.
 
 > **:information_source: NOTE**
 >
@@ -72,19 +71,19 @@ achievement_stat_functions
 **Syntax:**
 
 ```gml
-steam_clear_achievement(ach_name);
+steam_net_accept_p2p_session(userID);
 ```
 
 |Argument|Type|Description|
 |----|----|----|
-|ach_name|string|The name of the achievement to clear.|
+|userID|int64|The User ID of the user that sent the initial packet to us.|
 
 <br>
 
 **Returns:**
 
 ```gml
-N/A
+bool
 ```
 
 <br>
@@ -92,24 +91,12 @@ N/A
 **Example:**
 
 ```gml
-if mouse_check_button_pressed(mb_left)
+if (isMyFriend(userID))
 {
-    steam_clear_achievement("Ach_Game_Win");
-    steam_clear_achievement("Ach_Died_10_Times");
-    steam_clear_achievement("Ach_Killed_100_Enemies");
-    steam_clear_achievement("Ach_Beat_Boss_Level_1");
+    steam_net_accept_p2p_session(userID);
 }
 ```
-  The above code will reset the achievements of the game when the user clicks the left mouse button.
-
-  <br>
-
-  <!-- KEYWORDS
-steam_clear_achievement
--->
-  <!-- TAGS
-steam_clear_achievement
--->
+  The code above uses a custom implemented function that will check if a given `userID` is a friend and if it is it will accept the P2P session.
 
 
 <br><br>
@@ -120,21 +107,10 @@ steam_clear_achievement
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# steam_get_achievement
+# steam_net_close_p2p_session
 
-  With this function you can check the Steam API to see if a specific achievement has been awarded. The achievement should have been previously defined on the Steamworks control panel accounts page for your game and the string that is passed to the function should match that used as the API Name on the control panel.
-
-<br>
-
-**Syntax:**
-
-```gml
-steam_get_achievement(ach_name);
-```
-
-|Argument|Type|Description|
-|----|----|----|
-|ach_name|string|The name of the achievement to get.|
+  Closes a P2P session with the specified user. Returns whether successful or not.
+  Steam will automatically close sessions after a period of inactivity, but you could also do it manually if you so desired.
 
 <br>
 
@@ -184,19 +160,19 @@ steam_get_achievement
 **Syntax:**
 
 ```gml
-steam_get_stat_avg_rate(stat_name);
+steam_net_close_p2p_session(user_id)
 ```
 
 |Argument|Type|Description|
 |----|----|----|
-|stat_name|string|The name of the statistic to get.|
+|user_id|int64|The user ID of the user to close the connection with.|
 
 <br>
 
 **Returns:**
 
 ```gml
-Real
+bool
 ```
 
 <br>
@@ -204,17 +180,12 @@ Real
 **Example:**
 
 ```gml
-var avg = steam_get_stat_avg_rate("PointsPerHour");
-draw_text(8, 8, "PPH = " + string(avg);
+if (global.chat_closed)
+{
+     steam_net_close_p2p_session(user_id)
+}
 ```
-  The above code gets the current value for the average statistic &quot;PointsPerHour&quot; and draws it on the screen.
-
-  <!-- KEYWORDS
-steam_get_stat_avg_rate
--->
-  <!-- TAGS
-steam_get_stat_avg_rate
--->
+  The code above check to see if a global variable (`chat_closed`) is true and if so, it will close the P2P session.
 
 
 <br><br>
@@ -225,296 +196,21 @@ steam_get_stat_avg_rate
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# steam_get_stat_float
+# steam_net_set_auto_accept_p2p_sessions
 
-  With this function you can get the value of a specific floating point statistic. The statistic should have been previously defined on the Steamworks control panel accounts page for your game and the string that is passed to the function should match that used as the API Name on the control panel.
+  Sets whether to auto-accept session requests coming from players in the same lobby. This is enabled by default for convenience. If you disable it, you will need to handle the async event when someone uses the [steam_lobby_join_id](../wiki/../wiki/../wiki/Lobbies/Functions/Current#steam_lobby_join_id) function.
 
 <br>
 
 **Syntax:**
 
 ```gml
-steam_get_stat_float(stat_name);
+steam_net_set_auto_accept_p2p_sessions(enable);
 ```
 
 |Argument|Type|Description|
 |----|----|----|
-|stat_name|string|The name of the statistic to get.|
-
-<br>
-
-**Returns:**
-
-```gml
-Real
-```
-
-<br>
-
-**Example:**
-
-```gml
-var dist_pc = (dist / dist_max) * 100;
-if steam_get_stat_float("Travelled") < dist_pc
-{
-    steam_set_stat_int("Travelled", dist_pc);
-}
-```
-  The above code calculates a percentage based on the distance travelled variable &quot;dist&quot; and the maximum distance you can travel &quot;dist_max&quot;. It then polls the current value for the statistic &quot;Travelled&quot; and if it is less than the calculated value, it sets the stat again.
-
-  <!-- KEYWORDS
-steam_get_stat_float
--->
-  <!-- TAGS
-steam_get_stat_float
--->
-
-
-<br><br>
-
----
-  <!--<div class="body-scroll" style="top: 150px;">-->
-
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-# steam_get_stat_int
-
-  With this function you can get the value of a specific signed integer statistic. The statistic should have been previously defined on the Steamworks control panel accounts page for your game and the string that is passed to the function should match that used as the API Name on the control panel.
-
-<br>
-
-**Syntax:**
-
-```gml
-steam_get_stat_int(stat_name);
-```
-
-|Argument|Type|Description|
-|----|----|----|
-|stat_name|string|The name of the statistic to get.|
-
-<br>
-
-**Returns:**
-
-```gml
-Real
-```
-
-<br>
-
-**Example:**
-
-```gml
-xp += 100;
-steam_set_stat_int("Total_XP", steam_get_stat_int("Total_XP") + 100);
-if steam_get_stat_int("Total_XP") > 1000
-{
-    if !steam_get_achievement("Ach_1000XP") steam_set_achievement("Ach_1000XP");
-}
-```
-  The above code sets a statistic and then checks the final value for it to decide whether to award an achievement or not.
-
-  <!-- KEYWORDS
-steam_get_stat_int
--->
-  <!-- TAGS
-steam_get_stat_int
--->
-
-
-<br><br>
-
----
-  <!--<div class="body-scroll" style="top: 150px;">-->
-
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-# steam_reset_all_stats
-
-  With this function you can reset all the statistics for the **current user** to their default values (as defined in the Steamworks control panel for your game). If need to also reset the achievement to their default values use the [steam_reset_all_stats_achievements](#steam_reset_all_stats_achievements) instead.
-
-> **:information_source: TIP**
->
-> It is recommended that you only use this function as a debug tool when developing your game.
-
-<br>
-
-**Syntax:**
-
-```gml
-steam_reset_all_stats();
-```
-
-<br>
-
-**Returns:**
-
-```gml
-N/A
-```
-
-<br>
-
-**Example:**
-
-```gml
-ini_open("Save.ini");
-if global.Version != ini_read_real("Data", "Version", 0)
-{
-    ini_write_real("Data", "Version", global.Version);
-    steam_reset_all_stats();
-}
-ini_close();
-```
-  The above code checks a stored value in an ini file against that of a global variable and if they are different, it resets the statistics for the game.
-
-  <!-- KEYWORDS
-steam_reset_all_stats
--->
-  <!-- TAGS
-steam_reset_all_stats
--->
-
-
-<br><br>
-
----
-  <!--<div class="body-scroll" style="top: 150px;">-->
-
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-# steam_reset_all_stats_achievements
-
-  With this function you can reset all the statistics <em>and </em>achievements for the **current user** to their default values (as defined in the Steamworks control panel for your game). If you only need to reset the stats to their default values use the [steam_reset_all_stats](#steam_reset_all_stats) instead.
-
-> **:information_source: TIP**
->
-> It is recommended that you only use this function as a debug tool when developing your game.
-
-<br>
-
-**Syntax:**
-
-```gml
-steam_reset_all_stats_achievements();
-```
-
-<br>
-
-**Returns:**
-
-```gml
-N/A
-```
-
-<br>
-
-**Example:**
-
-```gml
-ini_open("Save.ini");
-if global.Version != ini_read_real("Data", "Version", 0)
-{
-    ini_write_real("Data", "Version", global.Version);
-    steam_reset_all_stats_achievements();
-}
-ini_close();
-```
-  The above code checks a stored value in an ini file against that of a global variable and if they are different, it resets the statistics and achievements for the game.
-
-  <!-- KEYWORDS
-steam_reset_all_stats_achievements
--->
-  <!-- TAGS
-steam_reset_all_stats_achievements
--->
-
-
-<br><br>
-
----
-  <!--<div class="body-scroll" style="top: 150px;">-->
-
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-# steam_set_achievement
-
-  With this function you can tell the Steam API to award (&quot;set&quot;) an achievement for the player. These achievements should have been defined on the Steamworks control panel accounts page for your game and the string that is passed to the function should match that used as the API Name on the control panel. The Steam Game Overlay will display a notification panel to the user informing them of the achievement that they have received, unless the achievement has already been awarded, in which case nothing will happen.
-
-<br>
-
-**Syntax:**
-
-```gml
-steam_set_achievement(ach_name);
-```
-
-|Argument|Type|Description|
-|----|----|----|
-|ach_name|string|The name of the achievement to set.|
-
-<br>
-
-**Returns:**
-
-```gml
-N/A
-```
-
-<br>
-
-**Example:**
-
-```gml
-if hp <= 0
-{
-    global.Deaths += 1;
-    if global.Deaths == 10
-    {
-        if !steam_get_achievement("ach_Player_Dies_Ten_Times") steam_set_achievement("ach_Player_Dies_Ten_Times");
-    }
-}
-```
-  The above code will reward the player an achievement if the global variable &quot;Deaths&quot; is equal to 10 and if the achievement has not already been awarded.<br>
-
-  <!-- KEYWORDS
-steam_set_achievement
--->
-  <!-- TAGS
-steam_set_achievement
--->
-
-
-<br><br>
-
----
-  <!--<div class="body-scroll" style="top: 150px;">-->
-
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-# steam_set_stat_avg_rate
-
-  This function permits you to set an average statistic type with a &quot;sliding window&quot; effect on the average. The &quot;session_count&quot; value is the current value that you wish to average out, while the &quot;session_length&quot; is the amount of game time since the last call to the function. Please see the extended Example below for further details on how this can be used.
-
-<br>
-
-**Syntax:**
-
-```gml
-steam_set_stat_avg_rate(stat_name, session_count, session_length);
-```
-
-|Argument|Type|Description|
-|----|----|----|
-|stat_name|string|The name of the statistic to set.|
-|session_count|real|The value to get the average of.|
-|session_length|real|The time that has been taken since the last time the stat was set.|
+|enable|bool|disable/enable auto accept sessions|
 
 <br>
 
@@ -533,8 +229,7 @@ N/A
   So, to use this function, we would need to create a Steam stat (in the control panel for the game on the Workshop) called &quot;AvgPointsPerHour&quot; and set its Window property to 10. Now in your game you would have to add some global variables into an instance at the start:
 
 ```gml
-global.Points = 0;
-global.Time = 0;
+Asynchronous Steam Event (for each request, if disabled)
 ```
   You would then have some controller object to count up the global &quot;Time&quot; variable in an alarm (for example) every second, while your game-play would affect the global &quot;Points&quot; variable. At regular intervals while playing (again, in a controller object, perhaps in an Alarm, or at intervals from polling the &quot;Time&quot; value) you would set the stat like this:
 
@@ -575,8 +270,9 @@ steam_set_stat_float(stat_name, value);
 
 |Argument|Type|Description|
 |----|----|----|
-|stat_name|string|The name of the statistic to set.|
-|value|real|The value to set the stat to.|
+|type|string|The string value `"lobby_join_requested"`|
+|lobby_id|int64|The lobby unique identifier|
+|friend_id|int64|The friend unique identifier|
 
 <br>
 
@@ -591,10 +287,9 @@ N/A
 **Example:**
 
 ```gml
-var dist_pc = (dist / dist_max) * 100;
-steam_set_stat_float("Travelled", dist_pc);
+steam_net_set_auto_accept_p2p_sessions(false);
 ```
-  The above code calculates a percentage based on the distance travelled variable &quot;dist&quot; and the maximum distance you can travel &quot;dist_max&quot; and then sets the stat &quot;Travelled&quot; to the new value.
+  The code above will disable the auto accept P2P sessions functionality meaning we  should deal with the requests manually. In order to do so we need to use the [Steam Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Steam.htm) to catch the callback:
 
   <!-- KEYWORDS
 steam_set_stat_float
@@ -621,42 +316,11 @@ steam_set_stat_float
 **Syntax:**
 
 ```gml
-steam_set_stat_int(stat_name, value);
-```
-
-|Argument|Type|Description|
-|----|----|----|
-|stat_name|string|The name of the statistic to set.|
-|value|integer|The value to set the stat to.|
-
-<br>
-
-**Returns:**
-
-```gml
-N/A
-```
-
-<br>
-
-**Example:**
-
-```gml
-xp += 100;
-steam_set_stat_int("Total_XP", steam_get_stat_int("Total_XP") + 100);
-if steam_get_stat_int("Total_XP") > 1000
+if (async_load[?"event_type"] == "lobby_join_requested")
 {
-    if !steam_get_achievement("Ach_1000XP") steam_set_achievement("Ach_1000XP");
+    steam_net_accept_p2p_session(async_load[?"friend_id"]);
 }
 ```
-  The above code sets a statistic and then checks the final value for it to decide whether to award an achievement or not.
-
-  <!-- KEYWORDS
-steam_set_stat_int
--->
-  <!-- TAGS
-steam_set_stat_int
--->
 
 
 <br><br>
