@@ -16,7 +16,7 @@
 * [Setup Guide (IDE/Runtime 2022.2)](Guides/Setup_Guides#Setup_Guide_(IDE_Runtime_2022_2))
 * [Setup Guide (IDE/Runtime 2022.3 - 2022.5)](Guides/Setup_Guides#Setup_Guide_(IDE_Runtime_2022_3))
 * [Setup Guide (IDE/Runtime 2022.6+)](Guides/Setup_Guides#Setup_Guide_(IDE_Runtime_2022.6))
-* [Migration Changes](Guides#Migration_Changes) (what changed from the built-in Steam functionality)
+* [Migration Changes](Guides#Migration-Changes) (what changed from the built-in Steam functionality)
 
 ## Management
 
