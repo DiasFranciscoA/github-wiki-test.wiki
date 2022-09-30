@@ -6,7 +6,7 @@
 
 # Steamworks Extension
 
-  <img class="center" height="219" src="../assets/images/Steamworks/steamworks_banner.png" width="1041">
+  <img class="center" src="https://github.com/DiasFranciscoA/github-wiki-test/blob/main/steamworks_banner.png" width="1041">
   This section is for those users that have been given access to the Steam API for publishing your game to that platform. To be able to use these functions you <i>must</i> have been accepted onto Steam previously, either through a publisher or through the self-publishing system.
 
 ## Guides
