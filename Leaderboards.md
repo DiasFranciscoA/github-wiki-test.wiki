@@ -179,7 +179,7 @@ Asynchronous Steam Event
 
 **Extended Example:**
 
-  In this example, we first upload a score and then parse the <tt>async_load</tt> map returned if successful. The code below shows a typical example for uploading:
+  In this example, we first upload a score and then parse the `async_load` map returned if successful. The code below shows a typical example for uploading:
 
 ```gml
 if (hp <= 0)
@@ -286,7 +286,7 @@ Asynchronous Steam Event
 
 **Extended Example:**
 
-  In this example, we first upload a score and then parse the <tt>async_load</tt> map returned if successful. The code below shows a typical example for uploading:
+  In this example, we first upload a score and then parse the `async_load` map returned if successful. The code below shows a typical example for uploading:
 
 ```gml
 if (hp <= 0)
@@ -393,7 +393,7 @@ Asynchronous Steam Event
 
 **Extended Example:**
 
-  In this example, we first upload a score and then parse the <tt>async_load</tt> map returned if successful. The code below shows a typical example for uploading, with a buffer being created to hold a string telling us which level the score was uploaded from:
+  In this example, we first upload a score and then parse the `async_load` map returned if successful. The code below shows a typical example for uploading, with a buffer being created to hold a string telling us which level the score was uploaded from:
 
 ```gml
 if (hp <= 0)
@@ -507,7 +507,7 @@ Asynchronous Steam Event
 
 **Extended Example:**
 
-  In this example, we first upload a score and then parse the <tt>async_load</tt> map returned if successful. The code below shows a typical example for uploading, with a buffer being created to hold a string telling us which level the score was uploaded from:
+  In this example, we first upload a score and then parse the `async_load` map returned if successful. The code below shows a typical example for uploading, with a buffer being created to hold a string telling us which level the score was uploaded from:
 
 ```gml
 if (hp <= 0)
@@ -654,7 +654,7 @@ if async_id == score_get
     ds_map_destroy(map)
 }
 ```
-  What we do here is first check the &quot;id&quot; key of the special [async_load](https://manual-en.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm) DS map. If this value is the same as the value of the original call-back function (stored in the &quot;score_get&quot; variable) we then continue to process the data. The first thing we do is parse the <tt>async_load</tt> DS map for the key &quot;entries&quot; which will contain a JSON formatted string containing the leaderboard data. This JSON object is then decoded (see [json_decode](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_decode.htm)) as another [DS map](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Data_Structures/DS_Maps/DS_Maps.htm), and this new map id is stored in the variable &quot;map&quot;.
+  What we do here is first check the &quot;id&quot; key of the special [async_load](https://manual-en.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm) DS map. If this value is the same as the value of the original call-back function (stored in the &quot;score_get&quot; variable) we then continue to process the data. The first thing we do is parse the `async_load` DS map for the key &quot;entries&quot; which will contain a JSON formatted string containing the leaderboard data. This JSON object is then decoded (see [json_decode](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_decode.htm)) as another [DS map](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Data_Structures/DS_Maps/DS_Maps.htm), and this new map id is stored in the variable &quot;map&quot;.
   This map is checked for the key &quot;default&quot; and if that is found then the map is destroyed and the event is exited. If no &quot;default&quot; key is found, the code will then parse the map to extract the necessary information about the leaderboard, by first extracting a DS list from the &quot;entries&quot; key of the DS map, and then looping through each entry of the list to get <i>another</i> DS map with the name, score and rank of each entry. These values are then stored to arrays.
   Once the loop has finished, the JSON [DS map](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Data_Structures/DS_Maps/DS_Maps.htm) is destroyed (which in turn destroys all the internal maps and lists). There is no need to destroy the [async_load](https://manual-en.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm) DS map as this is handled for you by GameMaker Studio 2.
 
@@ -728,7 +728,7 @@ Asynchronous Steam Event
 ```gml
 request_id = steam_download_scores_around_user("Game Scores", -4, 5);
 ```
-  This will send off a request to the Steam Server for a range of 10 scores from the leaderboard `&quot;Game Scores&quot;`, centered on the player and will store the async id of the request in the variable `request_id`. This will then be handled in the [Steam Async Event](#Steam), as shown in the Extended Example for [steam_download_scores](#steam_download_scores).
+  This will send off a request to the Steam Server for a range of 10 scores from the leaderboard `&quot;Game Scores&quot;`, centered on the player and will store the async id of the request in the variable `request_id`. This will then be handled in the [Steam Async Event](E:\Source\YoYoExtensionDocumentation\The_Asset_Editors\Object_Properties\Async_Events\Steam.htm), as shown in the Extended Example for [steam_download_scores](#steam_download_scores).
 
   <!-- KEYWORDS
 steam_download_scores_around_user

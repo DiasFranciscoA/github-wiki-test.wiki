@@ -11,7 +11,7 @@
 
 > **:information_source: NOTE**
 >
-> You must wait until <span style="font-size:1px;">[steam_stats_ready](#steam_stats_ready) has returned true, before attempting to read or write stats and achievements.
+> You must wait until <span style="font-size:1px;">[steam_stats_ready](General#steam_stats_ready) has returned true, before attempting to read or write stats and achievements.
 
 ## Achievements
 
@@ -615,7 +615,7 @@ steam_reset_all_stats
 
 # steam_reset_all_stats_achievements
 
-  With this function you can reset all the statistics <em>and </em>achievements for the **current user** to their default values (as defined in the Steamworks control panel for your game). If you only need to reset the stats to their default values use the [steam_reset_all_stats](#steam_reset_all_stats) instead.
+  With this function you can reset all the statistics *and* achievements for the **current user** to their default values (as defined in the Steamworks control panel for your game). If you only need to reset the stats to their default values use the [steam_reset_all_stats](#steam_reset_all_stats) instead.
 
 > **:information_source: TIP**
 >

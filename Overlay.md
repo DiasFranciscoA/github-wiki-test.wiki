@@ -311,7 +311,7 @@ steam_activate_overlay_store
 # steam_activate_overlay_user
 
   This function will open the Steam overlay to one of the chosen dialogues relating to the user ID given.
-  Note that Steam IDs can be large numbers and so you may need to cast your ID value as an [int64()](#int64) before supplying it to the function.
+  Note that Steam IDs can be large numbers and so you may need to cast your ID value as an [int64()](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\Variable_Functions\int64.htm) before supplying it to the function.
 
 <br>
 

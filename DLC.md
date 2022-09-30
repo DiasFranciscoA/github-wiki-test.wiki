@@ -31,7 +31,7 @@ dlc_functions
 
 # steam_user_owns_dlc
 
-  If your game has DLC created for it, you can use this function to check whether the user has bought it before accessing any files associated with it. The function will return <tt>true</tt> (`1`) if the player owns the content, <tt>false</tt> (`0`) if they don&#39;t own it <em>or</em> the given DLC ID is invalid, or `-1` if they&#39;re not logged into Steam.
+  If your game has DLC created for it, you can use this function to check whether the user has bought it before accessing any files associated with it. The function will return `true` (`1`) if the player owns the content, `false` (`0`) if they don&#39;t own it *or* the given DLC ID is invalid, or `-1` if they&#39;re not logged into Steam.
 
 > **:information_source: NOTE**
 >
@@ -90,7 +90,7 @@ steam_user_owns_dlc
 
 # steam_user_installed_dlc
 
-  If your game has DLC created for it, you can use this function to check and see whether the user has installed it before accessing any files associated with it. The function returns <tt>true</tt> if the player has the content installed, and <tt>false</tt> if the user does not, but note that the user must also own the DLC, so you should use the additional function of [steam_user_owns_dlc](#steam_user_owns_dlc) to check that it is owned as well before using it.
+  If your game has DLC created for it, you can use this function to check and see whether the user has installed it before accessing any files associated with it. The function returns true if the player has the content installed, and false if the user does not, but note that the user must also own the DLC, so you should use the additional function of [steam_user_owns_dlc](#steam_user_owns_dlc) to check that it is owned as well before using it.
 
 <br>
 

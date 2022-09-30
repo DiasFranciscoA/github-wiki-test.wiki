@@ -248,7 +248,7 @@ for (var i = 0; i < info_num; i++)
     }
 }
 ```
-  The above code will check all you friends to see if anyone of them is playing the same game as you are ([steam_get_app_id](#steam_get_app_id)) and check if they have an open lobbies and if so we can request to join the lobby they are in using [steam_lobby_join_id](#steam_lobby_join_id).
+  The above code will check all you friends to see if anyone of them is playing the same game as you are ([steam_get_app_id](General#steam_get_app_id)) and check if they have an open lobbies and if so we can request to join the lobby they are in using [steam_lobby_join_id](Lobbies#steam_lobby_join_id).
 
   <!-- KEYWORDS
 steam_stats_ready
@@ -268,8 +268,8 @@ steam_stats_ready
 # steam_get_user_avatar
 
   Fetches an avatar for the specified user ID. 
-  Returns <tt>0</tt> if no avatar is set for the user;<br>
-      Returns <tt>-1</tt> if the request is pending, in which case an [Steam Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Steam.htm) will be triggered.
+  Returns `0` if no avatar is set for the user;<br>
+      Returns `-1` if the request is pending, in which case an [Steam Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Steam.htm) will be triggered.
   Returns positive IDs if the avatar is ready, this id is to be used with the following function:
 
 * [steam_image_get_bgra](#steam_image_get_bgra)
@@ -287,7 +287,7 @@ steam_get_user_avatar(userID, avatar_size);
 |Argument|Type|Description|
 |----|----|----|
 |userID|int64|The user Steam unique identifier|
-|avatar_size|[AvatarSize](#AvatarSize)|The size of the avatar to be requested|
+|avatar_size|[AvatarSize](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\Steamworks\Modules\Social\Constants\AvatarSize.htm)|The size of the avatar to be requested|
 
 <br>
 
@@ -312,7 +312,7 @@ Asynchronous Steam Event
 |user_id|int64|The associated user's ID|
 |image|real|The image ID that would otherwise be returned by the function|
 |width|real|The image width, in pixels|
-|height|real|The image height, in pixels****|
+|height|real|The image height, in pixels **** |
 
 <br>
 
@@ -346,7 +346,7 @@ if (l_img > 0)
 }
 
 ```
-  In the code above we query for the current user&#39;s ([steam_get_user_steam_id](#steam_get_user_steam_id)) avatar, this function this function will either return:
+  In the code above we query for the current user&#39;s ([steam_get_user_steam_id](General#steam_get_user_steam_id)) avatar, this function this function will either return:
 
 * the handle to the function (return value greater than zero): in this case we follow by getting size information ([steam_image_get_size](#steam_image_get_size)), creating a buffer and and getting the avatar image RBGA data into the buffer ([steam_image_get_rgba](#steam_image_get_rgba)) and lastely creating a sprite from said buffer.
 * no handle at all (return value equal to zero): in this case there is no avatar image for the specified used.
@@ -508,7 +508,7 @@ if (l_img > 0)
 }
 
 ```
-  In the code above we query for the current user&#39;s ([steam_get_user_steam_id](#steam_get_user_steam_id)) avatar data and place it inside a buffer (with the RGBA color format).
+  In the code above we query for the current user&#39;s ([steam_get_user_steam_id](General#steam_get_user_steam_id)) avatar data and place it inside a buffer (with the RGBA color format).
   For a more extensive example refer to the [steam_get_user_avatar](#steam_get_user_avatar) function.
 
   <!-- KEYWORDS
@@ -588,7 +588,7 @@ if (l_img > 0)
 }
 
 ```
-  In the code above we query for the current user&#39;s ([steam_get_user_steam_id](#steam_get_user_steam_id)) avatar data and place it inside a buffer (with the BGRA color format).
+  In the code above we query for the current user&#39;s ([steam_get_user_steam_id](General#steam_get_user_steam_id)) avatar data and place it inside a buffer (with the BGRA color format).
   For a more extensive example refer to the [steam_get_user_avatar](#steam_get_user_avatar) function.
 
 

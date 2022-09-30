@@ -11,20 +11,20 @@
 
   These functions are provided for handling sending and receiving packets:
 
-* [steam_net_packet_get_data](Functions/Packet_IO#steam_net_packet_get_data)
-* [steam_net_packet_get_sender_id](Functions/Packet_IO#steam_net_packet_get_sender_id)
-* [steam_net_packet_get_size](Functions/Packet_IO#steam_net_packet_get_size)
-* [steam_net_packet_receive](Functions/Packet_IO#steam_net_packet_receive)
-* [steam_net_packet_send](Functions/Packet_IO#steam_net_packet_send)
-* [steam_net_packet_set_type](Functions/Packet_IO#steam_net_packet_set_type)
+* [steam_net_packet_get_data](#steam_net_packet_get_data)
+* [steam_net_packet_get_sender_id](#steam_net_packet_get_sender_id)
+* [steam_net_packet_get_size](#steam_net_packet_get_size)
+* [steam_net_packet_receive](#steam_net_packet_receive)
+* [steam_net_packet_send](#steam_net_packet_send)
+* [steam_net_packet_set_type](#steam_net_packet_set_type)
 
 ## Session
 
   The following functions allow handling P2P sessions:
 
-* [steam_net_accept_p2p_session](Functions/Session#steam_net_accept_p2p_session)
-* [steam_net_close_p2p_session](Functions/Session#steam_net_close_p2p_session)
-* [steam_net_set_auto_accept_p2p_sessions](Functions/Session#steam_net_set_auto_accept_p2p_sessions)
+* [steam_net_accept_p2p_session](#steam_net_accept_p2p_session)
+* [steam_net_close_p2p_session](#steam_net_close_p2p_session)
+* [steam_net_set_auto_accept_p2p_sessions](#steam_net_set_auto_accept_p2p_sessions)
 
 ## Constants
 
@@ -186,7 +186,7 @@ while (steam_net_packet_receive())
 # steam_net_packet_receive
 
   Attempts to get the next packet from Steam API and returns whether successfully done so.
-  Other <tt>steam_net_</tt> functions can then be used to get packet information/contents.
+  Other steam_net_ functions can then be used to get packet information/contents.
 
 <br>
 
@@ -238,8 +238,8 @@ steam_net_packet_send(user_id, buffer, size, packet_type)
 
 |Argument|Type|Description|
 |----|----|----|
-|**user_id**|int64|The target user to send the packet to|
-|**buffer**|real|Buffer that contains the raw byte array for the packet data to send|
+| **user_id** |int64|The target user to send the packet to|
+| **buffer** |real|Buffer that contains the raw byte array for the packet data to send|
 |size|real|The size of data to send (default -1, sends the entire buffer) :eight_pointed_black_star: OPTIONAL|
 |packet_type|[PacketType](#PacketType)|The type of packet to be used :eight_pointed_black_star: OPTIONAL|
 
@@ -403,7 +403,7 @@ if (global.chat_closed)
 
 # steam_net_set_auto_accept_p2p_sessions
 
-  Sets whether to auto-accept session requests coming from players in the same lobby. This is enabled by default for convenience. If you disable it, you will need to handle the async event when someone uses the [steam_lobby_join_id](#steam_lobby_join_id) function.
+  Sets whether to auto-accept session requests coming from players in the same lobby. This is enabled by default for convenience. If you disable it, you will need to handle the async event when someone uses the [steam_lobby_join_id](Lobbies#steam_lobby_join_id) function.
 
 <br>
 

@@ -71,7 +71,7 @@ if (steam_initialised())
     }
 }
 ```
-  The above code will set a global variable to <tt>true</tt> if the Steam client API is correctly initialised, along with the Steam statistics and overlay functionality, or it will set the variable to <tt>false</tt> otherwise.
+  The above code will set a global variable to true if the Steam client API is correctly initialised, along with the Steam statistics and overlay functionality, or it will set the variable to false otherwise.
 
   <!-- KEYWORDS
 steam_initialised
@@ -122,7 +122,7 @@ if steam_initialised()
     }
 }
 ```
-  The above code will set a global variable to <tt>true</tt> if the Steam client API is correctly initialised, along with the Steam statistics and overlay functionality, or it will set the variable to <tt>false</tt> otherwise.
+  The above code will set a global variable to true if the Steam client API is correctly initialised, along with the Steam statistics and overlay functionality, or it will set the variable to false otherwise.
 
   <!-- KEYWORDS
 steam_stats_ready
@@ -141,7 +141,7 @@ steam_stats_ready
 
 # steam_get_app_id
 
-  This function is used retrieve the unique app ID that Steam assigns for your game, which is required for using some of the [User Generated Content](#UGC) functions.
+  This function is used retrieve the unique app ID that Steam assigns for your game, which is required for using some of the [User Generated Content](UGC#UGC) functions.
 
 <br>
 
@@ -186,7 +186,7 @@ steam_get_app_id
 
 # steam_get_user_account_id
 
-  This function is used retrieve the unique User ID that Steam assigns to each user, which is required for using some of the [User Generated Content](#UGC) functions.
+  This function is used retrieve the unique User ID that Steam assigns to each user, which is required for using some of the [User Generated Content](UGC#UGC) functions.
 
 <br>
 

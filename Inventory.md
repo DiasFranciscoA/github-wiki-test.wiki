@@ -64,8 +64,8 @@
 
   These are the structures used by this API:
 
-* [InventoryItemConsumptionData](Structures#InventoryItemConsumptionData)
-* [InventoryItemCreationData](Structures#InventoryItemCreationData)
+* [InventoryItemConsumptionData](#InventoryItemConsumptionData)
+* [InventoryItemCreationData](#InventoryItemCreationData)
 
 
 <br><br>
@@ -397,7 +397,7 @@ steam_inventory_start_purchase(array);
 
 |Argument|Type|Description|
 |----|----|----|
-|array|array<[InventoryItemCreationData](Structures#InventoryItemCreationData)>|An array of [structs](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Structs.htm) representing items to be purchased (see [InventoryItemCreationData](Structures#InventoryItemCreationData))|
+|array|array<[InventoryItemCreationData](#InventoryItemCreationData)>|An array of [structs](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Structs.htm) representing items to be purchased (see [InventoryItemCreationData](#InventoryItemCreationData))|
 
 <br>
 
@@ -583,8 +583,8 @@ steam_inventory_exchange_items(create_arr, destroy_arr);
 
 |Argument|Type|Description|
 |----|----|----|
-|create_arr|array<[InventoryItemCreationData](Structures#InventoryItemCreationData)>|An array of [structs](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Structs.htm) representing items to be created (see [InventoryItemCreationData](Structures#InventoryItemCreationData))|
-|destroy_arr|array<[InventoryItemConsumptionData](Structures#InventoryItemConsumptionData)>|An array of [structs](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Structs.htm) representing items to be consumed (see [InventoryItemConsumptionData](Structures#InventoryItemConsumptionData))|
+|create_arr|array<[InventoryItemCreationData](#InventoryItemCreationData)>|An array of [structs](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Structs.htm) representing items to be created (see [InventoryItemCreationData](#InventoryItemCreationData))|
+|destroy_arr|array<[InventoryItemConsumptionData](#InventoryItemConsumptionData)>|An array of [structs](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Structs.htm) representing items to be consumed (see [InventoryItemConsumptionData](#InventoryItemConsumptionData))|
 
 <br>
 
@@ -688,7 +688,7 @@ steam_inventory_generate_items(create_arr);
 
 |Argument|Type|Description|
 |----|----|----|
-|create_arr|array<[InventoryItemCreationData](Structures#InventoryItemCreationData)>|An array of [structs](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Structs.htm) representing items to be created (see [InventoryItemCreationData](Structures#InventoryItemCreationData))|
+|create_arr|array<[InventoryItemCreationData](#InventoryItemCreationData)>|An array of [structs](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Structs.htm) representing items to be created (see [InventoryItemCreationData](#InventoryItemCreationData))|
 
 <br>
 
@@ -965,7 +965,7 @@ steam_inventory_remove_property(handle, item_id, "invisible")
 steam_inventory_submit_update_properties(handle)
 ```
   The code above provides a simple sample on how to set/removed some properties.
-  Starting with a [steam_inventory_start_update_properties](#steam_inventory_start_update_properties) then mutliple calls to set/remove property functions:
+  Starting with a [steam_inventory_start_update_properties](#steam_inventory_start_update_properties) then multiple calls to set/remove property functions:
 
 * [steam_inventory_set_property_bool](#steam_inventory_set_property_bool)
 * [steam_inventory_set_property_float](#steam_inventory_set_property_float)
@@ -1451,7 +1451,7 @@ var timestamp = steam_inventory_result_get_unix_timestamp(inv_result);
 # steam_inventory_start_update_properties
 
   Starts a transaction request to update dynamic properties on items for the current user.
-  Returns a <tt>steam_inventory_update_handle</tt> that can be used with the following functions:
+  Returns a steam_inventory_update_handle that can be used with the following functions:
 
 * [steam_inventory_remove_property](#steam_inventory_remove_property)
 * [steam_inventory_set_property_bool](#steam_inventory_set_property_bool)
@@ -1821,87 +1821,6 @@ steam_inventory_submit_update_properties(handle)
 * [steam_inventory_remove_property](#steam_inventory_remove_property)
 
   Finishing with the submition of the update using the function call [steam_inventory_submit_update_properties](#steam_inventory_submit_update_properties).
-
-
-<br><br>
-
----
-
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-# steam_inventory_submit_update_properties
-
-  Submits the transaction request to modify [dynamic properties](https://partner.steamgames.com/doc/features/inventory/dynamicproperties) on items for the current user. See [StartUpdateProperties](https://partner.steamgames.com/doc/api/ISteamInventory#StartUpdateProperties).
-
-> **:warning: IMPORTANT**
->
->  You must call [steam_inventory_result_destroy](#steam_inventory_result_destroy) on the returned async result ID when you are done with it.
-
-> **:eight_pointed_black_star: EXTERNAL**
->
-> A wrapper around [SubmitUpdateProperties](https://partner.steamgames.com/doc/api/ISteamInventory#SubmitUpdateProperties).
-
-<br>
-
-**Syntax:**
-
-```gml
-steam_inventory_submit_update_properties(handle);
-```
-
-|Argument|Type|Description|
-|----|----|----|
-|handle|real|The update handle corresponding to the transaction request|
-
-<br>
-
-**Returns:**
-
-```gml
-real
-```
-
-<br>
-
-**Triggers:**
-
-```gml
-Asynchronous Steam Event
-```
-
-|Key|Type|Description|
-|----|----|----|
-|event_type|string|The string value `"inventory_result_ready"`|
-|success|bool|Whether the async action succeeded|
-|result|[InventoryResultStatus](#InventoryResultStatus)|The status code as returned by [steam_inventory_result_get_status](#steam_inventory_result_get_status)|
-|handle|real|The associated async result ID, which can be used to tell apart what result this event is for.|
-
-<br>
-
-**Example:**
-
-```gml
-var handle = steam_inventory_start_update_properties()
-steam_inventory_set_property_bool(handle, item_id, "invisible", true)
-steam_inventory_set_property_float(handle, item_id, "power", 123.54)
-steam_inventory_set_property_int(handle, item_id, "uses", 5)
-steam_inventory_set_property_string(handle, item_id, "name", "Big Sword")
-...
-steam_inventory_remove_property(handle, item_id, "invisible")
-...
-steam_inventory_submit_update_properties(handle)
-```
-  The code above provides a simple sample on how to set/removed some properties.
-  Starting with a [steam_inventory_start_update_properties](#steam_inventory_start_update_properties) then mutliple calls to set/remove property functions:
-
-* [steam_inventory_set_property_bool](#steam_inventory_set_property_bool)
-* [steam_inventory_set_property_float](#steam_inventory_set_property_float)
-* [steam_inventory_set_property_int](#steam_inventory_set_property_int)
-* [steam_inventory_set_property_string](#steam_inventory_set_property_string)
-* [steam_inventory_remove_property](#steam_inventory_remove_property)
-
-  Finishing with the submition of the update using the function call [steam_inventory_submit_update_properties](#steam_inventory_submit_update_properties). For an example on how to use the [Steam Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Steam.htm) to read the callback response, refer to the function [steam_inventory_get_all_items](#steam_inventory_get_all_items).
 
 
 <br><br>

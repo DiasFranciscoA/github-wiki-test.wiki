@@ -12,7 +12,7 @@
 * [steam_is_screenshot_requested](#steam_is_screenshot_requested)
 * [steam_send_screenshot](#steam_send_screenshot)
 
-  Before using any of the built in functions for the Steam UGC (**U**ser **G**enerated **C**ontent) API you need to have set up your game correctly from the Steam dashboard and you should have read through the required documentation found here:
+  Before using any of the built in functions for the Steam UGC ( **U** ser **G** enerated **C** ontent) API you need to have set up your game correctly from the Steam dashboard and you should have read through the required documentation found here:
 
 * [Sharing User Generated Content](https://partner.steamgames.com/documentation/ugc#Tech)
 
@@ -20,18 +20,18 @@
 >
 > You need to have your game accepted for the Steam online store and have access to the developer areas of the Steam API documentation.
 
-  All subscribed UGC items will be downloaded by the Steam client automatically, and you should have code in the [Steam Asynchronous Event](#Steam) to catch this and store the ID of the UGC that has been downloaded for use in the other UGC functions.
+  All subscribed UGC items will be downloaded by the Steam client automatically, and you should have code in the [Steam Asynchronous Event](E:\Source\YoYoExtensionDocumentation\The_Asset_Editors\Object_Properties\Async_Events\Steam.htm) to catch this and store the ID of the UGC that has been downloaded for use in the other UGC functions.
 
 > **:warning: IMPORTANT**
 >
 > Steam UGC IDs can be huge numbers This means that sometimes you may need to store these as a string rather than try and store them as a real value, especially if working with buffers or trying to write the value to a text file (since this will convert it to a simplified standard format like &quot;6.6624e+003&quot; which will cause issues being read back).
 
   The normal workflow for getting UGC into your game would be as follows:
-  <ol>
-    <li>The user would subscribe to an item (either from your game using [steam_ugc_subscribe_item](#steam_ugc_subscribe_item) or from the client/browser). If done from the game you are able to &quot;listen&quot; to the callback from the Steam Async Event.</li>
-    <li>When you get a successful subscription callback this means that your game is now downloading the UGC. You would then check if the item is installed (ie: download completed) with [steam_ugc_get_item_install_info](#steam_ugc_get_item_install_info).</li>
-    <li>If the item is not completely installed, you can use [steam_ugc_get_item_update_info](#steam_ugc_get_item_update_info) to track the download progress.</li>
-  </ol>
+
+1. The user would subscribe to an item (either from your game using [steam_ugc_subscribe_item](#steam_ugc_subscribe_item) or from the client/browser). If done from the game you are able to &quot;listen&quot; to the callback from the Steam Async Event.
+2. When you get a successful subscription callback this means that your game is now downloading the UGC. You would then check if the item is installed (ie: download completed) with [steam_ugc_get_item_install_info](#steam_ugc_get_item_install_info).
+3. If the item is not completely installed, you can use [steam_ugc_get_item_update_info](#steam_ugc_get_item_update_info) to track the download progress.
+
   The following sections explain all the functions required to get UGC functioning in GameMaker Studio 2:
 
 ## Creating And Editing Content
@@ -113,8 +113,8 @@ ugc_functions
 
 # steam_is_screenshot_requested
 
-  This function will poll the Steam API to see if the key for taking a screenshot of the game has been pressed. The function will only return <tt>true</tt> for one step (game tick) when the key is pressed, and will return`false` at all other times.
-  Please note that if the screenshot key is pressed, this function will only return `true` once for each step that it is pressed, and return `false` for any subsequent calls <em>within the same step</em>. For example, if a screenshot is requested in the current frame and you call this function in the Step event to find that out, you will get `true`; however, if you call it again in Draw GUI to check whether a screenshot was requested, you will get `false` as the function had already been &quot;used up&quot; in the Step event. To use the function&#39;s return value multiple times within the same frame, it is recommended to store it in a variable and read that instead of calling the function again.
+  This function will poll the Steam API to see if the key for taking a screenshot of the game has been pressed. The function will only return `true` for one step (game tick) when the key is pressed, and will return`false` at all other times.
+  Please note that if the screenshot key is pressed, this function will only return `true` once for each step that it is pressed, and return `false` for any subsequent calls *within the same step* . For example, if a screenshot is requested in the current frame and you call this function in the Step event to find that out, you will get `true`; however, if you call it again in Draw GUI to check whether a screenshot was requested, you will get `false` as the function had already been &quot;used up&quot; in the Step event. To use the function&#39;s return value multiple times within the same frame, it is recommended to store it in a variable and read that instead of calling the function again.
 
 > **:information_source: NOTE**
 >
@@ -261,8 +261,8 @@ Asynchronous Steam Event
 |id|real|The asynchronous request ID|
 |event_type|string|The string value `"ugc_create_item"`|
 |result|real|This will either be the GML constant `ugc_result_success` or some other real number (see the[Steam docs](https://partner.steamgames.com/doc/api/steam_api#EResult), for more details)|
-|legal_agreement_required|bool|Will be <tt>true</tt> or <tt>false</tt> (see the [Steam docs](https://partner.steamgames.com/documentation/ugc#Legal) for more details)|
-|published_file_id|int64|This key holds the unique published ID for the item (you may need to cast it using the [int64()](#int64) function)|
+|legal_agreement_required|bool|Will be `true` or `false` (see the [Steam docs](https://partner.steamgames.com/documentation/ugc#Legal) for more details)|
+|published_file_id|int64|This key holds the unique published ID for the item (you may need to cast it using the [int64()](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\Variable_Functions\int64.htm) function)|
 
 <br>
 
@@ -830,7 +830,7 @@ Asynchronous Steam Event
 |id|real|The asynchronous request ID|
 |event_type|string|The string value `"ugc_update_item"`|
 |result|real|This will either be the GML constant `ugc_result_success` or some other real number (see the[Steam docs](https://partner.steamgames.com/doc/api/steam_api#EResult), for more details)|
-|legal_agreement_required|bool|Will be <tt>true</tt> or <tt>false</tt> (see the [Steam docs](https://partner.steamgames.com/documentation/ugc#Legal) for more details)|
+|legal_agreement_required|bool|Will be `true` or `false` (see the [Steam docs](https://partner.steamgames.com/documentation/ugc#Legal) for more details)|
 
 <br>
 
@@ -928,7 +928,7 @@ var uploadMap = ds_map_create();
 
   ds_map_destroy(uploadMap);
 ```
-    The above code will query the upload status of the item indexed in the global variable &quot;itemHandle&quot;, using a <tt>DS Map</tt> to store the information. This is then parsed and the resulting values drawn to the screen.
+    The above code will query the upload status of the item indexed in the global variable &quot;itemHandle&quot;, using a `DS Map` to store the information. This is then parsed and the resulting values drawn to the screen.
 
     <!-- KEYWORDS
 steam_ugc_get_item_update_progress
@@ -1118,7 +1118,7 @@ steam_ugc_num_subscribed_items
 # steam_ugc_get_subscribed_items
 
     This function will populate a DS list with all the published file IDs for the items that the user is currently subscribed to. You must first create the list and store the index in a variable, then pass this to the function.
-    The function will return <tt></tt>`true` if everything is correct and the Steam API is initialized, or `false` if there is an error.
+    The function will return ```true` if everything is correct and the Steam API is initialized, or `false` if there is an error.
 
 <br>
 
@@ -1184,7 +1184,7 @@ steam_ugc_get_item_install_info(published_file_id, info_map);
 |Key|Type|Description|
 |----|----|----|
 |size_on_disk|real|The file size on disk (in bytes)|
-|legacy_item|bool|Will be <tt>true</tt> or <tt>false</tt> depending on whether it is a legacy file or not|
+|legacy_item|bool|Will be `true` or `false` depending on whether it is a legacy file or not|
 |folder|string|This is the full path to the installed content ( please refer to "Item Installation" in Steam SDK docs, as "legacy" items uploaded with the old method, are treated differently)|
 
 <br>
@@ -1204,7 +1204,7 @@ var item_map = ds_map_create();
 
   steam_ugc_get_item_install_info(global.fileID, item_map);
 ```
-    The above code will query the install status of the item indexed in the global variable &quot;fileID&quot;, using a <tt>DS Map</tt> to store the information.
+    The above code will query the install status of the item indexed in the global variable &quot;fileID&quot;, using a `DS Map` to store the information.
 
     <!-- KEYWORDS
 steam_ugc_get_item_install_info
@@ -1274,7 +1274,7 @@ var info_map = ds_map_create();
 
   }
 ```
-    The above code will query the download status of the item indexed in the global variable &quot;fileID&quot;, using a <tt>DS Map</tt> to store the information.
+    The above code will query the download status of the item indexed in the global variable &quot;fileID&quot;, using a `DS Map` to store the information.
 
     <!-- KEYWORDS
 steam_ugc_get_item_update_info
@@ -1328,7 +1328,7 @@ Asynchronous Steam Event
 |id|real|The asynchronous request ID|
 |event_type|string|The string value `"ugc_item_details"`|
 |result|real|This will either be the GML constant `ugc_result_success` or some other real number (see the[Steam docs](https://partner.steamgames.com/doc/api/steam_api#EResult), for more details)|
-|cached_data|bool|Will be <tt>true</tt> if the returned details are from the local cache or <tt>false</tt> if they are taken from the server|
+|cached_data|bool|Will be `true` if the returned details are from the local cache or `false` if they are taken from the server|
 |published_file_id|int64|This key holds the unique published ID for the item (you may need to cast it using the [int64](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Variable_Functions/int64.htm) function)|
 |file_type|string|The type of file used|
 |creator_app_id|real|The Steam ID of the item creator|
@@ -1359,7 +1359,7 @@ Asynchronous Steam Event
 
 **Extended Example:**
 
-  In this example we send off a details request for an item and then parse the resulting <tt>async_load</tt> DS map to set some variables. First we send of the request:
+  In this example we send off a details request for an item and then parse the resulting `async_load` DS map to set some variables. First we send of the request:
 
 ```gml
 steam_details = steam_ugc_request_item_details(global.fileID, 60);
@@ -1714,7 +1714,7 @@ steam_ugc_create_query_all_ex
 
 # steam_ugc_query_set_cloud_filename_filter
 
-  This function can be used to further filter any given UGC query, specifically to check and see if a Workshop item file name must match or not. The query handle is the value returned when you created the query (using, for example, [steam_ugc_create_query_user](#steam_ugc_create_query_user)) and the second argument is either `true` or`false`<tt> </tt>depending on whether you require the file names to match.
+  This function can be used to further filter any given UGC query, specifically to check and see if a Workshop item file name must match or not. The query handle is the value returned when you created the query (using, for example, [steam_ugc_create_query_user](#steam_ugc_create_query_user)) and the second argument is either `true` or`false`` `depending on whether you require the file names to match.
   The function will return `true` if the query filter was correctly set, or `false` otherwise.
 
 <br>
@@ -1769,7 +1769,7 @@ steam_ugc_query_set_cloud_filename_filter
 
 # steam_ugc_query_set_match_any_tag
 
-  This function can be used to further filter any given UGC query, specifically to switch on or off tag matching. The query handle is the value returned when you created the query (using, for example, [steam_ugc_create_query_user](#steam_ugc_create_query_user)) and the second argument is either `true` or`false`<tt></tt>depending on whether you require a check for matching tags.
+  This function can be used to further filter any given UGC query, specifically to switch on or off tag matching. The query handle is the value returned when you created the query (using, for example, [steam_ugc_create_query_user](#steam_ugc_create_query_user)) and the second argument is either `true` or`false```depending on whether you require a check for matching tags.
   The function will return `true` if the query filter was correctly set, or `false` otherwise.
 
 <br>
@@ -2040,7 +2040,7 @@ steam_ugc_query_add_excluded_tag
 
 # steam_ugc_query_set_return_long_description
 
-  This function can be used to further filter any given UGC query, specifically to retrieve the long description text in the call back event triggered when the query was sent. The query handle is the value returned when you created the query (using, for example,  [steam_ugc_create_query_user](#steam_ugc_create_query_user)) and the second argument is either `true` or`false`<tt></tt>.
+  This function can be used to further filter any given UGC query, specifically to retrieve the long description text in the call back event triggered when the query was sent. The query handle is the value returned when you created the query (using, for example,  [steam_ugc_create_query_user](#steam_ugc_create_query_user)) and the second argument is either `true` or`false```.
   The function will return `true` if the query filter was correctly set, or `false` otherwise.
 
 <br>
@@ -2093,7 +2093,7 @@ steam_ugc_query_set_return_long_description
 
 # steam_ugc_query_set_return_total_only
 
-  This function can be used to further filter any given UGC query, specifically to request only the number of results without any other information (meaning that the DS map generated by the send function will contain the key &quot;num_results&quot; without any further map data). The query handle is the value returned when you created the query (using, for example,  [steam_ugc_create_query_user](#steam_ugc_create_query_user)) and the second argument is either `true` or`false`<tt></tt>.
+  This function can be used to further filter any given UGC query, specifically to request only the number of results without any other information (meaning that the DS map generated by the send function will contain the key &quot;num_results&quot; without any further map data). The query handle is the value returned when you created the query (using, for example,  [steam_ugc_create_query_user](#steam_ugc_create_query_user)) and the second argument is either `true` or`false```.
   The function will return `true` if the query filter was correctly set, or `false` otherwise.
 
 <br>
@@ -2146,7 +2146,7 @@ steam_ugc_query_set_return_total_only
 
 # steam_ugc_query_set_allow_cached_response
 
-  This function can be used to further filter any given UGC query, specifically to request that the query check the local cache rather than online. The query handle is the value returned when you created the query (using, for example, [steam_ugc_create_query_user](#steam_ugc_create_query_user)) and the second argument is either `true` or`false`<tt></tt><tt></tt>.
+  This function can be used to further filter any given UGC query, specifically to request that the query check the local cache rather than online. The query handle is the value returned when you created the query (using, for example, [steam_ugc_create_query_user](#steam_ugc_create_query_user)) and the second argument is either `true` or`false`````.
   The function will return `true` if the query filter was correctly set, or `false` otherwise.
 
 <br>
@@ -2242,7 +2242,7 @@ Asynchronous Steam Event
 |id|real|The asynchronous request ID|
 |event_type|string|The string value `"ugc_query"`|
 |result|real|This will either be the GML constant `ugc_result_success` or some other real number (see the[Steam docs](https://partner.steamgames.com/doc/api/steam_api#EResult), for more details)|
-|cached_data|bool|Will be <tt>true</tt> if the returned details are from the local cache or <tt>false</tt> if they are taken from the server|
+|cached_data|bool|Will be `true` if the returned details are from the local cache or `false` if they are taken from the server|
 |total_matching|real|The total number of matching results|
 |num_results|real|The number of results returned (max 50)|
 |results_list|DS List ID|A [DS list](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Data_Structures/DS_Lists/DS_Lists.htm) index, where each list entry is a DS Map index containing details of the particular item (see table below)|
@@ -2307,7 +2307,7 @@ steam_ugc_send_query
 
 # steam_ugc_download
 
-  With this function you can download a preview image for any given UGC item. The <tt>ugc_handle</tt> is the unique identifying value for the image (which you can get using the function [steam_ugc_send_query](#steam_ugc_send_query)), and the destination filename is the name (and local path within the Steam sandbox) that you wish to give the image file when the download is complete.
+  With this function you can download a preview image for any given UGC item. The `ugc_handle` is the unique identifying value for the image (which you can get using the function [steam_ugc_send_query](#steam_ugc_send_query)), and the destination filename is the name (and local path within the Steam sandbox) that you wish to give the image file when the download is complete.
   This is an asynchronous function that will return an asynchronous id and trigger the [Steam Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Steam.htm) when the task is finished.
 
 <br>
@@ -2343,7 +2343,7 @@ Asynchronous Steam Event
 |----|----|----|
 |id|real|The asynchronous request ID|
 |event_type|string|The string value `"ugc_create_item"`|
-|result|real|This will either be the GML constant `ugc_result_success` or some other real number (see the[Steam docs](https://partner.steamgames.com/doc/api/steam_api) under **EResult**, for more details)|
+|result|real|This will either be the GML constant `ugc_result_success` or some other real number (see the[Steam docs](https://partner.steamgames.com/doc/api/steam_api) under **EResult** , for more details)|
 |original_filename|string|This key holds the original name of the image file <i>on the server</i> (a string)|
 |dest_filename|string|This key holds the image file name you passed in (a string)|
 |ugc_handle|integer||

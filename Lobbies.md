@@ -11,42 +11,42 @@
 
   These functions are provided for handling the current lobby:
 
-* [steam_lobby_activate_invite_overlay](Functions/Current#steam_lobby_activate_invite_overlay)
-* [steam_lobby_create](Functions/Current#steam_lobby_create)
-* [steam_lobby_get_data](Functions/Current#steam_lobby_get_data)
-* [steam_lobby_get_lobby_id](Functions/Current#steam_lobby_get_lobby_id)
-* [steam_lobby_get_member_count](Functions/Current#steam_lobby_get_member_count)
-* [steam_lobby_get_member_id](Functions/Current#steam_lobby_get_member_id)
-* [steam_lobby_get_owner_id](Functions/Current#steam_lobby_get_owner_id)
-* [steam_lobby_is_owner](Functions/Current#steam_lobby_is_owner)
-* [steam_lobby_join_id](Functions/Current#steam_lobby_join_id)
-* [steam_lobby_leave](Functions/Current#steam_lobby_leave)
-* [steam_lobby_set_data](Functions/Current#steam_lobby_set_data)
-* [steam_lobby_set_joinable](Functions/Current#steam_lobby_set_joinable)
-* [steam_lobby_set_owner_id](Functions/Current#steam_lobby_set_owner_id)
-* [steam_lobby_set_type](Functions/Current#steam_lobby_set_type)
-* [steam_lobby_get_chat_message_data](Functions/Current#steam_lobby_send_chat_message-copy)
-* [steam_lobby_get_chat_message_size](Functions/Current#steam_lobby_get_chat_message_size)
-* [steam_lobby_get_chat_message_text](Functions/Current#steam_lobby_get_chat_message_text)
-* [steam_lobby_send_chat_message](Functions/Current#steam_lobby_send_chat_message)
-* [steam_lobby_send_chat_message_buffer](Functions/Current#steam_lobby_send_chat_message_buffer)
+* [steam_lobby_activate_invite_overlay](#steam_lobby_activate_invite_overlay)
+* [steam_lobby_create](#steam_lobby_create)
+* [steam_lobby_get_data](#steam_lobby_get_data)
+* [steam_lobby_get_lobby_id](#steam_lobby_get_lobby_id)
+* [steam_lobby_get_member_count](#steam_lobby_get_member_count)
+* [steam_lobby_get_member_id](#steam_lobby_get_member_id)
+* [steam_lobby_get_owner_id](#steam_lobby_get_owner_id)
+* [steam_lobby_is_owner](#steam_lobby_is_owner)
+* [steam_lobby_join_id](#steam_lobby_join_id)
+* [steam_lobby_leave](#steam_lobby_leave)
+* [steam_lobby_set_data](#steam_lobby_set_data)
+* [steam_lobby_set_joinable](#steam_lobby_set_joinable)
+* [steam_lobby_set_owner_id](#steam_lobby_set_owner_id)
+* [steam_lobby_set_type](#steam_lobby_set_type)
+* [steam_lobby_get_chat_message_data](#steam_lobby_send_chat_message-copy)
+* [steam_lobby_get_chat_message_size](#steam_lobby_get_chat_message_size)
+* [steam_lobby_get_chat_message_text](#steam_lobby_get_chat_message_text)
+* [steam_lobby_send_chat_message](#steam_lobby_send_chat_message)
+* [steam_lobby_send_chat_message_buffer](#steam_lobby_send_chat_message_buffer)
 
 ## Matchmaking
 
   The following functions allow retrieving and handling lists of public lobbies.
 
-* [steam_lobby_list_add_distance_filter](Functions/Matchmaking#steam_lobby_list_add_distance_filter)
-* [steam_lobby_list_add_near_filter](Functions/Matchmaking#steam_lobby_list_add_near_filter)
-* [steam_lobby_list_add_numerical_filter](Functions/Matchmaking#steam_lobby_list_add_numerical_filter)
-* [steam_lobby_list_add_string_filter](Functions/Matchmaking#steam_lobby_list_add_string_filter)
-* [steam_lobby_list_request](Functions/Matchmaking#steam_lobby_list_request)
-* [steam_lobby_list_get_count](Functions/Matchmaking#steam_lobby_list_get_count)
-* [steam_lobby_list_get_data](Functions/Matchmaking#steam_lobby_list_get_data)
-* [steam_lobby_list_get_lobby_id](Functions/Matchmaking#steam_lobby_list_get_lobby_id)
-* [steam_lobby_list_get_lobby_member_count](Functions/Matchmaking#steam_lobby_list_get_lobby_member_count)
-* [steam_lobby_list_get_lobby_member_id](Functions/Matchmaking#steam_lobby_list_get_lobby_member_id)
-* [steam_lobby_list_get_lobby_owner_id](Functions/Matchmaking#steam_lobby_list_get_lobby_owner_id)
-* [steam_lobby_list_is_loading](Functions/Matchmaking#steam_lobby_list_is_loading)
+* [steam_lobby_list_add_distance_filter](#steam_lobby_list_add_distance_filter)
+* [steam_lobby_list_add_near_filter](#steam_lobby_list_add_near_filter)
+* [steam_lobby_list_add_numerical_filter](#steam_lobby_list_add_numerical_filter)
+* [steam_lobby_list_add_string_filter](#steam_lobby_list_add_string_filter)
+* [steam_lobby_list_request](#steam_lobby_list_request)
+* [steam_lobby_list_get_count](#steam_lobby_list_get_count)
+* [steam_lobby_list_get_data](#steam_lobby_list_get_data)
+* [steam_lobby_list_get_lobby_id](#steam_lobby_list_get_lobby_id)
+* [steam_lobby_list_get_lobby_member_count](#steam_lobby_list_get_lobby_member_count)
+* [steam_lobby_list_get_lobby_member_id](#steam_lobby_list_get_lobby_member_id)
+* [steam_lobby_list_get_lobby_owner_id](#steam_lobby_list_get_lobby_owner_id)
+* [steam_lobby_list_is_loading](#steam_lobby_list_is_loading)
 
 ## Constants
 
@@ -220,7 +220,7 @@ bool
 chat_message_buf = buffer_create(steam_lobby_max_chat_message_size, buffer_fixed, 1);
 steam_lobby_get_chat_message_data(_msg_index, chat_message_buf)
 ```
-  The code above will get the current message data and place it into a buffer (resizing if required and allowed, ie.: **buffer_grow**).
+  The code above will get the current message data and place it into a buffer (resizing if required and allowed, ie.: **buffer_grow** ).
 
 
 <br><br>
@@ -751,7 +751,7 @@ if (type == "lobby_chat_message")
 }
 
 ```
-  In the example we are simply caching the data into variables notice that use use the function [steam_get_user_persona_name_sync](#steam_get_user_persona_name_sync) and [steam_lobby_get_chat_message_text](#steam_lobby_get_chat_message_text) to get both the user name and the text inside the message, respectively.
+  In the example we are simply caching the data into variables notice that use use the function [steam_get_user_persona_name_sync](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\Steamworks\Modules\General\steam_get_user_persona_name_sync.htm) and [steam_lobby_get_chat_message_text](#steam_lobby_get_chat_message_text) to get both the user name and the text inside the message, respectively.
 
 
 <br><br>
@@ -827,7 +827,7 @@ if (type == "lobby_chat_message")
 }
 
 ```
-  In the example we are simply caching the data into variables notice that use use the function [steam_get_user_persona_name_sync](#steam_get_user_persona_name_sync) and [steam_lobby_get_chat_message_data](#steam_lobby_send_chat_message-copy) to get both the user name and the data inside the message, respectively.
+  In the example we are simply caching the data into variables notice that use use the function [steam_get_user_persona_name_sync](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\Steamworks\Modules\General\steam_get_user_persona_name_sync.htm) and [steam_lobby_get_chat_message_data](#steam_lobby_send_chat_message-copy) to get both the user name and the data inside the message, respectively.
 
 
 <br><br>
@@ -906,7 +906,7 @@ steam_lobby_set_joinable(joinable);
 
 |Argument|Type|Description|
 |----|----|----|
-|joinable|bool|Allow (**true**) or prevent (**false**) users from joining this lobby|
+|joinable|bool|Allow ( **true** ) or prevent ( **false** ) users from joining this lobby|
 
 <br>
 
@@ -1078,7 +1078,7 @@ steam_lobby_list_request();
 
 # steam_lobby_list_add_near_filter
 
-  Sorts the results based on how close their field&#39;s (<tt>key</tt>)&#39;s value is to the provided one.
+  Sorts the results based on how close their field&#39;s (key)&#39;s value is to the provided one.
 
 > **:information_source: NOTE**
 >
@@ -1132,7 +1132,7 @@ steam_lobby_list_request();
 
 > **:information_source: NOTE**
 >
-> Lobbies without the given field (<tt>key</tt>) will be excluded.
+> Lobbies without the given field (key) will be excluded.
 
 <br>
 
@@ -1183,7 +1183,7 @@ steam_lobby_list_request();
 
 > **:information_source: NOTE**
 >
-> Lobbies without the given field (<tt>key</tt>) will be assumed to have it as `&quot;&quot;`.
+> Lobbies without the given field (`key`) will be assumed to have it as `&quot;&quot;`.
 
 <br>
 
@@ -1376,7 +1376,7 @@ for(var a = 0; a < steam_lobby_list_get_count(); a++)
 
 # steam_lobby_list_get_lobby_member_count
 
-  Gets the number of users in a lobby.****
+  Gets the number of users in a lobby. **** 
 
 > **:information_source: NOTE**
 >

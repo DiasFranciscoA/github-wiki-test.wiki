@@ -46,7 +46,7 @@ cloud_functions
 
 # steam_is_cloud_enabled_for_app
 
-  With this function you can check to make sure that the Steam Cloud service is enabled for your game. It will return <tt>true</tt> if it is and <tt>false</tt> otherwise.
+  With this function you can check to make sure that the Steam Cloud service is enabled for your game. It will return true if it is and false otherwise.
 
 > **:warning: IMPORTANT**
 >
@@ -97,7 +97,7 @@ steam_is_cloud_enabled_for_app
 
 # steam_is_cloud_enabled_for_account
 
-  With this function you can check to make sure that the Steam Cloud service is enabled by the user in their Steam Client settings. It will return <tt>true</tt> if it is and <tt>false</tt> otherwise.
+  With this function you can check to make sure that the Steam Cloud service is enabled by the user in their Steam Client settings. It will return true if it is and false otherwise.
 
 > **:warning: IMPORTANT**
 >
@@ -129,7 +129,7 @@ if (steam_is_cloud_enabled_for_account())
     steam_file_share("Save.txt");
 }
 ```
-  The above code checks to see if the user has the Steam Cloud enabled and if it returns <tt>true</tt>, it will then synchronize the given file.
+  The above code checks to see if the user has the Steam Cloud enabled and if it returns true, it will then synchronize the given file.
 
   <!-- KEYWORDS
 steam_is_cloud_enabled_for_account
@@ -246,7 +246,7 @@ steam_get_quota_free
 
 # steam_file_exists
 
-  With this function you can check to see if a file from the Steam Cloud exists or not, with a return value of <tt>true</tt> if it exists, or <tt>false</tt> otherwise.
+  With this function you can check to see if a file from the Steam Cloud exists or not, with a return value of true if it exists, or false otherwise.
 
 <br>
 
@@ -346,7 +346,7 @@ steam_file_size
 
 # steam_file_persisted
 
-  With this function you can check the given file to see if it has been synchronized with the Steam Cloud. A return value of <tt>true</tt> means that it is, while <tt>false</tt> means it is not.
+  With this function you can check the given file to see if it has been synchronized with the Steam Cloud. A return value of true means that it is, while false means it is not.
 
 <br>
 
