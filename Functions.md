@@ -62,11 +62,7 @@ else
 }
 
 ```
-<<<<<<< HEAD
   The code sample above triggers the mobile device camera overlay that will allow users to take a photo. This photo path can be later caught inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
-=======
-The code sample above triggers the mobile device camera overlay that will allow users to take a photo. This photo path can be later caught inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
->>>>>>> master
 
 ```gml
 if(async_load[?"type"] == "MobileMedia_Camera_Open")
@@ -125,12 +121,7 @@ Asynchronous Social Event
 ```gml
 MobileMedia_Gallery_Open()
 ```
-<<<<<<< HEAD
   The code sample above triggers the mobile device gallery overlay, allowing the user to select a pohto, this will later trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
-=======
-  <p style="text-align: left; ">
-The code sample above triggers the mobile device gallery overlay, allowing the user to select a pohto, this will later trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
->>>>>>> master
 
 ```gml
 if(async_load[?"type"] == "MobileMedia_Gallery_Open")
