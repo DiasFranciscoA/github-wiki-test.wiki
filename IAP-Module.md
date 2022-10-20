@@ -471,8 +471,8 @@ ms_iap_EnumeratePackages(package_kind, scope);
 
 |Argument|Type|Description|
 |----|----|----|
-|package_kind|constant|The value that indicates whether to enumerate app packages or content packages (see [Package Kinds](#Package_Kinds)).|
-|scope|constant|The scope of the installation packages (see **[Package Scopes](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GDK_Extension\API\Modules\IAP\Constants\Package_Scope.htm#main_header)** ).|
+|package_kind|constant|The value that indicates whether to enumerate app packages or content packages (see [Package Kinds](#Package-Kinds)).|
+|scope|constant|The scope of the installation packages (see **[Package Scopes](#Package-Scope)** ).|
 
 <br>
 
@@ -495,7 +495,7 @@ Asynchronous In-App Purchase Event
 |type|string|The string value `"ms_iap_EnumeratePackages_result"`.|
 |id|real|The asynchronous request ID.|
 |status|bool|Whether or not the asynchronous request succeeded.|
-|results|array|An array of [Package Details](#Package_Details) structs.|
+|results|array|An array of [Package Details](#Package-Details) structs.|
 
 <br>
 
@@ -518,7 +518,7 @@ if (async_load[? "type"] == "ms_iap_EnumeratePackages_result")
     }
 }
 ```
-  The code above matches the response against the correct event **type** and **id** , printing to the debug console an array will all the [Package Details](#Package_Details) structs.
+  The code above matches the response against the correct event **type** and **id** , printing to the debug console an array will all the [Package Details](#Package-Details) structs.
 
 
 <br><br>
@@ -543,7 +543,7 @@ ms_iap_MountPackage(package_id);
 
 |Argument|Type|Description|
 |----|----|----|
-|package_id|string|A string that uniquely identifies the installed package on the disk. Pass in the **packageIdentifier** field from the [Package Details](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GDK_Extension\API\Modules\IAP\Structures\Package_Details.htm#h) struct returned from the [ms_iap_EnumeratePackages](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GDK_Extension\API\Modules\IAP\Functions\ms_iap_EnumeratePackages.htm#h) async callback.|
+|package_id|string|A string that uniquely identifies the installed package on the disk. Pass in the **packageIdentifier** field from the [Package Details](#Package-Details) struct returned from the [ms_iap_EnumeratePackages](#ms_iap_EnumeratePackages) async callback.|
 
 <br>
 
@@ -639,7 +639,7 @@ Asynchronous In-App Purchase Event
 |type|string|The constant `"ms_iap_QueryAddOnLicenses_result"`|
 |id|real|The asynchronous request ID.|
 |status|bool|Whether or not the asynchronous request succeeded.|
-|result|array|An array of [Addon License Details](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GDK_Extension\API\Modules\IAP\Structures\Addon_License_Details.htm#h) structs.|
+|result|array|An array of [Addon License Details](#Addon-License-Details) structs.|
 
 <br>
 
@@ -665,7 +665,7 @@ if (async_load[? "type"] == "ms_iap_QueryAddOnLicenses_result")
     }
 }
 ```
-  The code above matches the response against the correct event **type** and **id** , printing to the debug console if the result of the query; an array of [Addon License Details](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GDK_Extension\API\Modules\IAP\Structures\Addon_License_Details.htm#h) structs.
+  The code above matches the response against the correct event **type** and **id** , printing to the debug console if the result of the query; an array of [Addon License Details](#Addon-License-Details) structs.
 
 
 <br><br>
@@ -691,7 +691,7 @@ ms_iap_QueryAssociatedProducts(user_id, product_kinds);
 |Argument|Type|Description|
 |----|----|----|
 |user_id|pointer|The user ID to use in the store context.|
-|product_kinds|constant|The type of products to return. For more information read the [Product Kinds](#Product_Kinds) section.|
+|product_kinds|constant|The type of products to return. For more information read the [Product Kinds](#Product-Kinds) section.|
 
 <br>
 
@@ -714,7 +714,7 @@ Asynchronous In-App Purchase Event
 |type|string|The constant `"ms_iap_AcquireLicenseForDurables_result"`|
 |id|real|The asynchronous request ID.|
 |status|bool|Whether or not the asynchronous request succeeded.|
-|results|array|An array of [Product Details](#Product_Details) structs.|
+|results|array|An array of [Product Details](#Product-Details) structs.|
 
 <br>
 
@@ -741,7 +741,7 @@ if (async_load[? "type"] == "ms_iap_QueryAssociatedProducts_result")
     }
 }
 ```
-  The code above matches the response against the correct event **type** and **id** , printing to the debug console the result of the query; an array of [Product Details](#Product_Details) structs.
+  The code above matches the response against the correct event **type** and **id** , printing to the debug console the result of the query; an array of [Product Details](#Product-Details) structs.
 
 
 <br><br>
@@ -845,7 +845,7 @@ ms_iap_QueryEntitledProducts(user_id, product_kinds);
 |Argument|Type|Description|
 |----|----|----|
 |user_id|pointer|The user ID to use in the store context.|
-|product_kinds|constant|The types of products to return. For more information read the [Product Kinds](#Product_Kinds) section.|
+|product_kinds|constant|The types of products to return. For more information read the [Product Kinds](#Product-Kinds) section.|
 
 <br>
 
@@ -868,7 +868,7 @@ Asynchronous In-App Purchase Event
 |type|string|The constant `"ms_iap_QueryEntitledProducts_result"`|
 |id|pointer|The asynchronous request ID.|
 |status|bool|Whether or not the asynchronous request succeeded.|
-|results|array|An array of [Product Details](#Product_Details) structs.|
+|results|array|An array of [Product Details](#Product-Details) structs.|
 
 <br>
 
@@ -895,7 +895,7 @@ if (async_load[? "type"] == "ms_iap_QueryEntitledProducts_result")
     }
 }
 ```
-  The code above matches the response against the correct event **type** and **id** , printing to the debug console the result of the query; an array of [Product Details](#Product_Details) structs.
+  The code above matches the response against the correct event **type** and **id** , printing to the debug console the result of the query; an array of [Product Details](#Product-Details) structs.
 
 
 <br><br>
@@ -1024,7 +1024,7 @@ Asynchronous In-App Purchase Event
 |type|string|The constant `"ms_iap_QueryProductForCurrentGame_result"`|
 |id|real|The asynchronous request ID.|
 |status|bool|Whether or not the asynchronous request succeeded.|
-|results|array|An array of [Product Details](#Product_Details) structs.|
+|results|array|An array of [Product Details](#Product-Details) structs.|
 
 <br>
 
@@ -1050,7 +1050,7 @@ if (async_load[? "type"] == "ms_iap_QueryProductForCurrentGame_result")
     }
 }
 ```
-  The code above matches the response against the correct event **type** and **id** , printing to the debug console the result of the query; an array of [Product Details](#Product_Details) structs.
+  The code above matches the response against the correct event **type** and **id** , printing to the debug console the result of the query; an array of [Product Details](#Product-Details) structs.
 
 
 <br><br>
@@ -1077,7 +1077,7 @@ ms_iap_QueryProductForPackage(user_id, store_id, product_kinds);
 |----|----|----|
 |user_id|pointer|The user ID to use in the store context.|
 |store_id|string|A string that uniquely identifies a store package.|
-|product_kinds|constant|The type of products to find. For more information read the [Product Kinds](#Product_Kinds) section.|
+|product_kinds|constant|The type of products to find. For more information read the [Product Kinds](#Product-Kinds) section.|
 
 <br>
 
@@ -1100,7 +1100,7 @@ Asynchronous In-App Purchase Event
 |type|string|The constant `"ms_iap_QueryProductForPackage_result"`|
 |id|real|The asynchronous request ID.|
 |status|bool|Whether or not the asynchronous request succeeded.|
-|results|array|An array of [Product Details](#Product_Details) structs.|
+|results|array|An array of [Product Details](#Product-Details) structs.|
 
 <br>
 
@@ -1128,7 +1128,7 @@ if (async_load[? "type"] == "ms_iap_QueryProductForPackage_result")
     }
 }
 ```
-  The code above matches the response against the correct event **type** and **id** , printing to the debug console the result of the query; an array of [Product Details](#Product_Details) structs.
+  The code above matches the response against the correct event **type** and **id** , printing to the debug console the result of the query; an array of [Product Details](#Product-Details) structs.
 
 
 <br><br>
@@ -1154,7 +1154,7 @@ ms_iap_QueryProducts(user_id, product_kinds, store_ids, action_filters);
 |Argument|Type|Description|
 |----|----|----|
 |user_id|pointer|The user ID to use in the store context.|
-|product_kinds|constant|The types of products to return. For more information read the [Product Kinds](#Product_Kinds) section.|
+|product_kinds|constant|The types of products to return. For more information read the [Product Kinds](#Product-Kinds) section.|
 |store_ids|string[]|Restricts the results to the given product IDs.|
 |action_filters|string[]|Restricts the results by some action stored in the product document. By default, this API returns all products, even if they are not purchasable, but you can restrict this to *"Purchase"* if you only want purchasable, or *"License"* if you only want licensable. Other action filters include *"Fulfill"* , *"Browse"* , *"Curate"* , *"Details"* , and *"Redeem"* .|
 
@@ -1179,7 +1179,7 @@ Asynchronous In-App Purchase Event
 |type|string|The constant `"ms_iap_QueryProducts_result"`|
 |id|real|The asynchronous request ID.|
 |status|bool|Whether or not the asynchronous request succeeded.|
-|results|array|An array of [Product Details](#Product_Details) structs.|
+|results|array|An array of [Product Details](#Product-Details) structs.|
 
 <br>
 
@@ -1207,7 +1207,7 @@ if (async_load[? "type"] == "ms_iap_QueryProducts_result")
     }
 }
 ```
-  The code above matches the response against the correct event **type** and **id** , printing to the debug console the result of the query; an array of [Product Details](#Product_Details) structs.
+  The code above matches the response against the correct event **type** and **id** , printing to the debug console the result of the query; an array of [Product Details](#Product-Details) structs.
 
 
 <br><br>
@@ -1412,7 +1412,7 @@ ms_iap_ShowAssociatedProductsUI(user_id, store_id, product_kinds);
 |----|----|----|
 |user_id|pointer|The user ID to use in the store context.|
 |store_id|string|The store ID of the product.|
-|product_kinds|constant|The type of products to show. For more information read the [Product Kinds](#Product_Kinds) section.|
+|product_kinds|constant|The type of products to show. For more information read the [Product Kinds](#Product-Kinds) section.|
 
 <br>
 
@@ -1646,7 +1646,7 @@ ms_iap_UnmountPackage(package_id);
 
 |Argument|Type|Description|
 |----|----|----|
-|package_id|string|A string that uniquely identifies the installed package on the disk. Pass in the **packageIdentifier** field from the [Package Details](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GDK_Extension\API\Modules\IAP\Structures\Package_Details.htm#h) struct returned from the [ms_iap_EnumeratePackages](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GDK_Extension\API\Modules\IAP\Functions\ms_iap_EnumeratePackages.htm#h) async callback.|
+|package_id|string|A string that uniquely identifies the installed package on the disk. Pass in the **packageIdentifier** field from the [Package Details](#Package-Details) struct returned from the [ms_iap_EnumeratePackages](#ms_iap_EnumeratePackages) async callback.|
 
 <br>
 
@@ -1740,7 +1740,7 @@ show_debug_message(_packageDetails.version);
 |----|----|----|
 |packageIdentifier|string|A string that uniquely identifies the installed package on the disk.|
 |version|string|A store managed consumable product.|
-|kind|constant|The value that indicates whether the package is an app package or a content package (see [Package Kinds](#Package_Kinds))|
+|kind|constant|The value that indicates whether the package is an app package or a content package (see [Package Kinds](#Package-Kinds))|
 |displayName|string|The display name.|
 |description|string|The description of the package.|
 |publisher|string|The publisher of the package.|
@@ -1785,7 +1785,7 @@ show_debug_message(_packageDetails.version);
 |language|string|The International Organization of Standards (ISO) identifier representing the language the title and description strings are<br> ([more details](https://msdn.microsoft.com/library/ms693062(v=vs.85).aspx))|
 |inAppOfferToken|string|Game defined offer token that you can use to map items internally. For example: " *com.company.product.itemname* ".|
 |linkUri|string|The URI to the product.|
-|productKind|constant|Indicates the type of store product. For more information read the [Product Kinds](#Product_Kinds) section.|
+|productKind|constant|Indicates the type of store product. For more information read the [Product Kinds](#Product-Kinds) section.|
 |price|struct|The price information for the store product (read **Price** below)|
 |hasDigitalDownload|bool|Indicates whether the store product has a digital download.|
 |isInUserCollection|bool|Indicates if the product is in the user collection.|
@@ -1841,7 +1841,7 @@ show_debug_message(_productDetails.price.basePrice);
 
 # Package Kinds
 
-  Package kind indicates the package type. They are used as a filter for the [ms_iap_EnumeratePackages](#ms_iap_EnumeratePackages) function to acquire information about packages of a certain type. It is also a member of the [Package Details](#Package_Details) struct which describes a store product.
+  Package kind indicates the package type. They are used as a filter for the [ms_iap_EnumeratePackages](#ms_iap_EnumeratePackages) function to acquire information about packages of a certain type. It is also a member of the [Package Details](#Package-Details) struct which describes a store product.
 
 |Constant|Description|
 |----|----|
@@ -1875,7 +1875,7 @@ show_debug_message(_productDetails.price.basePrice);
 
 # Products Kinds
 
-  Product kinds indicates the product type. They are used as a filter for many IAP queries to acquire information about products of a certain type. It is also a member of the [Product Details](#Product_Details) struct which describes a store product. The product kind is represented as a flagged constant meaning it can be combined using the **bit-wise or operator** to represent multiple types of product at once.
+  Product kinds indicates the product type. They are used as a filter for many IAP queries to acquire information about products of a certain type. It is also a member of the [Product Details](#Product-Details) struct which describes a store product. The product kind is represented as a flagged constant meaning it can be combined using the **bit-wise or operator** to represent multiple types of product at once.
 
 |Constant|Description|
 |----|----|
