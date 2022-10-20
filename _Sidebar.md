@@ -1,2 +1,2 @@
-* ### [Mobile Media Extension](Home)
+* ### [WebView Extension](Home)
 * ### [Functions](Functions)
