@@ -27,7 +27,7 @@
   When using Xbox Live features, you might need to change your PC sandboxes (see [official documentation](https://docs.microsoft.com/en-us/gaming/gdk/_content/gc/live/test-release/tools/live-pc-sandbox-switcher)) so you can test those same features. For this purpose, you can run the GDK Command Line (under `Start → All Apps → Microsoft GDK → Desktop VS 2018 Gaming Command Prompt`) and use one of the following commands:
 
 * `XblPCSandbox /get` (returns the current sandbox, default is RETAIL)
-* `XblPCSandbox &lt;sandbox&gt;` (changes the sandbox, where *`&lt;sandbox&gt;`* refers to you sandbox name)
+* `XblPCSandbox <sandbox>` (changes the sandbox, where *`<sandbox>`* refers to you sandbox name)
 * `XblPCSandbox RETAIL` (sets the sandbox back to RETAIL)
 
 > **:information_source: NOTE**
