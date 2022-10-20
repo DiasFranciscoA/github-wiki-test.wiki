@@ -1,5 +1,5 @@
 * ### [GDK Extension](Home)
-* ### Guides
+* ### [Guides](#)
   * ### [Building Guide](Building-Guide)
   * ### [GDK Extension Guide](GDK-Extension-Guides)
 * ### [GDK Extension API](GDK-Extension-API)
