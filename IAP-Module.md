@@ -46,18 +46,18 @@
 
   The following constants (enumerations) are used as filter arguments and return values for some API queries:
 
-* [Package Kinds](#Package_Kinds)
-* [Package Scopes](#Package_Scope)
-* [Product Kinds](#Product_Kinds)
+* [Package Kinds](#Package-Kinds)
+* [Package Scopes](#Package-Scope)
+* [Product Kinds](#Product-Kinds)
 
 ## Structs
 
   Some of the API asynchronous callback responses return data in the form of structs. This sections aims to deliver detailed information on each of the structs used within the In-App Purchases Module context.
   The following **structs** (structures) are used as return members of API function calls:
 
-* [Addon License Details](#Addon_License_Details)
-* [Package Details](#Package_Details)
-* [Product Details](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GDK_Extension\API\Modules\IAP\Structures\Product_Details.htm#main_header)
+* [Addon License Details](#Addon-License-Details)
+* [Package Details](#Package-Details)
+* [Product Details](#Product-Details)
 
 
 <br><br>
