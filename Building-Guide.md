@@ -12,7 +12,7 @@
 3. Install CMAKE (see [download site](https://cmake.org/download/)).
 4. Clone the GDK Extension repository (see [here](https://github.com/YoYoGames/GDKExtension)).
 5. Open the Solution in `DLL/GDKExtension.sln` with Visual Studio 2019.
-6. In the Visual Studio IDE, go to `Project Properties → C/C++ → Additional Include Directories` and add the following path:<br> <br>`C:\ProgramData\GameMakerStudio2\Cache\runtimes\<current-runtime>\yyc\include\` (where `<current-runtime>` refers to the current runtime version).<br>
+6. In the Visual Studio IDE, go to `Project Properties → C/C++ → Additional Include Directories` and add the following path: `C:\ProgramData\GameMakerStudio2\Cache\runtimes\<current-runtime>\yyc\include\` (where `<current-runtime>` refers to the current runtime version).<br>
 
 7. Select either one of these building targets: `Debug|Gaming.Desktop.x64` or `Release|Gaming.Desktop.x64` (other options won't work).<br>
 
