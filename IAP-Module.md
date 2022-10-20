@@ -46,8 +46,8 @@
 
   The following constants (enumerations) are used as filter arguments and return values for some API queries:
 
-* [Package Kinds](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GDK_Extension\API\Modules\IAP\Constants\Package_Kinds.htm#main_header)
-* [Package Scopes](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GDK_Extension\API\Modules\IAP\Constants\Package_Scope.htm#main_header)
+* [Package Kinds](#Package_Kinds)
+* [Package Scopes](#Package_Scope)
 * [Product Kinds](#Product_Kinds)
 
 ## Structs
