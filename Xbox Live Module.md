@@ -37,7 +37,7 @@
 * [xboxone_stats_get_leaderboard](#xboxone_stats_get_leaderboard)
 * [xboxone_stats_get_social_leaderboard](#xboxone_stats_get_social_leaderboard)
 * [xboxone_achievements_set_progress](#xboxone_achievements_set_progress)
-* [xboxone_get_achievement](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GDK_Extension\API\Modules\Live\Functions\xboxone_get_achievement.htm)
+* [xboxone_get_achievement](#xboxone_get_achievement)
 
 ## General Functions
 
@@ -124,6 +124,95 @@ if (async_load[? "event_type"] == "achievement_result")
         if (async_load[? "error"] >= 0)
         {
             show_debug_message("Request succeeded");
+        }
+      }
+}
+
+```
+  The code above matches the response against the correct **event_type** and **requestID** , and prints a debug message if the request was successful.
+
+
+<br><br>
+
+---
+
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+# xboxone_get_achievement
+
+  This function can be used to update the progress of an achievement. You supply the `user_id` as returned by the function [xboxone_get_user](Base-Module#xboxone_get_user), a string containing the `achievement`&#39;s numeric ID (as assigned in the Partner Center when it was created), and finally the `progress` value to set (from 0 to 100).
+
+> **:warning: IMPORTANT**
+>
+> Note that the achievement system will refuse updates that are lower than the current progress value.<br>
+
+  This is an asynchronous function that will trigger the **Async System** event when the task is finished.
+
+<br>
+
+**Syntax:**
+
+```gml
+xboxone_get_achievement(user_id, achievement);
+```
+
+|Argument|Type|Description|
+|----|----|----|
+|user_id|pointer|The user ID pointer.|
+|achievement|string|The achievement identification string (obtained from the Partner Center).|
+
+<br>
+
+**Returns:**
+
+```gml
+Real (negative if error, otherwise the System Request ID)
+```
+
+|Error|Description|
+|----|----|
+|-1|Invalid `user_id` was specified.|
+|-2|Xbox Live context could not be retrieved.|
+
+<br>
+
+**Triggers:**
+
+```gml
+Asynchronous System Event
+```
+
+|Key|Type|Description|
+|----|----|----|
+|event_type|string|The string `"achievement info"`|
+|requestID|real|The id of the request that fired this callback.|
+|achievement|string|The achievement ID string passed to the function call.|
+|progress|real|The progress value.|
+|name|string|The UTF-8 encoded localized achievement name.|
+|progress_state|real|The state of a user's progress towards the earning of the achievement: `0` - unkown; `1` - achieved; `2` - not started; `3` - in progress.|
+|userID|int64|The user ID pointer.|
+|error|real|This will be: `0` if the progress update was successful; `xboxone_achievement_already_unlocked` if the achievement was unlocked in a previous request; or a negative number with the error code if request fails.|
+
+<br>
+
+**Example:**
+
+```gml
+requestId = xboxone_get_achievement(user_id, "KilledFirstBoss");
+```
+  In the code above we setting the `&quot;KilledFirstBoss&quot;` achievement as 100% complete, tshe function call will then return a request ID (`requestId`) that can be used inside an [Async System](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/System.htm) event. 
+
+```gml
+if (async_load[? "event_type"] == "achievement info")
+  {
+    if (async_load[? "requestID"] == requestId)
+      {
+        if (async_load[? "error"] >= 0)
+        {
+            show_debug_message("Request succeeded");
+            if (async_load[? "progress_state"] == 3) show_debug_message("We are almost there: " + string(async_load[? "progress"]));
+            else if (async_load[? "progress_state"] == 1) show_debug_message("We did it!!");
         }
       }
 }
