@@ -2,21 +2,136 @@
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# MobileMedia_Camera_Open
+# WebView_Create
 
-  This functions opens the mobile device camera interface.
+  Creates a WebView with assigned url.
+
+<br>
+
+**Syntax:**
+
+```gml
+WebView_Create(url);
+```
+
+|Argument|Type|Description|
+|----|----|----|
+|url|string|The URL that the web view will open|
+
+<br>
+
+**Returns:**
+
+```gml
+N/A
+```
+
+<br>
+
+**Triggers:**
+
+```gml
+Asynchronous Social Event
+```
+
+|Key|Type|Description|
+|----|----|----|
+|type|string|The string `"onCloseWindow"`|
+
+<br>
+
+**Example:**
+
+```gml
+WebView_Create("https://www.yoyogames.com/")
+```
+  The code sample above will create a new webview (with the specified url). This view can be destroyed at any time using the function [WebView_Destroy](#WebView_Destroy) triggering a callback that can be called inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
+
+```gml
+if(async_load[?"type"] == "WebView")
+switch(async_load[?"event"])
+{
+    case "onCloseWindow":
+        show_debug_message("[WebView] This webview is was closed!")
+        break
+}
+```
+  The code above matches the response against the correct event **type** and logs it to the console.
+
+
+<br><br>
+
+---
+
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+# WebView_Destroy
+
+  Destroys a previously created WebView.
 
 > **:information_source: NOTE**
 >
-> On iOS devices, permissions will be requested automatically. Android developers already have the required permissions added to the manifest by the extension:  `android.permission.READ_EXTERNAL_STORAGE`, `android.permission.WRITE_EXTERNAL_STORAGE`, `android.permission.CAMERA`
+> If there is no created WebView nothing will happen.
 
 <br>
 
 **Syntax:**
 
 ```gml
-MobileMedia_Camera_Open();
+WebView_Destroy();
 ```
+
+<br>
+
+**Returns:**
+
+```gml
+N/A
+```
+
+<br>
+
+**Example:**
+
+```gml
+WebView_Create();
+
+// Later in the code
+
+WebView_Button_Destroy();
+WebView_Destroy();
+
+```
+  The code above provides a sample of a WebView being created (using [WebView_Create,](#WebView_Create) there&#39;s a full sample on that function&#39;s reference) and later in the code being destroyed.
+
+
+<br><br>
+
+---
+
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+# WebView_Button_Add
+
+  Attaches a button to the WebView. When the button is pressed an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event is triggered.
+
+> **:information_source: NOTE**
+>
+> If this function is called before the WebView is created, the called is ignored.
+
+<br>
+
+**Syntax:**
+
+```gml
+WebView_Button_Add(path);
+```
+
+|Argument|Type|Description|
+|----|----|----|
+|path|string|The path to the image to be used as button.|
 
 <br>
 
@@ -36,42 +151,29 @@ Asynchronous Social Event
 
 |Key|Type|Description|
 |----|----|----|
-|type|string|`"MobileMedia_Camera_Open"`|
-|path|string|The path to the photo|
+|type|string|The string `"onButtonPressed"`|
 
 <br>
 
 **Example:**
 
 ```gml
-var read = "android.permission.READ_EXTERNAL_STORAGE"
-var write = "android.permission.WRITE_EXTERNAL_STORAGE"
-var camara = "android.permission.CAMERA"
-
-if(os_type == os_ios or os_check_permission(write) and os_check_permission(read) and os_check_permission(camara))
-{
-    MobileMedia_Camera_Open()
-}
-else
-{
-    if(!os_check_permission(write) and !os_check_permission(read))
-        os_request_permission(write,read)
-
-    if(!os_check_permission(camara))
-        os_request_permission(camara)
-}
-
+WebView_Create("https://www.yoyogames.com/")
+WebView_Button_Add("WebView/img_close.png")
 ```
-  The code sample above triggers the mobile device camera overlay that will allow users to take a photo. This photo path can be later caught inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
+  The code sample above creates a WebView and attaches a button to it, after this we can catch the click of the button inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
 
 ```gml
-if(async_load[?"type"] == "MobileMedia_Camera_Open")
+if(async_load[?"type"] == "WebView")
+switch(async_load[?"event"])
 {
-    var path = async_load[?"path"]
-    Obj_MobileMedia_Camera_Picture.sprite = sprite_add(path, 0, 0, 0, 0, 0);    
+    case "onButtonPressed":
+        WebView_Button_Destroy()
+        WebView_Destroy()
+    break
 }
 ```
-  The code above matches the response against the correct event **type** and loads the newly taken photo.
+  The code above matches the response against the correct event **type** and logs the success of the task.
 
 
 <br><br>
@@ -81,86 +183,21 @@ if(async_load[?"type"] == "MobileMedia_Camera_Open")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# MobileMedia_Gallery_Open
+# WebView_Button_Destroy
 
-  This functions opens the mobile device gallery interface.
+  Destroys the button from the WebView.
 
-<br>
-
-**Syntax:**
-
-```gml
-MobileMedia_Gallery_Open()
-```
-
-<br>
-
-**Returns:**
-
-```gml
-N/A
-```
-
-<br>
-
-**Triggers:**
-
-```gml
-Asynchronous Social Event
-```
-
-|Key|Type|Description|
-|----|----|----|
-|type|string|`"MobileMedia_Gallery_Open"`|
-|path|string|The path to the image|
-
-<br>
-
-**Example:**
-
-```gml
-MobileMedia_Gallery_Open()
-```
-  The code sample above triggers the mobile device gallery overlay, allowing the user to select a pohto, this will later trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
-
-```gml
-if(async_load[?"type"] == "MobileMedia_Gallery_Open")
-{
-    var path = async_load[?"path"]
-    MobileMedia_Image_Resize(path,300,300)
-    MobileMedia_Image_Crop(path,100,100,100,100)
-    Obj_MobileMedia_Gallery_Picture.sprite = sprite_add(path,0,0,0,0,0)
-}
-```
-  The code above matches the response against the correct event **type** and proceeds to resize cropt and load the sprite into a variable.
-
-
-<br><br>
-
----
-
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-# MobileMedia_Image_Crop
-
-  This function will crop the image in the specified path.
+> **:warning: WARNING**
+>
+> Always make sure to destroy the button before destroying the WebView.
 
 <br>
 
 **Syntax:**
 
 ```gml
-MobileMedia_Image_Crop(path, w, h, x, y);
+WebView_Button_Destroy();
 ```
-
-|Argument|Type|Description|
-|----|----|----|
-|path|string|The path to the image|
-|w|real|The width of the zone to crop|
-|h|real|The height of the zone to crop|
-|x|real|The x offset of the zone to crop|
-|y|real|The y offset of the zone to crop|
 
 <br>
 
@@ -175,19 +212,15 @@ N/A
 **Example:**
 
 ```gml
-if(async_load[?"type"] == "MobileMedia_Gallery_Open")
-{
-    var path = async_load[?"path"]
-    if(MobileMedia_Image_Width(path) != 300 or MobileMedia_Image_Height(path) != 300)
-    {
-        MobileMedia_Image_Resize(path,300,300)
-        MobileMedia_Image_Crop(path,100,100,100,100)
-        MobileMedia_Image_Resize(path,300,300)
-    }
-    Obj_MobileMedia_Gallery_Picture.sprite = sprite_add(path,0,0,0,0,0)
-}
+WebView_Create();
+
+// Later in the code
+
+WebView_Button_Destroy();
+WebView_Destroy();
+
 ```
-  The code above is was extracted from the [MobileMedia_Gallery_Open](#MobileMedia_Gallery_Open) sample and shows an example on how to crop an image (for a complete example please refere to the restective function).
+  The code above provides a sample of a WebView being created (using [WebView_Create,](#WebView_Create) there&#39;s a full sample on that function&#39;s reference) and later in the code being destroyed (using the function [WebView_Destroy](#WebView_Destroy)). Note that the button should always be destroyed before the WebView does.
 
 
 <br><br>
@@ -197,182 +230,21 @@ if(async_load[?"type"] == "MobileMedia_Gallery_Open")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# MobileMedia_Image_Height
+# WebView_Button_SetAlpha
 
-  This function returns the height of the image in the specified path.
-
-<br>
-
-**Syntax:**
-
-```gml
-MobileMedia_Image_Height(path);
-```
-
-|Argument|Type|Description|
-|----|----|----|
-|path|string|The path to the image|
-
-<br>
-
-**Returns:**
-
-```gml
-real
-```
-
-<br>
-
-**Example:**
-
-```gml
-if(async_load[?"type"] == "MobileMedia_Gallery_Open")
-{
-    var path = async_load[?"path"]
-    if(MobileMedia_Image_Width(path) != 300 or MobileMedia_Image_Height(path) != 300)
-    {
-        MobileMedia_Image_Resize(path,300,300)
-        MobileMedia_Image_Crop(path,100,100,100,100)
-        MobileMedia_Image_Resize(path,300,300)
-    }
-    Obj_MobileMedia_Gallery_Picture.sprite = sprite_add(path,0,0,0,0,0)
-}
-```
-  The code above is was extracted from the [MobileMedia_Gallery_Open](#MobileMedia_Gallery_Open) sample and shows an example on how to get the height of an image (for a complete example please refere to the restective function).
-
-
-<br><br>
-
----
-
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-# MobileMedia_Image_Resize
-
-  This function resizes the image in the path.
+  Sets alpha value of the button attached to the WebView. This should be a value ranging from 0 to 1, where 0 means hidden and 1 means fully visible.
 
 <br>
 
 **Syntax:**
 
 ```gml
-MobileMedia_Image_Resize(path,w,h);
-```
-
-|Argument|Type|Description|
-|----|----|----|
-|path|string|The path to the image|
-|w|real|The width of the zone to crop|
-|h|real|The height of the zone to crop|
-
-<br>
-
-**Returns:**
-
-```gml
-N/A
-```
-
-<br>
-
-**Example:**
-
-```gml
-if(async_load[?"type"] == "MobileMedia_Gallery_Open")
-{
-    var path = async_load[?"path"]
-    if(MobileMedia_Image_Width(path) != 300 or MobileMedia_Image_Height(path) != 300)
-    {
-        MobileMedia_Image_Resize(path,300,300)
-        MobileMedia_Image_Crop(path,100,100,100,100)
-        MobileMedia_Image_Resize(path,300,300)
-    }
-    Obj_MobileMedia_Gallery_Picture.sprite = sprite_add(path,0,0,0,0,0)
-}
-```
-  The code above is was extracted from the [MobileMedia_Gallery_Open](#MobileMedia_Gallery_Open) sample and shows an example on how to resize an image (for a complete example please refere to the restective function).
-
-
-<br><br>
-
----
-
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-# MobileMedia_Image_Width
-
-  This function returns the width of the image in the specified path.
-
-<br>
-
-**Syntax:**
-
-```gml
-MobileMedia_Image_Resize(path);
+WebView_Button_SetAlpha(alpha);
 ```
 
 |Argument|Description|
 |----|----|
-|path|The path to the image|
-
-<br>
-
-**Returns:**
-
-```gml
-real
-```
-
-<br>
-
-**Example:**
-
-```gml
-if(async_load[?"type"] == "MobileMedia_Gallery_Open")
-{
-    var path = async_load[?"path"]
-    if(MobileMedia_Image_Width(path) != 300 or MobileMedia_Image_Height(path) != 300)
-    {
-        MobileMedia_Image_Resize(path,300,300)
-        MobileMedia_Image_Crop(path,100,100,100,100)
-        MobileMedia_Image_Resize(path,300,300)
-    }
-    Obj_MobileMedia_Gallery_Picture.sprite = sprite_add(path,0,0,0,0,0)
-}
-```
-  The code above is was extracted from the [MobileMedia_Gallery_Open](#MobileMedia_Gallery_Open) sample and shows an example on to get the width of an image (for a complete example please refere to the restective function).
-
-
-<br><br>
-
----
-
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-# MobileMedia_Share_Open
-
-  This functions opens the mobile device share interface.
-
-> **:information_source: NOTE**
->
-> On iOS devices, permissions will be requested automatically. Android developers already have the required permissions added to the manifest by the extension:  `android.permission.READ_EXTERNAL_STORAGE`, `android.permission.WRITE_EXTERNAL_STORAGE`, `android.permission.CAMERA`
-
-<br>
-
-**Syntax:**
-
-```gml
-MobileMedia_Share_Open(title, path, MIME)
-```
-
-|Argument|Type|Description|
-|----|----|----|
-|title|string|Title of the share (not available for all the providers)|
-|path|string|The path to the file|
-|MIME|string|One of the following strings: `"text/plain"`, `"text/rtf"`, `"text/html"`, `"text/json"`, `"image/jpg"`, `"image/gif"`, `"application/pdf"`, `"*/*"`|
+|alpha|Value from 0-1|
 
 <br>
 
@@ -387,18 +259,11 @@ N/A
 **Example:**
 
 ```gml
-var file = "mSharedImage.gif"
-file_copy("YYImage.jpg",file)
-
-var read = "android.permission.READ_EXTERNAL_STORAGE"
-var write = "android.permission.WRITE_EXTERNAL_STORAGE"
-if(os_check_permission(write) and os_check_permission(read))
-    MobileMedia_Share_Open("Title!","image/jpg",file)
-else
-    os_request_permission(write,read)
-
+WebView_Create("https://www.yoyogames.com/");
+WebView_Button_Add("WebView/img_close.png");
+WebView_Button_SetAlpha(0.5);
 ```
-  The above code will show a code example.
+  The code above will create a WebView attach it a button and make sure that the button is semi-transparent.
 
 
 <br><br>

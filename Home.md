@@ -2,40 +2,19 @@
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# Mobile Media
+# WebView
 
-  This extension allows **Android** and **iOS** developers to interact with the camera and gallery applications of the mobile device.
+  This extension allows **Android** and **iOS** developers to make use of the WebView to display site URLs directly from inside their game.
 
-> **:information_source: INFO**
->
-> In order to avoid injecting unecessary permissions into the application manifest this extension is separate into four distinct modules depending on your game requirements.
+## Functions
 
-## Camera Module
+  The following functions are provided to manipulate the WebView:
 
-  These functions are provided to work with the camera.
-
-* [MobileMedia_Camera_Open](Functions#MobileMedia_Camera_Open)
-
-## Gallery Module
-
-  These functions are provided to work with the gallery.
-
-* [MobileMedia_Gallery_Open](Functions#MobileMedia_Gallery_Open)
-
-## Image Tools Module
-
-  These functions are provided to work with images and edit them.
-
-* [MobileMedia_Image_Crop](Functions#MobileMedia_Image_Crop)
-* [MobileMedia_Image_Height](Functions#MobileMedia_Image_Height)
-* [MobileMedia_Image_Resize](Functions#New_Topic1)
-* [MobileMedia_Image_Width](Functions#New_Topic)
-
-## Share Module
-
-  These functions are provided to share files.
-
-* [MobileMedia_Share_Open](Functions#MobileMedia_Share_Open)
+* [WebView_Create](Functions#WebView_Create)
+* [WebView_Destroy](Functions#WebView_Destroy)
+* [WebView_Button_Add](Functions#WebView_CloseButton_Add)
+* [WebView_Button_Destroy](Functions#WebView_CloseButton_Destroy)
+* [WebView_Button_SetAlpha](Functions#New_Topic)
 
 
 <br><br>
