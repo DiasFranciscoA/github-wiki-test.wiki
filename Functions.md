@@ -242,9 +242,9 @@ WebView_Destroy();
 WebView_Button_SetAlpha(alpha);
 ```
 
-|Argument|Description|
-|----|----|
-|alpha|Value from 0-1|
+|Argument|Type|Description|
+|----|----|----|
+|alpha|real|Value from 0-1|
 
 <br>
 
