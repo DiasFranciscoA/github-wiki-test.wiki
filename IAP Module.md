@@ -8,10 +8,56 @@
   A Microsoft Store game can have several In-App Purchases. Inside the Partner Center these are referred to as **add-ons** and can be of multiple types (consumables, durables, subscriptions, DLCs). For detailed instructions on how to configure those, check the Add-ons section on the [Microsoft Partner Center](https://help.yoyogames.com/hc/en-us/articles/4411044955793) Helpdesk page.
   Contents of this module can be divided into the following sections:
 
-* [Product Functions](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GDK_Extension\API\Modules\IAP\Functions\IAP_Functions_Index.htm#h)
-* [Package Functions](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GDK_Extension\API\Modules\IAP\Functions\IAP_Functions_Index.htm#h1) (DLCs)
-* [Structs](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GDK_Extension\API\Modules\IAP\Structures\Structs.htm) (returned from some functions above)
-* [Constants](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GDK_Extension\API\Modules\IAP\Constants\Constants.htm)
+## Product Functions
+
+  The following functions are provided for working with products:
+
+* [ms_iap_AcquireLicenseForDurables](#ms_iap_AcquireLicenseForDurables)
+* [ms_iap_ReleaseLicenseForDurables](#ms_iap_ReleaseLicenseForDurables)
+* [ms_iap_CanAcquireLicenseForStoreId](#ms_iap_CanAcquireLicenseForStoreId)
+* [ms_iap_QueryAddOnLicenses](#ms_iap_QueryAddOnLicenses)
+* [ms_iap_QueryAssociatedProducts](#ms_iap_QueryAssociatedProducts)
+* [ms_iap_QueryConsumableBalanceRemaining](#ms_iap_QueryConsumableBalanceRemaining)
+* [ms_iap_QueryEntitledProducts](#ms_iap_QueryEntitledProducts)
+* [ms_iap_QueryGameLicense](#ms_iap_QueryGameLicense)
+* [ms_iap_QueryProductForCurrentGame](#ms_iap_QueryProductForCurrentGame)
+* [ms_iap_QueryProductForPackage](#ms_iap_QueryProductForPackage)
+* [ms_iap_QueryProducts](#ms_iap_QueryProducts)
+* [ms_iap_ReportConsumableFulfillment](#ms_iap_ReportConsumableFulfillment)
+* [ms_iap_ShowAssociatedProductsUI](#ms_iap_ShowAssociatedProductsUI)
+* [ms_iap_ShowProductPageUI](#ms_iap_ShowProductPageUI)
+* [ms_iap_ShowPurchaseUI](#ms_iap_ShowPurchaseUI)
+* [ms_iap_ShowRateAndReviewUI](#ms_iap_ShowRateAndReviewUI)
+* [ms_iap_ShowRedeemTokenUI](#ms_iap_ShowRedeemTokenUI)
+
+## Package Functions
+
+  The following functions are provided for working with packages (DLCs):
+
+* [ms_iap_AcquireLicenseForPackage](#ms_iap_AcquireLicenseForPackage)
+* [ms_iap_ReleaseLicenseForPackage](#ms_iap_ReleaseLicenseForPackage)
+* [ms_iap_CanAcquireLicenseForPackage](#ms_iap_CanAcquireLicenseForPackage)
+* [ms_iap_DownloadAndInstallPackages](#ms_iap_DownloadAndInstallPackages)
+* [ms_iap_EnumeratePackages](#ms_iap_EnumeratePackages)
+* [ms_iap_MountPackage](#ms_iap_MountPackage)
+* [ms_iap_UnmountPackage](#ms_iap_UnmountPackage)
+
+## Constants
+
+  The following constants (enumerations) are used as filter arguments and return values for some API queries:
+
+* [Package Kinds](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GDK_Extension\API\Modules\IAP\Constants\Package_Kinds.htm#main_header)
+* [Package Scopes](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GDK_Extension\API\Modules\IAP\Constants\Package_Scope.htm#main_header)
+* [Product Kinds](#Product_Kinds)
+
+## Structs
+
+  Some of the API asynchronous callback responses return data in the form of structs. This sections aims to deliver detailed information on each of the structs used within the In-App Purchases Module context.
+  The following **structs** (structures) are used as return members of API function calls:
+
+* [Addon License Details](#Addon_License_Details)
+* [Package Details](#Package_Details)
+* [Product Details](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GDK_Extension\API\Modules\IAP\Structures\Product_Details.htm#main_header)
 
 
 <br><br>
