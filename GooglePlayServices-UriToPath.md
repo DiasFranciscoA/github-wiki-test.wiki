@@ -62,7 +62,7 @@ if(async_load[?"ind"] == request)
 }
 
 ```
-  The code above matches the response against the correct event **type** and request identifier (`&quot;ind&quot;`) . And loads the resolved path as a sprite using the [sprite_add](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_add.htm) function.
+  The code above matches the response against the correct event **type** and request identifier (`ind`) . And loads the resolved path as a sprite using the [sprite_add](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_add.htm) function.
 
 
 <br><br>
