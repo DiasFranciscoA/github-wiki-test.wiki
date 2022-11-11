@@ -10,7 +10,7 @@
 
   The following functions are provided for general tasks:
 
-* [GooglePlayServices_IsAuthenticated](#GooglePlayServices_isAuthenticated)
+* [GooglePlayServices_IsAuthenticated](#GooglePlayServices_IsAuthenticated)
 * [GooglePlayServices_IsAvailable](#GooglePlayServices_IsAvailable)
 * [GooglePlayServices_RequestServerSideAccess](#GooglePlayServices_RequestServerSideAccess)
 * [GooglePlayServices_SignIn](#GooglePlayServices_SignIn)

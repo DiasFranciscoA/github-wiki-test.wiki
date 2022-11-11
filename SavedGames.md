@@ -13,11 +13,11 @@
   The following functions are provided for working with saved games:
 
 * [GooglePlayServices_SavedGames_CommitAndClose](#GooglePlayServices_SavedGames_CommitAndClose)
-* [GooglePlayServices_SavedGames_CommitNew](#New_Topic2)
+* [GooglePlayServices_SavedGames_CommitNew](#GooglePlayServices_SavedGames_CommitNew)
 * [GooglePlayServices_SavedGames_Delete](#GooglePlayServices_SavedGames_Delete)
 * [GooglePlayServices_SavedGames_DiscardAndClose](#GooglePlayServices_SavedGames_DiscardAndClose)
-* [GooglePlayServices_SavedGames_Load](#New_Topic)
-* [GooglePlayServices_SavedGames_Open](#New_Topic1)
+* [GooglePlayServices_SavedGames_Load](#GooglePlayServices_SavedGames_Load)
+* [GooglePlayServices_SavedGames_Open](#GooglePlayServices_SavedGames_Open)
 * [GooglePlayServices_SavedGames_ShowSavedGamesUI](#GooglePlayServices_SavedGames_ShowSavedGamesUI)
 
 ## Structures
@@ -36,7 +36,7 @@
 
 # <a name="GooglePlayServices_SavedGames_CommitAndClose">GooglePlayServices_SavedGames_CommitAndClose
 
-  This function requests the Google Play Services API to commit data to a given save slot. The unique identifier of the slot needs to exist meaning that this function will only update already existing files (see [GooglePlayServices_SavedGames_CommitNew](#New_Topic2) for creating new ones) but the `description`, `data` and `coverPath` can be changed if needed.
+  This function requests the Google Play Services API to commit data to a given save slot. The unique identifier of the slot needs to exist meaning that this function will only update already existing files (see [GooglePlayServices_SavedGames_CommitNew](#GooglePlayServices_SavedGames_CommitNew) for creating new ones) but the `description`, `data` and `coverPath` can be changed if needed.
   The function will not return any value but it will create a request that will trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when it is ready.
 
 <br>
@@ -519,7 +519,7 @@ switch(async_load[? "type"])
         break;
 }
 ```
-  The code above matches the response against the correct event **type** and acts accordingly by requesting the user a description for the new slot (if a new slot was created), opens a existinf slot (using [GooglePlayServices_SavedGames_Open](#New_Topic1), if the user selects an existing one) or reloads the slot data (using [GooglePlayServices_SavedGames_Load](#New_Topic), if the user closes the overaly). For a full usage sample check the provided demo.
+  The code above matches the response against the correct event **type** and acts accordingly by requesting the user a description for the new slot (if a new slot was created), opens a existinf slot (using [GooglePlayServices_SavedGames_Open](#GooglePlayServices_SavedGames_Open), if the user selects an existing one) or reloads the slot data (using [GooglePlayServices_SavedGames_Load](#GooglePlayServices_SavedGames_Load), if the user closes the overaly). For a full usage sample check the provided demo.
 
 
 <br><br>
@@ -533,8 +533,8 @@ switch(async_load[? "type"])
 
   The **SnapshotMetadataJSON** is a json formatted string returned as the data in the following functions&#39; [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback response:
 
-* [GooglePlayServices_SavedGames_CommitNew](#New_Topic2)
-* [GooglePlayServices_SavedGames_Load](#New_Topic)
+* [GooglePlayServices_SavedGames_CommitNew](#GooglePlayServices_SavedGames_CommitNew)
+* [GooglePlayServices_SavedGames_Load](#GooglePlayServices_SavedGames_Load)
 * [GooglePlayServices_SavedGames_ShowSavedGamesUI](#GooglePlayServices_SavedGames_ShowSavedGamesUI)
 
   This string can be decoded into a struct using the [json_parse](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_parse.htm) and will provide the following members.

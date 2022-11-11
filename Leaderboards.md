@@ -11,7 +11,7 @@
   The following functions are provided for working with leaderboards:
 
 * [GooglePlayServices_Leaderboard_LoadPlayerCenteredScores](#GooglePlayServices_Leaderboard_LoadPlayerCenteredScores)
-* [GooglePlayServices_Leaderboard_LoadTopScores](#New_Topic5)
+* [GooglePlayServices_Leaderboard_LoadTopScores](#GooglePlayServices_Leaderboard_LoadTopScores)
 * [GooglePlayServices_Leaderboard_Show](#GooglePlayServices_Leaderboard_Show)
 * [GooglePlayServices_Leaderboard_ShowAll](#GooglePlayServices_Leaderboard_ShowAll)
 * [GooglePlayServices_Leaderboard_SubmitScore](#GooglePlayServices_Leaderboard_SubmitScore)
@@ -364,7 +364,7 @@ if(async_load[?"success")
   These constants specify the collection of a leaderboard querie and are used with the following functions:
 
 * [GooglePlayServices_Leaderboard_LoadPlayerCenteredScores](#GooglePlayServices_Leaderboard_LoadPlayerCenteredScores)
-* [GooglePlayServices_Leaderboard_LoadTopScores](#New_Topic5)
+* [GooglePlayServices_Leaderboard_LoadTopScores](#GooglePlayServices_Leaderboard_LoadTopScores)
 
 |LeaderboardCollection Constant|Description|
 |----|----|
@@ -384,7 +384,7 @@ if(async_load[?"success")
   These constants specify the time span of a leaderboard querie and are used with the following functions:
 
 * [GooglePlayServices_Leaderboard_LoadPlayerCenteredScores](#GooglePlayServices_Leaderboard_LoadPlayerCenteredScores)
-* [GooglePlayServices_Leaderboard_LoadTopScores](#New_Topic5)
+* [GooglePlayServices_Leaderboard_LoadTopScores](#GooglePlayServices_Leaderboard_LoadTopScores)
 
 |LeaderboardTimeSpan Constant|Description|
 |----|----|
@@ -405,7 +405,7 @@ if(async_load[?"success")
   The **LeaderboardEntryJSON** is a json formatted string returned as the data in the following functions&#39; [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback response:
 
 * [GooglePlayServices_Leaderboard_LoadPlayerCenteredScores](#GooglePlayServices_Leaderboard_LoadPlayerCenteredScores)
-* [GooglePlayServices_Leaderboard_LoadTopScores](#New_Topic5)
+* [GooglePlayServices_Leaderboard_LoadTopScores](#GooglePlayServices_Leaderboard_LoadTopScores)
 
   This string can be decoded into a struct using the [json_parse](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_parse.htm) and will provide the following members.
 
