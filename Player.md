@@ -1,9 +1,8 @@
 <a id="top"></a>
-<a id="top"></a>
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# Player
+# <a name="Player">Player
 
   Being able to access player information allows for a much better gaming experience. The game can be tailored to the gamer in new and creative ways. This functions will allow you to gain that kind of costumization.
 
@@ -29,7 +28,7 @@
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_Player_Current
+# <a name="GooglePlayServices_Player_Current">GooglePlayServices_Player_Current
 
   This function queries the Google Play server for information on the current signed-in player.
   The function will not return any value but it will create a request that will trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when it is ready.
@@ -112,7 +111,7 @@ if(async_load[? "type"] == "GooglePlayServices_Player_Current")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_Player_CurrentID
+# <a name="GooglePlayServices_Player_CurrentID">GooglePlayServices_Player_CurrentID
 
   This function queries the Google Play server for information on the current player&#39;s unique id.
   The function will not return any value but it will create a request that will trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when it is ready.
@@ -176,7 +175,7 @@ if(async_load[? "type"] == "GooglePlayServices_Player_CurrentID")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_PlayerStats_LoadPlayerStats
+# <a name="GooglePlayServices_PlayerStats_LoadPlayerStats">GooglePlayServices_PlayerStats_LoadPlayerStats
 
   This function queries the Google Play server for a lot of statistical values regarding the logged in player.
   The function will not return any value but it will create a request that will trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when it is ready.
@@ -245,7 +244,7 @@ if(async_load[? "type"] == "GooglePlayServices_PlayerStats_LoadPlayerStats")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# PlayerJSON
+# <a name="PlayerJSON">PlayerJSON
 
   The **PlayerJSON** is a json formatted string that is presented **already parsed into a struct** inside the following [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback response structs:
 
@@ -254,11 +253,11 @@ if(async_load[? "type"] == "GooglePlayServices_PlayerStats_LoadPlayerStats")
 
 |Key|Type|Description|
 |----|----|----|
-|bannerImageLandscapeUri|string|The URI for loading this player's landscape banner image. (see [GooglePlayServices_UriToPath](GooglePlayServices-UriToPath#GooglePlayServices_UriToPath)). Not present if the player has no landscape banner image image. :eight_pointed_black_star: OPTIONAL|
-|bannerImagePortraitUri|string|The URI for loading this player's portrait banner image. (see [GooglePlayServices_UriToPath](GooglePlayServices-UriToPath#GooglePlayServices_UriToPath)). Not present if the player has portrait banner image. :eight_pointed_black_star: OPTIONAL|
+|bannerImageLandscapeUri|string|The URI for loading this player's landscape banner image. (see [GooglePlayServices_UriToPath](GooglePlayServices_UriToPath#GooglePlayServices_UriToPath)). Not present if the player has no landscape banner image image. :eight_pointed_black_star: OPTIONAL|
+|bannerImagePortraitUri|string|The URI for loading this player's portrait banner image. (see [GooglePlayServices_UriToPath](GooglePlayServices_UriToPath#GooglePlayServices_UriToPath)). Not present if the player has portrait banner image. :eight_pointed_black_star: OPTIONAL|
 |displayName|string|The display name for this player.|
-|hiResImageUri|string|The URI for loading this player's hi-res profile image. (see [GooglePlayServices_UriToPath](GooglePlayServices-UriToPath#GooglePlayServices_UriToPath)). Not present if the player has no high-resolution image. :eight_pointed_black_star: OPTIONAL|
-|iconImageUri|string|The URI for loading this player's icon-size profile image. (see [GooglePlayServices_UriToPath](GooglePlayServices-UriToPath#GooglePlayServices_UriToPath)). Not present if the player has no icon image. :eight_pointed_black_star: OPTIONAL|
+|hiResImageUri|string|The URI for loading this player's hi-res profile image. (see [GooglePlayServices_UriToPath](GooglePlayServices_UriToPath#GooglePlayServices_UriToPath)). Not present if the player has no high-resolution image. :eight_pointed_black_star: OPTIONAL|
+|iconImageUri|string|The URI for loading this player's icon-size profile image. (see [GooglePlayServices_UriToPath](GooglePlayServices_UriToPath#GooglePlayServices_UriToPath)). Not present if the player has no icon image. :eight_pointed_black_star: OPTIONAL|
 |currentXpTotal|real|The player's current XP value.|
 |lastLevelUpTimestamp|real|The timestamp of the player's last level-up.|
 |currentLevelNumber|real|The number for the current level.|

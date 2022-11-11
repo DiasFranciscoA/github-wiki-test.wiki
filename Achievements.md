@@ -1,9 +1,8 @@
 <a id="top"></a>
-<a id="top"></a>
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# Achievements
+# <a name="Achievements">Achievements
 
   Achievements can be a great way to increase your users&#39; engagement within your game. You can implement achievements in your game to encourage players to experiment with features they might not normally use, or to approach your game with entirely different play styles. Achievements can also be a fun way for players to compare their progress with each other and engage in light-hearted competition.
 
@@ -39,7 +38,7 @@
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_Achievements_GetStatus
+# <a name="GooglePlayServices_Achievements_GetStatus">GooglePlayServices_Achievements_GetStatus
 
   This function requests the Google Play Services API to query the status of the achievements for the current player.
   The function will not return any value but it will create a request that will trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when it is ready.
@@ -130,7 +129,7 @@ if(async_load[?"type"] == "GooglePlayServices_Achievements_GetStatus")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_Achievements_Increment
+# <a name="GooglePlayServices_Achievements_Increment">GooglePlayServices_Achievements_Increment
 
   This function requests the Google Play Services API to increment the achievement progress by a given amount of steps. Incremental achievements require a specific amount of steps before they are set as complete. You can also set the steps to a specific value using [GooglePlayServices_Achievements_SetSteps](#GooglePlayServices_Achievements_SetSteps).
   The function will not return any value but it will create a request that will trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when it is ready.
@@ -196,7 +195,7 @@ if(async_load[?"success")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_Achievements_Reveal
+# <a name="GooglePlayServices_Achievements_Reveal">GooglePlayServices_Achievements_Reveal
 
   This function requests the Google Play Services API to change the state of a given achievement to **revealed** ([AchievementState](#AchievementState)) for the currently signed in player.
   The function will not return any value but it will create a request that will trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when it is ready.
@@ -261,7 +260,7 @@ if(async_load[?"success")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_Achievements_SetSteps
+# <a name="GooglePlayServices_Achievements_SetSteps">GooglePlayServices_Achievements_SetSteps
 
   This function requests the Google Play Services API to set the achievement progress to a given amount of steps. Incremental achievements require a specific amount of steps before they are set as complete. You can also increment the steps by a given amount using [GooglePlayServices_Achievements_Increment](#GooglePlayServices_Achievements_Increment).
   The function will not return any value but it will create a request that will trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when it is ready.
@@ -327,7 +326,7 @@ if(async_load[?"success")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_Achievements_Show
+# <a name="GooglePlayServices_Achievements_Show">GooglePlayServices_Achievements_Show
 
   This function will call the Google Play Services achievement overlay with all your achievement information.
 
@@ -364,7 +363,7 @@ GooglePlayServices_Achievements_Show()
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_Achievements_Unlock
+# <a name="GooglePlayServices_Achievements_Unlock">GooglePlayServices_Achievements_Unlock
 
   This function requests the Google Play Services API to unlock ([AchievementState](#AchievementState)) the given achievement for the currently signed in player.
   The function will not return any value but it will create a request that will trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when it is ready.
@@ -429,7 +428,7 @@ if(async_load[?"success")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# AchievementState
+# <a name="AchievementState">AchievementState
 
   These constants specify the achievement state and are part of the [AchievementStatusJSON](#AchievementStatusJSON) struct returned by the call to [GooglePlayServices_Achievements_GetStatus](#GooglePlayServices_Achievements_GetStatus).
 
@@ -447,7 +446,7 @@ if(async_load[?"success")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# AchievementType
+# <a name="AchievementType">AchievementType
 
   These constants specify the achievement type and are part of the [AchievementStatusJSON](#AchievementStatusJSON) struct returned by the call to [GooglePlayServices_Achievements_GetStatus](#GooglePlayServices_Achievements_GetStatus).
 
@@ -464,7 +463,7 @@ if(async_load[?"success")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# AchievementStatusJSON
+# <a name="AchievementStatusJSON">AchievementStatusJSON
 
   The AchievementStatusJSON is a json formatted string returned by the function [GooglePlayServices_Achievements_GetStatus](#GooglePlayServices_Achievements_GetStatus).
   This string can be decoded into a struct using the [json_parse](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_parse.htm) and will provide the following members.
@@ -478,8 +477,8 @@ if(async_load[?"success")
 |typeAchievement|[AchievementType](#AchievementType)|The [AchievementType](#AchievementType) of the achievement|
 |xpValue|real|The XP value of this achievement|
 |lastUpdatedTimestamp|real|The timestamp (in millseconds since epoch) at which this achievement was last updated.|
-|revealedImage|string|A URI string that can be used to load the achievement's revealed image icon (see [GooglePlayServices_UriToPath](GooglePlayServices-UriToPath#GooglePlayServices_UriToPath)). Not present if the achievement has no revealed image. :eight_pointed_black_star: OPTIONAL|
-|unlockedImage|string|A URI string that can be used to load the achievement's unlocked image icon (see [GooglePlayServices_UriToPath](GooglePlayServices-UriToPath#GooglePlayServices_UriToPath)). Not present if the achievement has no revealed image. :eight_pointed_black_star: OPTIONAL|
+|revealedImage|string|A URI string that can be used to load the achievement's revealed image icon (see [GooglePlayServices_UriToPath](GooglePlayServices_UriToPath#GooglePlayServices_UriToPath)). Not present if the achievement has no revealed image. :eight_pointed_black_star: OPTIONAL|
+|unlockedImage|string|A URI string that can be used to load the achievement's unlocked image icon (see [GooglePlayServices_UriToPath](GooglePlayServices_UriToPath#GooglePlayServices_UriToPath)). Not present if the achievement has no revealed image. :eight_pointed_black_star: OPTIONAL|
 |currentSteps|real|The number of steps this user has gone toward unlocking this achievement. Only available for incremental achievement types ([AchievementType](#AchievementType)). :eight_pointed_black_star: OPTIONAL|
 |formattedCurrentSteps|string|The number of steps this user has gone toward unlocking this achievement (formatted for the user's locale). Only available for incremental achievement types ([AchievementType](#AchievementType)). :eight_pointed_black_star: OPTIONAL|
 |totalSteps|real|The total number of steps necessary to unlock this achievement. Only available for incremental achievement types ([AchievementType](#AchievementType)). :eight_pointed_black_star: OPTIONAL|

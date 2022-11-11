@@ -1,9 +1,8 @@
 <a id="top"></a>
-<a id="top"></a>
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# SavedGames
+# <a name="SavedGames">SavedGames
 
   The Saved Games service gives you a convenient way to save your players&#39; game progression to Google&#39;s servers. Your game can retrieve the saved game data to allow returning players to continue a game at their last save point from any device.
   <br>
@@ -35,7 +34,7 @@
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_SavedGames_CommitAndClose
+# <a name="GooglePlayServices_SavedGames_CommitAndClose">GooglePlayServices_SavedGames_CommitAndClose
 
   This function requests the Google Play Services API to commit data to a given save slot. The unique identifier of the slot needs to exist meaning that this function will only update already existing files (see [GooglePlayServices_SavedGames_CommitNew](#New_Topic2) for creating new ones) but the `description`, `data` and `coverPath` can be changed if needed.
   The function will not return any value but it will create a request that will trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when it is ready.
@@ -104,7 +103,7 @@ if(async_load[? "type"] == "GooglePlayServices_SavedGames_CommitAndClose")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_SavedGames_CommitNew
+# <a name="GooglePlayServices_SavedGames_CommitNew">GooglePlayServices_SavedGames_CommitNew
 
   This function requests the Google Play Services API to commit data to a given save slot. This function will create a new slot, if you want to update an already existing slot use the [GooglePlayServices_SavedGames_CommitAndClose](#GooglePlayServices_SavedGames_CommitAndClose) function.
   The function will not return any value but it will create a request that will trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when it is ready.
@@ -178,7 +177,7 @@ if(async_load[? "type"] == "GooglePlayServices_SavedGames_CommitNew")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_SavedGames_Delete
+# <a name="GooglePlayServices_SavedGames_Delete">GooglePlayServices_SavedGames_Delete
 
   This function requests the Google Play Services API to delete a given save slot given its unique identifier.
   The function will not return any value but it will create a request that will trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when it is ready.
@@ -244,7 +243,7 @@ if(async_load[? "type"] == "GooglePlayServices_SavedGames_Delete")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_SavedGames_DiscardAndClose
+# <a name="GooglePlayServices_SavedGames_DiscardAndClose">GooglePlayServices_SavedGames_DiscardAndClose
 
   This function requests the Google Play Services API to discard changes and close the currently opened save slot.
   The function will not return any value but it will create a request that will trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when it is ready.
@@ -310,7 +309,7 @@ if(async_load[? "type"] == "GooglePlayServices_SavedGames_DiscardAndClose")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_SavedGames_Load
+# <a name="GooglePlayServices_SavedGames_Load">GooglePlayServices_SavedGames_Load
 
   This function requests the Google Play Services API to query all the save slot metadata of the currently signed-in user.
   The function will not return any value but it will create a request that will trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when it is ready.
@@ -379,7 +378,7 @@ if(async_load[? "type"] == "GooglePlayServices_SavedGames_Load")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_SavedGames_Open
+# <a name="GooglePlayServices_SavedGames_Open">GooglePlayServices_SavedGames_Open
 
   This function requests the Google Play Services API to open a given save slot given its unique name identifier.
   The function will not return any value but it will create a request that will trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when it is ready.
@@ -449,7 +448,7 @@ if (!async_load[? "success"])
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_SavedGames_ShowSavedGamesUI
+# <a name="GooglePlayServices_SavedGames_ShowSavedGamesUI">GooglePlayServices_SavedGames_ShowSavedGamesUI
 
   This function requests Google Play Services API to open the saved games UI overlay, giving you the ability to see, add (optional) and delete (optional) the save slots.
 
@@ -530,7 +529,7 @@ switch(async_load[? "type"])
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# SnapshotMetadataJSON
+# <a name="SnapshotMetadataJSON">SnapshotMetadataJSON
 
   The **SnapshotMetadataJSON** is a json formatted string returned as the data in the following functions&#39; [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback response:
 
@@ -543,7 +542,7 @@ switch(async_load[? "type"])
 |Key|Type|Description|
 |----|----|----|
 |coverImageAspectRatio|real|The aspect ratio of the cover image for this snapshot, if any.|
-|coverImageUri|string|An image URI that can be used to load the snapshot's cover image (see [GooglePlayServices_UriToPath](GooglePlayServices-UriToPath#GooglePlayServices_UriToPath)). Not present if the metadata has no cover image. :eight_pointed_black_star: OPTIONAL|
+|coverImageUri|string|An image URI that can be used to load the snapshot's cover image (see [GooglePlayServices_UriToPath](GooglePlayServices_UriToPath#GooglePlayServices_UriToPath)). Not present if the metadata has no cover image. :eight_pointed_black_star: OPTIONAL|
 |description|string|The description of this snapshot.|
 |deviceName|real|The name of the device that wrote this snapshot, if known. :eight_pointed_black_star: OPTIONAL|
 |game|struct|A struct of [GameJSON](General#GameJSON) (doesn't require to be parsed).|

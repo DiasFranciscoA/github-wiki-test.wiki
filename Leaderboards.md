@@ -1,9 +1,8 @@
 <a id="top"></a>
-<a id="top"></a>
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# Leaderboards
+# <a name="Leaderboards">Leaderboards
 
   Leaderboards can be a fun way to drive competition among your players, both for your most hardcore fans (who will be fighting for the top spot in a public leaderboard) and for your more casual players (who will be interested in comparing their progress to their friends&#39;).
 
@@ -39,7 +38,7 @@
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_Leaderboard_LoadPlayerCenteredScores
+# <a name="GooglePlayServices_Leaderboard_LoadPlayerCenteredScores">GooglePlayServices_Leaderboard_LoadPlayerCenteredScores
 
   Asynchronously load the player-centered page of scores for a given leaderboard. If the player does not have a score on this leaderboard, this call will return the first page instead.
   The function will not return any value but it will create a request that will trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when it is ready.
@@ -125,7 +124,7 @@ if(async_load[?"type"] == "GooglePlayServices_Leaderboard_LoadPlayerCenteredScor
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_Leaderboard_LoadTopScores
+# <a name="GooglePlayServices_Leaderboard_LoadTopScores">GooglePlayServices_Leaderboard_LoadTopScores
 
   Asynchronously load the top page of scores for a given leaderboard.
   The function will not return any value but it will create a request that will trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when it is ready.
@@ -212,7 +211,7 @@ if(async_load[?"type"] == "GooglePlayServices_Leaderboard_LoadTopScores")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_Leaderboard_Show
+# <a name="GooglePlayServices_Leaderboard_Show">GooglePlayServices_Leaderboard_Show
 
   This function will call the Google Play Services overlay for a specific leaderboard.
 
@@ -253,7 +252,7 @@ GooglePlayServices_Leaderboard_Show(leaderboardId);
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_Leaderboard_ShowAll
+# <a name="GooglePlayServices_Leaderboard_ShowAll">GooglePlayServices_Leaderboard_ShowAll
 
   This function will call the general Google Play Services leaderboards overlay. Here the user will have access to all the existing leaderboards of the current application.
 
@@ -290,7 +289,7 @@ GooglePlayServices_Leaderboard_Show()
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_Leaderboard_SubmitScore
+# <a name="GooglePlayServices_Leaderboard_SubmitScore">GooglePlayServices_Leaderboard_SubmitScore
 
   This function requests the Google Play Services API to submit a score to the given leaderboard.
   The function will not return any value but it will create a request that will trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when it is ready.
@@ -360,7 +359,7 @@ if(async_load[?"success")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# LeaderboardCollection
+# <a name="LeaderboardCollection">LeaderboardCollection
 
   These constants specify the collection of a leaderboard querie and are used with the following functions:
 
@@ -380,7 +379,7 @@ if(async_load[?"success")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# LeaderboardTimeSpan
+# <a name="LeaderboardTimeSpan">LeaderboardTimeSpan
 
   These constants specify the time span of a leaderboard querie and are used with the following functions:
 
@@ -401,7 +400,7 @@ if(async_load[?"success")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# LeaderboardEntryJSON
+# <a name="LeaderboardEntryJSON">LeaderboardEntryJSON
 
   The **LeaderboardEntryJSON** is a json formatted string returned as the data in the following functions&#39; [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback response:
 
@@ -418,8 +417,8 @@ if(async_load[?"success")
 |rawScore|real|The raw score value.|
 |scoreHolder|[PlayerJSON](Player#PlayerJSON)|A struct of [PlayerJSON](Player#PlayerJSON) (doesn't require to be parsed).|
 |scoreHolderDisplayName|string|The display name of the player that scored this particular score.|
-|scoreHolderHiResImageUri|string|The URI of the hi-res image to display for the player who scored this score (you can later convert the uri to a local path using the [GooglePlayServices_UriToPath](GooglePlayServices-UriToPath#GooglePlayServices_UriToPath)).|
-|scoreHolderIconImageUri|string|The URI of the icon image to display for the player who scored this score (you can later convert the uri to a local path using the [GooglePlayServices_UriToPath](GooglePlayServices-UriToPath#GooglePlayServices_UriToPath)).|
+|scoreHolderHiResImageUri|string|The URI of the hi-res image to display for the player who scored this score (you can later convert the uri to a local path using the [GooglePlayServices_UriToPath](GooglePlayServices_UriToPath#GooglePlayServices_UriToPath)).|
+|scoreHolderIconImageUri|string|The URI of the icon image to display for the player who scored this score (you can later convert the uri to a local path using the [GooglePlayServices_UriToPath](GooglePlayServices_UriToPath#GooglePlayServices_UriToPath)).|
 
 
 <br><br>
@@ -429,7 +428,7 @@ if(async_load[?"success")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# LearderboardReportJSON
+# <a name="LearderboardReportJSON">LearderboardReportJSON
 
   The ****  **LearderboardReportJSON** is a json formatted string returned as the data in the following function [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback response:
 

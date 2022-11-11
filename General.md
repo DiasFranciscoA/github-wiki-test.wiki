@@ -1,9 +1,8 @@
 <a id="top"></a>
-<a id="top"></a>
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# General
+# <a name="General">General
 
   Play Games Services sign-in provides you with a player&#39;s gaming identity, which is a platform-level, gaming-specific identity for Android players. This identity helps build a relationship between your game and the player. Players are more willing to use this identity to sign in than with alternate centralized systems.
 
@@ -30,7 +29,7 @@
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_IsAuthenticated
+# <a name="GooglePlayServices_IsAuthenticated">GooglePlayServices_IsAuthenticated
 
   Queries the servers for the current authentication status.
   The function will not return any value but it will create a request that will trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when it is ready.
@@ -101,7 +100,7 @@ if(async_load[? "type"] == "GooglePlayServices_IsAuthenticated")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_IsAvailable
+# <a name="GooglePlayServices_IsAvailable">GooglePlayServices_IsAvailable
 
   This function returns whether or not the user has GooglePlayServices installed into their devices. This is required for using any of the extension functions.
 
@@ -128,7 +127,7 @@ bool
 ```gml
 if(GooglePlayServices_IsAvailable())
 {
-    show_debug_message(GooglePlayServices Available)
+    show_debug_message("GooglePlayServices Available")
     //Do something
 }
 ```
@@ -141,7 +140,7 @@ if(GooglePlayServices_IsAvailable())
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_RequestServerSideAccess
+# <a name="GooglePlayServices_RequestServerSideAccess">GooglePlayServices_RequestServerSideAccess
 
   Requests server-side access to Play Games Services for the currently signed-in player, this is necessary for 3rd party apps that need GooglePlayServices authentication.
   When requested, an authorization code is returned that can be used by your server to exchange for an access token (and conditionally a refresh token when `forceRefreshToken` is `true`). The access token may then be used by your server to access the Play Games Services web APIs. This is commonly used to complete a sign-in flow by verifying the Play Games Services player ID.
@@ -214,7 +213,7 @@ if(async_load[? "type"] == "GooglePlayServices_RequestServerSideAccess")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GooglePlayServices_SignIn
+# <a name="GooglePlayServices_SignIn">GooglePlayServices_SignIn
 
   Manually requests that your game sign in with Play Games Services.
   The function will not return any value but it will create a request that will trigger an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when it is ready.
@@ -289,7 +288,7 @@ if(async_load[? "type"] == "GooglePlayServices_SignIn")
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# GameJSON
+# <a name="GameJSON">GameJSON
 
   The **PlayerJSON** is a json formatted string that is presented **already parsed into a struct** inside the following [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback response structs:
 
@@ -303,9 +302,9 @@ if(async_load[? "type"] == "GooglePlayServices_SignIn")
 |description|string|The description of this game|
 |developerName|string|The name of the developer of this game|
 |displayName|string|The display name for this game|
-|featuredImageUri|string|An image URI that can be used to load the game's featured (banner) image from Google Play (see [GooglePlayServices_UriToPath](GooglePlayServices-UriToPath#GooglePlayServices_UriToPath)). Not present if the game has no featured image. :eight_pointed_black_star: OPTIONAL|
-|hiResImageUri|string|An image URI that can be used to load the game's hi-res image (see [GooglePlayServices_UriToPath](GooglePlayServices-UriToPath#GooglePlayServices_UriToPath)). Not present if the game has no high-res image. :eight_pointed_black_star: OPTIONAL|
-|iconImageUri|string|An image URI that can be used to load the game's icon (see [GooglePlayServices_UriToPath](GooglePlayServices-UriToPath#GooglePlayServices_UriToPath)). Not present if the game has no icon image. :eight_pointed_black_star: OPTIONAL|
+|featuredImageUri|string|An image URI that can be used to load the game's featured (banner) image from Google Play (see [GooglePlayServices_UriToPath](GooglePlayServices_UriToPath#GooglePlayServices_UriToPath)). Not present if the game has no featured image. :eight_pointed_black_star: OPTIONAL|
+|hiResImageUri|string|An image URI that can be used to load the game's hi-res image (see [GooglePlayServices_UriToPath](GooglePlayServices_UriToPath#GooglePlayServices_UriToPath)). Not present if the game has no high-res image. :eight_pointed_black_star: OPTIONAL|
+|iconImageUri|string|An image URI that can be used to load the game's icon (see [GooglePlayServices_UriToPath](GooglePlayServices_UriToPath#GooglePlayServices_UriToPath)). Not present if the game has no icon image. :eight_pointed_black_star: OPTIONAL|
 |leaderboardCount|real|The number of leaderboards registered for this game|
 |primaryCategory|string|The primary category of the game|
 |secondaryCategory|string|The secondary category of the game|
