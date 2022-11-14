@@ -14,7 +14,7 @@
 FirebaseAnalytics_LogEvent(event, params)
 ```
 
-|Argument|Tyoe|Description|
+|Argument|Type|Description|
 |----|----|----|
 |event|string|The event data (available [events](https://firebase.google.com/docs/reference/android/com/google/firebase/analytics/FirebaseAnalytics.Event) reference)|
 |params|string|The data as a **JSON formatted** string (available [params](https://firebase.google.com/docs/reference/android/com/google/firebase/analytics/FirebaseAnalytics.Param) reference)|
