@@ -8,22 +8,22 @@
 
 1. Go to the [Firebase Console](https://console.firebase.google.com/) web site.
 2. Click on **Add Project** to create your new project.<br>
-      ![](../blob/main/setupProjectStep1.PNG)
+      ![](../blob/main/docs/assets/setupProjectStep1.PNG)
 
 3. Enter a name for your project and click on the **C**  **ontinue** button.<br>
-      ![](../blob/main/setupProjectStep2.PNG)
+      ![](../blob/main/docs/assets/setupProjectStep2.PNG)
 
 4. On the next page, make sure that **Enable Google Analytics for this project** is enabled and then click the **Continue** button:<br>
-      ![](../blob/main/setupProjectStep3.PNG)
+      ![](../blob/main/docs/assets/setupProjectStep3.PNG)
 
 5. Select your account and click the **Create project** button:<br>
-      ![](../blob/main/setupProjectStep4.PNG)
+      ![](../blob/main/docs/assets/setupProjectStep4.PNG)
 
 6. Wait a moment until you project is created; after a few moments you should see the page shown below:<br>
-      ![](../blob/main/setupProjectStep5.PNG)
+      ![](../blob/main/docs/assets/setupProjectStep5.PNG)
 
 7. You will now be taken to your new project&#39;s home page:<br>
-      ![](../blob/main/setupProjectStep6.PNG)
+      ![](../blob/main/docs/assets/setupProjectStep6.PNG)
 
 8. Continue your adventure with the Firebase extensions provided for GameMaker!
 

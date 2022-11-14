@@ -14,17 +14,17 @@
 ## Enabling Remote Config
 
 1. Go to ** **Remote Config** ****** and click on the **Create configuration** button:<em><strong><br>
-          ![](../blob/main/remoteConfigEnable.PNG)
+          ![](../blob/main/docs/assets/remoteConfigEnable.PNG)
 </strong></em>
 2. Click on the **Add parameter** button: ** <br>
-      <em><strong>![](../blob/main/remoteConfigAddParameter.PNG)
+      <em><strong>![](../blob/main/docs/assets/remoteConfigAddParameter.PNG)
 </strong></em> ** ** ** 
 
 3. Add a **Parameter name (key)** and a **Default value (string/real),** then click **Save:** <em><strong><br>
-          ![](../blob/main/remoteConfigCreateParameter.PNG)
+          ![](../blob/main/docs/assets/remoteConfigCreateParameter.PNG)
 </strong></em>
 4. After adding all your parameters, don&#39;t forget to click **Publish changes:** <br>
-      <strong>![](../blob/main/remoteConfigPublish.PNG)
+      <strong>![](../blob/main/docs/assets/remoteConfigPublish.PNG)
 </strong>
 
 5. You are now all set to use the Remote Config extension!
