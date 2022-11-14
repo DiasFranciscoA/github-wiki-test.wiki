@@ -34,7 +34,7 @@ dbReference Struct
 var rootPath = "database";
 var dbReference = FirebaseFirestore(rootPath).Child("players/hero");
 ```
-  The code sample above will create a ***&lt;dbReference&gt;*** to the `&quot;database&quot;` path and afterwards appends the relative path `&quot;player/hero&quot;` to it, meaning the resulting reference (`dbReference`) now points to the `&quot;database/player/hero&quot;` path.
+  The code sample above will create a ***&lt;dbReference&gt;*** to the `"database"` path and afterwards appends the relative path `"player/hero"` to it, meaning the resulting reference (`dbReference`) now points to the `"database/player/hero"` path.
 
 <br><br>
 
@@ -91,7 +91,7 @@ Asynchronous Social Event
 ```gml
 listenerId = FirebaseFirestore("myCollection/oldDoc").Delete()
 ```
-  In the code above we first get the reference to a database path (`&quot;myCollection/oldDoc&quot;`) and then delete that entry. The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
+  In the code above we first get the reference to a database path (`"myCollection/oldDoc"`) and then delete that entry. The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
 
 ```gml
 if (async_load[? "type"] == "FirebaseFirestore_Document_Delete")
@@ -155,7 +155,7 @@ var json = json_stringify(data);
 FirebaseFirestore("playersCollection/heroDocument").Set(json);
 
 ```
-  The code sample above will create a data structure (`data`) that will be stored inside the database. This data needs to be converted to string using the [json_stringify](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_stringify.htm) function. Afterwards it creates a ***&lt;dbReference&gt;*** to the path `&quot;playersCollection/heroDocument&quot;` and calls the [Set](#&lt;dbReference&gt;_Set) method on it (setting the database path to the specified value).
+  The code sample above will create a data structure (`data`) that will be stored inside the database. This data needs to be converted to string using the [json_stringify](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_stringify.htm) function. Afterwards it creates a ***&lt;dbReference&gt;*** to the path `"playersCollection/heroDocument"` and calls the [Set](#&lt;dbReference&gt;_Set) method on it (setting the database path to the specified value).
 
 
 <br><br>
@@ -214,7 +214,7 @@ Asynchronous Social Event
 ```gml
 listenerId = FirebaseFirestore("myCollection/newDoc").Listener();
 ```
-  The code above starts listening for updates on the document (`&quot;myCollection/newDoc&quot;`). If this reference gets updated, set or deleted an Async event will be triggered. The function call will return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
+  The code above starts listening for updates on the document (`"myCollection/newDoc"`). If this reference gets updated, set or deleted an Async event will be triggered. The function call will return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
 
 ```gml
 if (async_load[? "type"] == "FirebaseFirestore_Document_Listener")
@@ -364,7 +364,7 @@ dbReference Struct
 var dbPath = "database/player/hero";
 var dbReference = FirebaseFirestore(dbPath).Parent();
 ```
-  The code above creates a ***&lt;dbReference&gt;*** to the `&quot;database/player/hero&quot;` path and afterwards goes up to the parent path meaning the resulting reference (`dbReference`) now points to the `&quot;database/player&quot;` path.
+  The code above creates a ***&lt;dbReference&gt;*** to the `"database/player/hero"` path and afterwards goes up to the parent path meaning the resulting reference (`dbReference`) now points to the `"database/player"` path.
 
 
 <br><br>
@@ -419,7 +419,7 @@ Asynchronous Social Event
 ```gml
 listenerId = FirebaseFirestore("myCollection/myDoc").Read()
 ```
-  The code above first gets the reference to a database document (`&quot;myCollection/oldDoc&quot;`) and then reads that entry. The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
+  The code above first gets the reference to a database document (`"myCollection/oldDoc"`) and then reads that entry. The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
 
 ```gml
 if (async_load[? "type"] == "FirebaseFirestore_Document_Read")
@@ -493,7 +493,7 @@ Asynchronous Social Event
 var json = json_stringify({ name: "Hero", level: 100 });
 listenerId = FirebaseFirestore("myCollection/newDoc").Set(json);
 ```
-  The code above creates a JSON formatted string of a struct (using the [json_stringify](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_stringify.htm) function) and then sets the database document (`&quot;myCollection/newDoc&quot;`) to the new string. The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
+  The code above creates a JSON formatted string of a struct (using the [json_stringify](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_stringify.htm) function) and then sets the database document (`"myCollection/newDoc"`) to the new string. The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
 
 ```gml
 if (async_load[? "type"] == "FirebaseFirestore_Document_Set")
@@ -571,7 +571,7 @@ Asynchronous Social Event
 var json = json_stringify({ level: 200 });
 listenerId = FirebaseFirestore("myCollection/newDoc").Update(json);
 ```
-  The code above creates a JSON formatted string of a struct (using the [json_stringify](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_stringify.htm) function) and then updates the document (`&quot;myCollection/newDoc&quot;`) with the new key/value pairs (omitted keys will not be deleted). The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
+  The code above creates a JSON formatted string of a struct (using the [json_stringify](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_stringify.htm) function) and then updates the document (`"myCollection/newDoc"`) with the new key/value pairs (omitted keys will not be deleted). The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
 
 ```gml
 if (async_load[? "type"] == "FirebaseFirestore_Document_Update")
@@ -627,7 +627,7 @@ dbReference Struct
 ```gml
 listenerId = FirebaseFirestore("myCollection").OrderBy("Points", "ASCENDING").EndAt(99).Query();
 ```
-  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `&quot;myCollection&quot;` ordered by the `&quot;Points&quot;` field in an ascending order (using the [OrderBy](#&lt;dbReference&gt;_OrderBy) function) ending the query results when the `&quot;Points&quot;` reach the value `99`.
+  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `"myCollection"` ordered by the `"Points"` field in an ascending order (using the [OrderBy](#&lt;dbReference&gt;_OrderBy) function) ending the query results when the `"Points"` reach the value `99`.
 
 <br><br>
 
@@ -667,7 +667,7 @@ dbReference Struct
 ```gml
 listenerId = FirebaseFirestore("myCollection").OrderBy("Points", "ASCENDING").Limit(10).Query();
 ```
-  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `&quot;myCollection&quot;` ordered by the `&quot;Points&quot;` field in an ascending order (using the [OrderBy](#&lt;dbReference&gt;_OrderBy) function) and returns the first `10` elements.
+  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `"myCollection"` ordered by the `"Points"` field in an ascending order (using the [OrderBy](#&lt;dbReference&gt;_OrderBy) function) and returns the first `10` elements.
 
 <br><br>
 
@@ -712,7 +712,7 @@ dbReference Struct
 ```gml
 listenerId = FirebaseFirestore("myCollection").OrderBy("Points", "ASCENDING").Limit(10).Query();
 ```
-  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `&quot;myCollection&quot;` ordered by the `&quot;Points&quot;` field in an ascending order and returns the first `10` elements (using the [Limit](#&lt;dbReference&gt;_Limit) function).
+  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `"myCollection"` ordered by the `"Points"` field in an ascending order and returns the first `10` elements (using the [Limit](#&lt;dbReference&gt;_Limit) function).
 
 
 <br><br>
@@ -767,7 +767,7 @@ Asynchronous Social Event
 ```gml
 listenerId = FirebaseFirestore("myCollection").OrderBy("Points", "ASCENDING").Limit(10).Query();
 ```
-  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `&quot;myCollection&quot;` ordered by the `&quot;Points&quot;` field in an ascending order and returns the first `10` elements (using the [Limit](#&lt;dbReference&gt;_Limit) function). The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
+  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `"myCollection"` ordered by the `"Points"` field in an ascending order and returns the first `10` elements (using the [Limit](#&lt;dbReference&gt;_Limit) function). The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
 
 ```gml
 if (async_load[? "type"] == "FirebaseFirestore_Collection_Query")
@@ -823,7 +823,7 @@ dbReference Struct
 ```gml
 listenerId = FirebaseFirestore("myCollection").OrderBy("Points", "ASCENDING").StartAt(10).Query();
 ```
-  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `&quot;myCollection&quot;` ordered by the `&quot;Points&quot;` field in an ascending order (using the [OrderBy](#&lt;dbReference&gt;_OrderBy) function) starting the query results when the `&quot;Points&quot;` fields is higher then `10`.
+  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `"myCollection"` ordered by the `"Points"` field in an ascending order (using the [OrderBy](#&lt;dbReference&gt;_OrderBy) function) starting the query results when the `"Points"` fields is higher then `10`.
 
 <br><br>
 
@@ -865,7 +865,7 @@ dbReference Struct
 ```gml
 listenerId = FirebaseFirestore("myCollection").Where("Points", ">=", 1000).Query();
 ```
-  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `&quot;myCollection&quot;` returning every element where the `&quot;Points&quot;` field is more than or equal to `1000`.
+  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `"myCollection"` returning every element where the `"Points"` field is more than or equal to `1000`.
 
 
 <br><br>
@@ -907,7 +907,7 @@ dbReference Struct
 ```gml
 listenerId = FirebaseFirestore("myCollection").WhereEqual("Points", 1000).Query();
 ```
-  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `&quot;myCollection&quot;` returning every element where the `&quot;Points&quot;` field is equal to `1000`.
+  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `"myCollection"` returning every element where the `"Points"` field is equal to `1000`.
 
 
 <br><br>
@@ -949,7 +949,7 @@ dbReference Struct
 ```gml
 listenerId = FirebaseFirestore("myCollection").WhereGreaterThan("Points", 1000).Query();
 ```
-  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `&quot;myCollection&quot;` returning every element where the `&quot;Points&quot;` field is greater than `1000`.
+  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `"myCollection"` returning every element where the `"Points"` field is greater than `1000`.
 
 
 <br><br>
@@ -991,7 +991,7 @@ dbReference Struct
 ```gml
 listenerId = FirebaseFirestore("myCollection").WhereGreaterThanOrEqual("Points", 1000).Query();
 ```
-  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `&quot;myCollection&quot;` returning every element where the `&quot;Points&quot;` field is greater than or equal to `1000`.
+  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `"myCollection"` returning every element where the `"Points"` field is greater than or equal to `1000`.
 
 
 <br><br>
@@ -1033,7 +1033,7 @@ dbReference Struct
 ```gml
 listenerId = FirebaseFirestore("myCollection").WhereLessThan("Points", 1000).Query();
 ```
-  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `&quot;myCollection&quot;` returning every element where the `&quot;Points&quot;` field is less than `1000`.
+  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `"myCollection"` returning every element where the `"Points"` field is less than `1000`.
 
 
 <br><br>
@@ -1075,7 +1075,7 @@ dbReference Struct
 ```gml
 listenerId = FirebaseFirestore("myCollection").WhereLessThanOrEqual("Points", 1000).Query();
 ```
-  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `&quot;myCollection&quot;` returning every element where the `&quot;Points&quot;` field is less than or equal to `1000`.
+  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `"myCollection"` returning every element where the `"Points"` field is less than or equal to `1000`.
 
 
 <br><br>
@@ -1117,7 +1117,7 @@ dbReference Struct
 ```gml
 listenerId = FirebaseFirestore("myCollection").WhereNotEqual("Points", 1000).Query();
 ```
-  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `&quot;myCollection&quot;` returning every element where the `&quot;Points&quot;` field is not equal to `1000`.
+  The code above performs a query (using the [Query](#&lt;dbReference&gt;_Query) function) on the database reference `"myCollection"` returning every element where the `"Points"` field is not equal to `1000`.
 
 
 <br><br>

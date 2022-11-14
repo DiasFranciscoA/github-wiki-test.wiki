@@ -37,7 +37,7 @@ var _data = { screen_name : room_get_name(room) };
 FirebaseAnalytics_LogEvent("screen_view", json_stringify(_data))
 
 ```
-  In the code sample above we will submit a log to the event `&quot;screen_view&quot;` (see [event](https://firebase.google.com/docs/reference/android/com/google/firebase/analytics/FirebaseAnalytics.Event#SCREEN_VIEW) details), so first create a data struct with a parameter named `&quot;screen_name&quot;` (this is one of the allowed parameters) and convert it to a string using the [json_stringify](https://manual-en.yoyogames.com/#t=GameMaker_Language%2FGML_Reference%2FFile_Handling%2FEncoding_And_Hashing%2Fjson_stringify.htm) function.
+  In the code sample above we will submit a log to the event `"screen_view"` (see [event](https://firebase.google.com/docs/reference/android/com/google/firebase/analytics/FirebaseAnalytics.Event#SCREEN_VIEW) details), so first create a data struct with a parameter named `"screen_name"` (this is one of the allowed parameters) and convert it to a string using the [json_stringify](https://manual-en.yoyogames.com/#t=GameMaker_Language%2FGML_Reference%2FFile_Handling%2FEncoding_And_Hashing%2Fjson_stringify.htm) function.
 
 
 <br><br>
@@ -172,7 +172,7 @@ var parameters = {
 FirebaseAnalytics_SetDefaultEventParameters(json_stringify(parameters))
 
 ```
-  With the code above we are setting the default parameters to be used on all further calls to [FirebaseAnalytics_LogEvent](#FirebaseAnalytics_LogEvent). First we create a struct (`parameters`) with a `&quot;playerName&quot;` and `&quot;bossName&quot;` keys, the boss name is set to `pointer_null` meaning it will be removed from the set of default event parameters.
+  With the code above we are setting the default parameters to be used on all further calls to [FirebaseAnalytics_LogEvent](#FirebaseAnalytics_LogEvent). First we create a struct (`parameters`) with a `"playerName"` and `"bossName"` keys, the boss name is set to `pointer_null` meaning it will be removed from the set of default event parameters.
 
 <br><br>
 
@@ -252,7 +252,7 @@ N/A
 ```gml
 FirebaseAnalytics_SetUserId("myUser123");
 ```
-  The above code will set the user ID to the string `&quot;myUser123&quot;`.
+  The above code will set the user ID to the string `"myUser123"`.
 
 <br><br>
 
@@ -293,7 +293,7 @@ N/A
 ```gml
 FirebaseAnalytics_SetUserProperty("location","UK");
 ```
-  The code above will set an user property `&quot;location&quot;` to the value `&quot;UK&quot;`.
+  The code above will set an user property `"location"` to the value `"UK"`.
 
 
 <br><br>

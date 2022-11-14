@@ -260,7 +260,7 @@ Asynchronous Social Event
 ```gml
 FirebaseCloudMessaging_SubscribeToTopic("my_awesome_topic")
 ```
-  In the code above we request a subscription to a topic (`&quot;my_awesome topic&quot;`). The function callback can be caught inside an [Async Social](https://manual-en.yoyogames.com/#t=The_Asset_Editors%2FObject_Properties%2FAsync_Events%2FSocial.htm) event.
+  In the code above we request a subscription to a topic (`"my_awesome topic"`). The function callback can be caught inside an [Async Social](https://manual-en.yoyogames.com/#t=The_Asset_Editors%2FObject_Properties%2FAsync_Events%2FSocial.htm) event.
 
 ```gml
 if(async_load[?"type"] == "FirebaseCloudMessaging_SubscribeToTopic")
@@ -334,7 +334,7 @@ Asynchronous Social Event
 ```gml
 FirebaseCloudMessaging_UnsubscribeFromTopic("my_awesome_topic")
 ```
-  In the code above we request for the subscription to the topic `&quot;my_awesome topic&quot;` to be canceled. The function callback can be caught inside an [Async Social](https://manual-en.yoyogames.com/#t=The_Asset_Editors%2FObject_Properties%2FAsync_Events%2FSocial.htm) event.
+  In the code above we request for the subscription to the topic `"my_awesome topic"` to be canceled. The function callback can be caught inside an [Async Social](https://manual-en.yoyogames.com/#t=The_Asset_Editors%2FObject_Properties%2FAsync_Events%2FSocial.htm) event.
 
 ```gml
 if(async_load[?"type"] == "FirebaseCloudMessaging_UnsubscribeFromTopic")

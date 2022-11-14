@@ -81,7 +81,7 @@
 
 1. Click the **Settings** icon (next to Project Overview) and then **Project settings:** <br>
 
-2. Now go to the **Your apps** ****** section and click on the **Web** (`&lt;/&gt;`) button:<br>
+2. Now go to the **Your apps** ****** section and click on the **Web** (``) button:<br>
 
 3. Enter your App nickname (required):
 4. On this screen, just copy the **firebaseConfig** struct:<br>
@@ -95,7 +95,7 @@
 
 9. Open the **index.html** file in Notepad++ or Visual Studio Code (or any other text editor you prefer).<br>
 
-10. Now we need to add the following code between the `&lt;/head&gt;` and `&lt;body&gt;` tags (line 72 in the **html.index** image above):
+10. Now we need to add the following code between the `` and `<body>`</body> tags (line 72 in the **html.index** image above):
 
 ```gml
 <script src="https://www.gstatic.com/firebasejs/8.9.1/firebase-app.js"></script>

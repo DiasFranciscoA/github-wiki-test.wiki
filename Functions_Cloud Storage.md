@@ -202,7 +202,7 @@ if (async_load[? "type"] == "FirebaseStorage_Download")
     }
 }
 ```
-  The code above matches the response against the correct event **type** and if the download has not finished yet (`&quot;success&quot;` key is not present) then calculates the download percentage and stores it inside a global variable (`global.percent`). When the download finishes it checks if it was a successful download and if so it adds the downloaded file as a sprite (using the [sprite_add](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_add.htm) function).
+  The code above matches the response against the correct event **type** and if the download has not finished yet (`"success"` key is not present) then calculates the download percentage and stores it inside a global variable (`global.percent`). When the download finishes it checks if it was a successful download and if so it adds the downloaded file as a sprite (using the [sprite_add](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_add.htm) function).
 
 > **:information_source: NOTE**
 >
@@ -343,7 +343,7 @@ Asynchronous Social Event
 ```gml
 listenerId = FirebaseStorage_List("/testing", 5);
 ```
-  The code above queries for files and folders inside the path `&quot;/testing&quot;`, returning a maximum of `5` results. The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
+  The code above queries for files and folders inside the path `"/testing"`, returning a maximum of `5` results. The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
 
 ```gml
 if (async_load[? "type"] == "FirebaseStorage_List")
@@ -415,7 +415,7 @@ Asynchronous Social Event
 ```gml
 listenerId = FirebaseStorage_ListAll("/testing");
 ```
-  The code above queries for all files and folders inside the path `&quot;/testing&quot;`. The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
+  The code above queries for all files and folders inside the path `"/testing"`. The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
 
 ```gml
 if (async_load[? "type"] == "FirebaseStorage_ListAll")
@@ -509,7 +509,7 @@ if (async_load[? "type"] == "FirebaseStorage_Upload")
     }
 }
 ```
-  The code above matches the response against the correct event **type** and if the upload has not finished yet (`&quot;success&quot;` key is not present) then calculates the upload percentage and stores it inside a global variable (`global.percent`).
+  The code above matches the response against the correct event **type** and if the upload has not finished yet (`"success"` key is not present) then calculates the upload percentage and stores it inside a global variable (`global.percent`).
 
 
 <br><br>

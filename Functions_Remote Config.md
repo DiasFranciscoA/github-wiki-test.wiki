@@ -109,7 +109,7 @@ N/A
 ```gml
 var magicNumber = FirebaseRemoteConfig_GetDouble("MagicNumber")
 ```
-  The code above reads the **double** value parameter for the key `&quot;MagicNumber&quot;` that is stored in the Remote Config Extension map.
+  The code above reads the **double** value parameter for the key `"MagicNumber"` that is stored in the Remote Config Extension map.
 
 
 <br><br>
@@ -171,7 +171,7 @@ for(var i = 0 ; i < count; i++)
 
 1. The activated value, if the last successful [FirebaseRemoteConfig_FetchAndActivate](#FirebaseRemoteConfig_FetchAndActivate) contained the key.
 2. The default value, if the key was set with [FirebaseRemoteConfig_SetDefaultsAsync](#FirebaseRemoteConfig_SetDefaultsAsync).
-3. The default string value: `&quot;&quot;` (empty string).
+3. The default string value: `""` (empty string).
 
 <br>
 
@@ -200,7 +200,7 @@ String
 ```gml
 var configuration = FirebaseRemoteConfig_GetString("Configuration")
 ```
-  The code above reads the **string** value parameter for the key `&quot;Configuration&quot;` that is stored in the Remote Config Extension map.
+  The code above reads the **string** value parameter for the key `"Configuration"` that is stored in the Remote Config Extension map.
 
 
 <br><br>

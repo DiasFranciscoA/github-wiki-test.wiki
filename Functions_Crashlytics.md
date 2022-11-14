@@ -235,7 +235,7 @@ switch (characterClass)
 }
 
 ```
-  In the code above we have a switch statement where the variable (`characterClass`) is expected to only be equal to either `&quot;hero&quot;` or `&quot;enemy&quot;`. If it happens to be none of these then we might want to report this even though it&#39;s not a fatal error.
+  In the code above we have a switch statement where the variable (`characterClass`) is expected to only be equal to either `"hero"` or `"enemy"`. If it happens to be none of these then we might want to report this even though it&#39;s not a fatal error.
 
 
 <br><br>
@@ -278,7 +278,7 @@ N/A
 ```gml
 FirebaseCrashlytics_SetCustomKey("level", room_get_name(room));
 ```
-  The code above sets the custom key `&quot;level&quot;` to be included in subsequent reports, which can help the developer know which room caused a certain crash.
+  The code above sets the custom key `"level"` to be included in subsequent reports, which can help the developer know which room caused a certain crash.
 
 
 <br><br>

@@ -2170,7 +2170,7 @@ Asynchronous Social Event
 ```gml
 listenerId = FirebaseAuthentication_UnlinkProvider("apple.com");
 ```
-  In the code above we attempt to unlink the provider `&quot;apple.com&quot;` from the current user. The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
+  In the code above we attempt to unlink the provider `"apple.com"` from the current user. The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
 
 ```gml
 if (async_load[? "id"] == listenerId)
@@ -2320,7 +2320,7 @@ Asynchronous Social Event
 ```gml
 listenerId = SDKFirebaseAuthentication_LinkWithProvider("apple.com");
 ```
-  In the code above we attempt to link the current user to the `&quot;apple.com&quot;` provider (see [Apple](LogIns_Authentication#Apple Authentication) for more information on this authentication method). The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
+  In the code above we attempt to link the current user to the `"apple.com"` provider (see [Apple](LogIns_Authentication#Apple Authentication) for more information on this authentication method). The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
 
 ```gml
 if (async_load[? "id"] == listenerId)
@@ -2470,7 +2470,7 @@ Asynchronous Social Event
 ```gml
 listenerId = SDKFirebaseAuthentication_ReauthenticateWithProvider("apple.com");
 ```
-  In the code above we attempt to re-authenticate the current user to the `&quot;apple.com&quot;` provider (see [Apple](LogIns_Authentication#Apple Authentication) for more information on this authentication method). The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
+  In the code above we attempt to re-authenticate the current user to the `"apple.com"` provider (see [Apple](LogIns_Authentication#Apple Authentication) for more information on this authentication method). The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
 
 ```gml
 if (async_load[? "id"] == listenerId)
@@ -2620,7 +2620,7 @@ Asynchronous Social Event
 ```gml
 listenerId = SDKFirebaseAuthentication_SignInWithProvider("apple.com");
 ```
-  In the code above we attempt to sign in the current user using the `&quot;apple.com&quot;` provider (see [Apple](LogIns_Authentication#Apple Authentication) for more information on this authentication method). The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
+  In the code above we attempt to sign in the current user using the `"apple.com"` provider (see [Apple](LogIns_Authentication#Apple Authentication) for more information on this authentication method). The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
 
 ```gml
 if (async_load[? "id"] == listenerId)

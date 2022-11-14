@@ -17,9 +17,9 @@
   You will need to obtain these parameters:
 
 * **token:** Obtained from the callback of `AppleSignIn_CrossPlatform_AuthoriseUser` function (included in the Apple SignIn extension) **<strong>** </strong>
-* **provider:** `&quot;apple.com&quot;`
-* **token_kind:** `&quot;id_token&quot;` ** **** 
-* **redirect_uri**  **: `&quot;https://***.firebaseapp.com/__/auth/handler&quot;`** , this value can be obtained from the [Firebase Console](https://console.firebase.google.com/) **→ Authentication → Sign-In Method → Sign-In Providers → Apple** 
+* **provider:** `"apple.com"`
+* **token_kind:** `"id_token"` ** **** 
+* **redirect_uri**  **: `"https://***.firebaseapp.com/__/auth/handler"`** , this value can be obtained from the [Firebase Console](https://console.firebase.google.com/) **→ Authentication → Sign-In Method → Sign-In Providers → Apple** 
 
 ## Functions
 
@@ -150,8 +150,8 @@ exports.customSignUp = functions.https.onRequest((req, res) =>
   You will need to obtain these parameters:
 
 * **token:** Obtained from the call to the `fb_asscesstoken` function (included in the Facebook Extension) **<strong>** </strong>
-* **provider:** `&quot;facebook.com&quot;`
-* **token_kind:** `&quot;access_token&quot;` ** **** 
+* **provider:** `"facebook.com"`
+* **token_kind:** `"access_token"` ** **** 
 * **redirect_uri**  **:** This value can be obtained from [Firebase Console](https://console.firebase.google.com/) **→ Authentication → Sign-In Method → Sign-In Providers → Facebook** (see the image below)<br>
 
 ## Functions
@@ -221,9 +221,9 @@ exports.customSignUp = functions.https.onRequest((req, res) =>
   You will need to obtain these parameters:
 
 * **token:** Obtained from the callback of the `GoogleSignIn_Show` function (included in the [Google SignIn](https://marketplace.yoyogames.com/assets/10457/google-signin-ext) extension) **<strong>** </strong>
-* **provider:** `&quot;google.com&quot;`
-* **token_kind:** `&quot;id_token&quot;` ** **** 
-* **redirect_uri**  **:** `&quot;&quot;`
+* **provider:** `"google.com"`
+* **token_kind:** `"id_token"` ** **** 
+* **redirect_uri**  **:** `""`
 
 ## Functions
 
@@ -259,9 +259,9 @@ exports.customSignUp = functions.https.onRequest((req, res) =>
   You will need to obtain these parameters:
 
 * **token:** Obtained from the call to the `GooglePlayServices_RequestServerSideAccess` function (included in the Google Play Services extension, check documentation for more details) **<strong>** </strong>
-* **provider:** `&quot;playgames.google.com&quot;`
-* **token_kind:** `&quot;serverAuthCode&quot;` ** **** 
-* **redirect_uri**  **:** `&quot;&quot;`
+* **provider:** `"playgames.google.com"`
+* **token_kind:** `"serverAuthCode"` ** **** 
+* **redirect_uri**  **:** `""`
 
 ## Functions
 

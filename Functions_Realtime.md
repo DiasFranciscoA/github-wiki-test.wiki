@@ -42,7 +42,7 @@ FirebaseRealTime().Path("players/hero/hp").Set(100);
 FirebaseRealTime(dbUrl).Path("players/hero/hp").Set(100);
 
 ```
-  Above we have two database interaction examples. In the first one we create a reference to a database entry (`&quot;players/hero/hp&quot;`, using the chained method [Path](#&lt;dbEntryRef&gt;_Path)) and afterwards we set that entry to the value `100` (using the method [Set](#&lt;dbEntryRef&gt;_Set)). The second example is very similar but we pass in a specific database URL (`dbUrl`) to the main function call; this is very powerful and allows the developer to have access as many different databases as needed.
+  Above we have two database interaction examples. In the first one we create a reference to a database entry (`"players/hero/hp"`, using the chained method [Path](#&lt;dbEntryRef&gt;_Path)) and afterwards we set that entry to the value `100` (using the method [Set](#&lt;dbEntryRef&gt;_Set)). The second example is very similar but we pass in a specific database URL (`dbUrl`) to the main function call; this is very powerful and allows the developer to have access as many different databases as needed.
 
 
 <br><br>
@@ -101,7 +101,7 @@ Asynchronous Social Event
 ```gml
 listenerId = FirebaseRealTime("players/hero").Listener();
 ```
-  The code above starts listening for updates on the database entry (`&quot;player/hero&quot;`). If this reference gets updated, set or deleted an async event will be triggered. The function call will return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
+  The code above starts listening for updates on the database entry (`"player/hero"`). If this reference gets updated, set or deleted an async event will be triggered. The function call will return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
 
 ```gml
 if (async_load[? "type"] == "FirebaseRealTime_Listener")
@@ -171,7 +171,7 @@ Asynchronous Social Event
 ```gml
 listenerId = FirebaseRealTime().Path("myCollection/oldDoc").Exists()
 ```
-  In the code above we first get the reference to a database path (`&quot;myCollection/oldDoc&quot;`, using the function [Path](#&lt;dbEntryRef&gt;_Path)) and check if that entry exists in our database. The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
+  In the code above we first get the reference to a database path (`"myCollection/oldDoc"`, using the function [Path](#&lt;dbEntryRef&gt;_Path)) and check if that entry exists in our database. The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
 
 ```gml
 if (async_load[? "type"] == "FirebaseRealTime_Exists")
@@ -240,7 +240,7 @@ Asynchronous Social Event
 ```gml
 listenerId = FirebaseRealTime().Path("myCollection/oldDoc").Delete();
 ```
-  In the code above we first get the reference to a database path (`&quot;myCollection/oldDoc&quot;`, using the method [Path](#&lt;dbEntryRef&gt;_Path)) and then delete that entry. The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
+  In the code above we first get the reference to a database path (`"myCollection/oldDoc"`, using the method [Path](#&lt;dbEntryRef&gt;_Path)) and then delete that entry. The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
 
 ```gml
 if (async_load[? "type"] == "FirebaseRealTime_Delete")
@@ -366,7 +366,7 @@ FirebaseRealTime().ListenerRemoveAll()
 
 > **:information_source: NOTE**
 >
-> Paths are a representation of references in the database (i.e.: the path to get `&quot;Opera X YoYoGames&quot;` is `&quot;Testing/String&quot;`).
+> Paths are a representation of references in the database (i.e.: the path to get `"Opera X YoYoGames"` is `"Testing/String"`).
 
 <br>
 
@@ -395,7 +395,7 @@ dbEntryRef Struct
 ```gml
 FirebaseRealTime().Path("Testing/String").Read();
 ```
-  The code above first creates the reference to a database entry (`&quot;Testing/String&quot;`) and then reads that entry (using the [Read](#&lt;dbEntryRef&gt;_Read) method).
+  The code above first creates the reference to a database entry (`"Testing/String"`) and then reads that entry (using the [Read](#&lt;dbEntryRef&gt;_Read) method).
 
 
 <br><br>
@@ -437,7 +437,7 @@ dbEntryRef Struct
 var parentNode = "characters/player";
 var nodeRef = FirebaseRealTime().Path(parentNode).Child("heath");
 ```
-  The code sample above will create a ***&lt;dbNodeRef&gt;*** to the `&quot;characters/player&quot;` path (using the [Path](#&lt;dbEntryRef&gt;_Path) method) and afterwards append the relative path `&quot;health&quot;` to it, meaning the resulting reference (`nodeRef`) now points to the `&quot;characters/player/health&quot;` path.
+  The code sample above will create a ***&lt;dbNodeRef&gt;*** to the `"characters/player"` path (using the [Path](#&lt;dbEntryRef&gt;_Path) method) and afterwards append the relative path `"health"` to it, meaning the resulting reference (`nodeRef`) now points to the `"characters/player/health"` path.
 
 
 <br><br>
@@ -475,7 +475,7 @@ dbEntryRef Struct
 var dbPath = "players/hero/name";
 var dbEntryRef = FirebaseRealTime().Path(dbPath).Parent().Child("magic").Set(99);
 ```
-  The code above creates a ***&lt;dbEntryRef&gt;*** to the `&quot;players/hero/name&quot;` path (using the [Path](#&lt;dbEntryRef&gt;_Path) function) and afterwards goes up to the parent path meaning the resulting reference (`dbEntryRef`) now points to the `&quot;players/hero&quot;` path. We then go into the child database entry (using the [Child](#&lt;dbEntryRef&gt;_Child) method) and finally set this new reference (`&quot;players/hero/magic&quot;`) to the value `99` (using the [Set](#&lt;dbEntryRef&gt;_Set) method).
+  The code above creates a ***&lt;dbEntryRef&gt;*** to the `"players/hero/name"` path (using the [Path](#&lt;dbEntryRef&gt;_Path) function) and afterwards goes up to the parent path meaning the resulting reference (`dbEntryRef`) now points to the `"players/hero"` path. We then go into the child database entry (using the [Child](#&lt;dbEntryRef&gt;_Child) method) and finally set this new reference (`"players/hero/magic"`) to the value `99` (using the [Set](#&lt;dbEntryRef&gt;_Set) method).
 
 
 <br><br>
@@ -517,7 +517,7 @@ var jsonData = json_stringify(data);
 FirebaseRealTime().Path("Enemies/List").Push().Set(jsonData);
 
 ```
-  The code above first creates the reference to a database entry (`&quot;Enemies/List&quot;`, using the [Path](#&lt;dbEntryRef&gt;_Path) method) and then pushes a new auto-generated key into that reference (this is what emulates arrays/collections). Finally it sets that database entry with the previously created data (using the [Set](#&lt;dbEntryRef&gt;_Set) method).
+  The code above first creates the reference to a database entry (`"Enemies/List"`, using the [Path](#&lt;dbEntryRef&gt;_Path) method) and then pushes a new auto-generated key into that reference (this is what emulates arrays/collections). Finally it sets that database entry with the previously created data (using the [Set](#&lt;dbEntryRef&gt;_Set) method).
 
 
 <br><br>
@@ -572,7 +572,7 @@ Asynchronous Social Event
 ```gml
 listenerId = FirebaseRealTime().Path("players/hero").Read()
 ```
-  The code above first gets the reference to a database entry (`&quot;players/hero&quot;`, using the [Path](#&lt;dbEntryRef&gt;_Path) method) and then reads that entry. The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
+  The code above first gets the reference to a database entry (`"players/hero"`, using the [Path](#&lt;dbEntryRef&gt;_Path) method) and then reads that entry. The function call will then return a listener ID (`listenerId`) that can be used inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
 
 ```gml
 if (async_load[? "type"] == "FirebaseRealTime_Read")
@@ -604,7 +604,7 @@ if (async_load[? "type"] == "FirebaseRealTime_Read")
 
 > **:information_source: TIP**
 >
-> **I** t&#39;s also possible to add a time-stamp value to the database entry if you set it to `{ .sv: &quot;timestamp&quot; }` (example below).
+> **I** t&#39;s also possible to add a time-stamp value to the database entry if you set it to `{ .sv: "timestamp" }` (example below).
 
 <br>
 
@@ -723,7 +723,7 @@ dbEntryRef Struct
 ```gml
 listenerId = FirebaseRealTime().Path("players/healthList").OrderByValue().LimitToFirst(5).Read();
 ```
-  The code above performs a read operation (using the [Read](#&lt;dbEntryRef&gt;_Read) method) on the database reference `&quot;players/healthList&quot;` (using the [Path](#&lt;dbEntryRef&gt;_Path) method) ordered by the value (using the [OrderByValue](#&lt;dbEntryRef&gt;_OrderByValue) method), returning only the first `5` results.
+  The code above performs a read operation (using the [Read](#&lt;dbEntryRef&gt;_Read) method) on the database reference `"players/healthList"` (using the [Path](#&lt;dbEntryRef&gt;_Path) method) ordered by the value (using the [OrderByValue](#&lt;dbEntryRef&gt;_OrderByValue) method), returning only the first `5` results.
 
 
 <br><br>
@@ -768,7 +768,7 @@ dbEntryRef Struct
 ```gml
 listenerId = FirebaseRealTime().Path("enemies").OrderByChild("points").LimitToLast(5).Read();
 ```
-  The code above performs a read operation (using the [Read](#&lt;dbEntryRef&gt;_Read) method) on the database reference `&quot;enemies&quot;` (using the [Path](#&lt;dbEntryRef&gt;_Path) method) ordered by the children `&quot;points&quot;`, returning only the last `5` results (using the [LimitToLast](#&lt;dbEntryRef&gt;_LimitToLast) method).
+  The code above performs a read operation (using the [Read](#&lt;dbEntryRef&gt;_Read) method) on the database reference `"enemies"` (using the [Path](#&lt;dbEntryRef&gt;_Path) method) ordered by the children `"points"`, returning only the last `5` results (using the [LimitToLast](#&lt;dbEntryRef&gt;_LimitToLast) method).
 
 
 <br><br>
@@ -809,7 +809,7 @@ dbEntryRef Struct
 ```gml
 listenerId = FirebaseRealTime().Path("players/healthList").OrderByValue().EqualTo(77).Read();
 ```
-  The code above performs a read operation (using the [Read](#&lt;dbEntryRef&gt;_Read) method) on the database reference `&quot;players/healthList&quot;` (using the [Path](#&lt;dbEntryRef&gt;_Path) method) ordered by the value (using the [OrderByValue](#&lt;dbEntryRef&gt;_OrderByValue) method), returning only values that are equal to `77`.
+  The code above performs a read operation (using the [Read](#&lt;dbEntryRef&gt;_Read) method) on the database reference `"players/healthList"` (using the [Path](#&lt;dbEntryRef&gt;_Path) method) ordered by the value (using the [OrderByValue](#&lt;dbEntryRef&gt;_OrderByValue) method), returning only values that are equal to `77`.
 
 <br><br>
 
@@ -849,7 +849,7 @@ dbEntryRef Struct
 ```gml
 listenerId = FirebaseRealTime().Path("players/healthList").OrderByValue().StartAt(10).Read();
 ```
-  The code above performs a read operation (using the [Read](#&lt;dbEntryRef&gt;_Read) method) on the database reference `&quot;players/healthList&quot;` (using the [Path](#&lt;dbEntryRef&gt;_Path) method) ordered by the value (using the [OrderByValue](#&lt;dbEntryRef&gt;_OrderByValue) method), returning only those values that are above or equal to `10`.
+  The code above performs a read operation (using the [Read](#&lt;dbEntryRef&gt;_Read) method) on the database reference `"players/healthList"` (using the [Path](#&lt;dbEntryRef&gt;_Path) method) ordered by the value (using the [OrderByValue](#&lt;dbEntryRef&gt;_OrderByValue) method), returning only those values that are above or equal to `10`.
 
 
 <br><br>
@@ -890,7 +890,7 @@ dbEntryRef Struct
 ```gml
 listenerId = FirebaseRealTime().Path("players/healthList").OrderByValue().EndAt(99).Read();
 ```
-  The code above performs a read operation (using the [Read](#&lt;dbEntryRef&gt;_Read) method) on the database reference `&quot;players/healthList&quot;` (using the [Path](#&lt;dbEntryRef&gt;_Path) method) ordered by the value (using the [OrderByValue](#&lt;dbEntryRef&gt;_OrderByValue) method), returning only values below or equal to `99`.
+  The code above performs a read operation (using the [Read](#&lt;dbEntryRef&gt;_Read) method) on the database reference `"players/healthList"` (using the [Path](#&lt;dbEntryRef&gt;_Path) method) ordered by the value (using the [OrderByValue](#&lt;dbEntryRef&gt;_OrderByValue) method), returning only values below or equal to `99`.
 
 
 <br><br>
@@ -935,7 +935,7 @@ dbEntryRef Struct
 ```gml
 listenerId = FirebaseRealTime().Path("players/healthList").OrderByValue().LimitToLast(5).Read()
 ```
-  The code above performs a read operation (using the [Read](#&lt;dbEntryRef&gt;_Read) method) on the database reference `&quot;players/healthList&quot;` (using the [Path](#&lt;dbEntryRef&gt;_Path) method) ordered by the value (using the [OrderByValue](#&lt;dbEntryRef&gt;_OrderByValue) method), returning only the last `5` results.
+  The code above performs a read operation (using the [Read](#&lt;dbEntryRef&gt;_Read) method) on the database reference `"players/healthList"` (using the [Path](#&lt;dbEntryRef&gt;_Path) method) ordered by the value (using the [OrderByValue](#&lt;dbEntryRef&gt;_OrderByValue) method), returning only the last `5` results.
 
 
 <br><br>
@@ -976,7 +976,7 @@ dbEntryRef Struct
 ```gml
 listenerId = FirebaseRealTime().Path("enemies/names").OrderByKey().LimitToFirst(5).Read();
 ```
-  The code above performs a read operation (using the [Read](#&lt;dbEntryRef&gt;_Read) method) on the database reference `&quot;enemies/names&quot;` (using the [Path](#&lt;dbEntryRef&gt;_Path) method) ordering the results by key and returning only the first `5` elements (using the [LimitToFirst](#&lt;dbEntryRef&gt;_LimitToFirst) method).
+  The code above performs a read operation (using the [Read](#&lt;dbEntryRef&gt;_Read) method) on the database reference `"enemies/names"` (using the [Path](#&lt;dbEntryRef&gt;_Path) method) ordering the results by key and returning only the first `5` elements (using the [LimitToFirst](#&lt;dbEntryRef&gt;_LimitToFirst) method).
 
 
 <br><br>
@@ -1017,7 +1017,7 @@ dbEntryRef Struct
 ```gml
 listenerId = FirebaseRealTime().Path("enemies/names").OrderByValue().LimitToFirst(5).Read();
 ```
-  The code above performs a read operation (using the [Read](#&lt;dbEntryRef&gt;_Read) method) on the database reference `&quot;enemies/names&quot;` (using the [Path](#&lt;dbEntryRef&gt;_Path) method) ordering the results by value and returning only the first `5` elements (using the [LimitToFirst](#&lt;dbEntryRef&gt;_LimitToFirst) method).
+  The code above performs a read operation (using the [Read](#&lt;dbEntryRef&gt;_Read) method) on the database reference `"enemies/names"` (using the [Path](#&lt;dbEntryRef&gt;_Path) method) ordering the results by value and returning only the first `5` elements (using the [LimitToFirst](#&lt;dbEntryRef&gt;_LimitToFirst) method).
 
 
 <br><br>
