@@ -12,20 +12,20 @@
 
   Before starting to use any Firebase extensions, you are required to follow some initial configuration steps. However if you&#39;ve already done these for any of the other modules you can skip this configuration section and go straight to using the API functions.
 
-* [Create Project](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Setup\Create_Project.htm)
-* [Platform Setup](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Analytics\Setup\Platform_Setup.htm)
+* [Create Project](Guides_Analytics#Create_Project)
+* [Platform Setup](Guides_Analytics#Platform_Setup)
 
 ## Functions
 
   The following functions are given for working with Analytics extension:
 
-* [FirebaseAnalytics_LogEvent](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Analytics\Functions\FirebaseAnalytics_LogEvent.htm)
-* [FirebaseAnalytics_ResetAnalyticsData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Analytics\Functions\FirebaseAnalytics_ResetAnalyticsData.htm)
-* [FirebaseAnalytics_SetAnalyticsCollectionEnabled](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Analytics\Functions\FirebaseAnalytics_SetAnalyticsCollectionEnabled.htm)
-* [FirebaseAnalytics_SetDefaultEventParameters](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Analytics\Functions\FirebaseAnalytics_SetDefaultEventParameters.htm)
-* [FirebaseAnalytics_SetSessionTimeoutDuration](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Analytics\Functions\FirebaseAnalytics_SetSessionTimeoutDuration.htm)
-* [FirebaseAnalytics_SetUserId](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Analytics\Functions\FirebaseAnalytics_SetUserId.htm)
-* [FirebaseAnalytics_SetUserProperty](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Analytics\Functions\FirebaseAnalytics_SetUserProperty.htm)
+* [FirebaseAnalytics_LogEvent](Functions_Analytics#FirebaseAnalytics_LogEvent)
+* [FirebaseAnalytics_ResetAnalyticsData](Functions_Analytics#FirebaseAnalytics_ResetAnalyticsData)
+* [FirebaseAnalytics_SetAnalyticsCollectionEnabled](Functions_Analytics#FirebaseAnalytics_SetAnalyticsCollectionEnabled)
+* [FirebaseAnalytics_SetDefaultEventParameters](Functions_Analytics#FirebaseAnalytics_SetDefaultEventParameters)
+* [FirebaseAnalytics_SetSessionTimeoutDuration](Functions_Analytics#FirebaseAnalytics_SetSessionTimeoutDuration)
+* [FirebaseAnalytics_SetUserId](Functions_Analytics#FirebaseAnalytics_SetUserId)
+* [FirebaseAnalytics_SetUserProperty](Functions_Analytics#FirebaseAnalytics_SetUserProperty)
 
 
 <br><br>
