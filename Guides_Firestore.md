@@ -7,10 +7,13 @@
   Before being able to use the Firebase Firestore extension we need to configure a new database to work with in the [Firebase Console](https://console.firebase.google.com/). Follow the steps below to get your first database set up.
 
 1. On your Firebase project&#39;s dashboard, click on **Firestore Database** and then <strong>Create Database:<br>
-        </strong>
+        ![](../blob/main/firestoreEnable.PNG)
+</strong>
 2. Select **Start in**  **test mode** ****** (otherwise you will need add your own rules for production mode) and click on **Next** .<br>
+      ![](../blob/main/firestoreSetp1.PNG)
 
 3. Select your database server location and click on **Enable** .<br>
+      ![](../blob/main/firestoreSetp2.PNG)
 
 4. You are now ready to start using Firebase Firestore extension.
 
@@ -35,6 +38,7 @@
 ## Advanced Configuration
 
   Firebase Firestore by default uses SDKs on **Android** , **iOS** and **Web** targets and uses REST API on all other exports, but you can change this behavior (ie.: forcing REST API to be used even on SDK enabled platforms)  by changing the extension options value inside extension window (2).
+  ![](../blob/main/FirestoreExtOpt.png)
 
 
 <br><br>
@@ -49,10 +53,13 @@
   This setup is necessary for syncing the Firebase console with the REST API implementation of the extension.
 
 1. On your Firebase console, click on the **Settings** icon (next to **Project Overview** ) and then on **Project settings** .<strong><br>
-        </strong>
+        ![](../blob/main/setupProjectSettings.PNG)
+</strong>
 2. Copy the **Project ID** .<em><strong><br>
-          </strong></em>
+          ![](../blob/main/setupProjectSettingsPage.png)
+</strong></em>
 3. In your GameMaker Studio project, open the **YYFirebaseFirestore** extension window using the asset browser. And fill in the **Project ID** information (1) also make sure you select the REST API mode (2) to make sure it works on all the available platforms.<br>
+      ![](../blob/main/FirestoreExtOpt.png)
 
 4. The extension should now work on all your REST API exports!
 

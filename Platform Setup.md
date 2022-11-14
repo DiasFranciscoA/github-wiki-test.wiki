@@ -11,22 +11,31 @@
 > Please refer to [this Helpdesk article](https://help.yoyogames.com/hc/en-us/articles/115001368727) for instructions on setting up an Android project.
 
 1. Click the **Settings** icon (next to Project Overview) and select **Project settings:** <em><strong><br>
-          </strong></em>
+          ![](../blob/main/setupProjectSettings.PNG)
+</strong></em>
 2. Now go to the **Your apps** ****** section and click on the **Android** button:<br>
+      ![](../blob/main/setupYourAppsSelect.PNG)
 
 3. On this screen you need enter your **Package name** (required), **App nickname** (optional) and Debug signing certificate SHA-1 (required if you are using Firebase Authentication).<br>
-      You can get your package name from the [Android Game Options](https://manual.yoyogames.com/#t=Settings%2FGame_Options%2FAndroid.htm), and your **Debug signing certificate SHA-1** from the [Android Preferences](https://manual.yoyogames.com/#t=Setting_Up_And_Version_Information%2FPlatform_Preferences%2FAndroid.htm) (under Keystore):<br>
+      ![](../blob/main/setupAndroidStep1.PNG)
+You can get your package name from the [Android Game Options](https://manual.yoyogames.com/#t=Settings%2FGame_Options%2FAndroid.htm), and your **Debug signing certificate SHA-1** from the [Android Preferences](https://manual.yoyogames.com/#t=Setting_Up_And_Version_Information%2FPlatform_Preferences%2FAndroid.htm) (under Keystore):<br>
+      ![](../blob/main/keyHash.png)
 
 4. Click on ****** **Download google-services.json** ****** (make sure to save this file as we will need it in subsequent steps).<br>
+      ![](../blob/main/setupAndroidStep2.PNG)
  ** 
 
 5. Ignore this screen, as this is already done in the extension.<br>
+      ![](../blob/main/setupAndroidStep3.PNG)
 
 6. Click on the **Continue to console** button.<br>
+      ![](../blob/main/setupAndroidStep4.PNG)
 
 7. Now go into GameMaker, double click the extension **FirebaseSetup** asset.<br>
+      ![](../blob/main/firebaseSetupAsset.png)
 
 8. In the extension panel just fill in the paths for the correct files (Android and/or iOS).<br>
+      ![](../blob/main/firebaseSetupExtensionOptions.png)
 
 9. You have now finished the main setup for all Firebase Android modules!<br>
 
@@ -47,22 +56,31 @@
 > Please refer to [this Helpdesk article](https://help.yoyogames.com/hc/en-us/articles/115001368747) for instructions on setting up an iOS project.
 
 1. Click the **Settings** icon (next to Project Overview) and select **Project settings:** <strong><br>
-        </strong>
+        ![](../blob/main/setupProjectSettings.PNG)
+</strong>
 2. Now go to the **Your apps** ****** section and click on the **iOS** button:<br>
+      ![](../blob/main/setupYourAppsSelect.PNG)
 
 3. Fill the form with your **iOS Bundle ID** , **App nickname** and **AppStore ID** (last two are optional).<br>
+      ![](../blob/main/setupiOSStep1.PNG)
 
 4. Click on ****** **Download GoogleService-info.plist** ****** (make sure to save this file as we will need it in subsequent steps).<br>
+      ![](../blob/main/setupiOSStep2.PNG)
 
 5. Ignore this screen, as this is already done in the extension.<br>
+      ![](../blob/main/setupiOSStep3.PNG)
 
 6. Ignore this screen as well, as this is also done in the extension.<br>
+      ![](../blob/main/setupiOSStep4.PNG)
 
 7. Click on the **Continue to console** button:<br>
+      ![](../blob/main/setupiOSStep5.PNG)
 
 8. Now go into GameMaker, double click the extension **FirebaseSetup** asset.<br>
+      ![](../blob/main/firebaseSetupAsset.png)
 
 9. In the extension panel just fill in the paths for the correct files (Android and/or iOS).<br>
+      ![](../blob/main/firebaseSetupExtensionOptions.png)
 
 10. Make sure to set up [CocoaPods](https://help.yoyogames.com/hc/en-us/articles/360008958858-iOS-and-tvOS-Using-CocoaPods) for your project *unless* you are only using the REST API in an extension (if one is provided -- not all extensions provide a REST API) or the Firebase Cloud Functions extension (which only uses a REST API).
 11. You have now finished the main setup for all Firebase iOS modules! **** 
@@ -80,20 +98,28 @@
   This setup is necessary for all the Firebase modules using Web export and needs to be done once per project, and basically involves adding Firebase libraries and your Firebase values to the **index.html**  **** ****** file in your project.
 
 1. Click the **Settings** icon (next to Project Overview) and then **Project settings:** <br>
+      ![](../blob/main/setupProjectSettings.PNG)
 
 2. Now go to the **Your apps** ****** section and click on the **Web** (``) button:<br>
+      ![](../blob/main/setupYourAppsSelect.PNG)
 
-3. Enter your App nickname (required):
+3. Enter your App nickname (required):![](../blob/main/setupWebStep1.PNG)
+
 4. On this screen, just copy the **firebaseConfig** struct:<br>
+      ![](../blob/main/setupWebStep2.PNG)
 
 5. Now go back into GameMaker Studio 2 and **build** your project.
 6. Choose the **Package As Zip** option:<br>
+      ![](../blob/main/setupWebCreatePackage.PNG)
 
 7. Locate the created package and **extract it** into a folder.<br>
+      ![](../blob/main/setupWebExtractZip.PNG)
 
 8. Open the extracted folder and look for an **index.html** file.<br>
+      ![](../blob/main/setupWebOpenIndexFile.PNG)
 
 9. Open the **index.html** file in Notepad++ or Visual Studio Code (or any other text editor you prefer).<br>
+      ![](../blob/main/setupWebIndexFileBefore.PNG)
 
 10. Now we need to add the following code between the `` and `<body>`</body> tags (line 72 in the **html.index** image above):
 
@@ -123,18 +149,25 @@
 ```
 
 11. Replace the **const**  **firebaseConfig** part with the one copied in step 4:<br>
+      ![](../blob/main/setupWebIndexFileAfter.png)
 
 12. Go back into GameMaker and open your **Included Files** folder.<em><strong><br>
-          </strong></em> ** 
+          ![](../blob/main/setupWebIncludedFiles.PNG)
+</strong></em> ** 
 13. Press the **Open in Explorer** button:<br>
+      ![](../blob/main/setupWebOpenIncludedFilesExplorer.PNG)
 
 14. Place your **index.html** file inside the folder that opens (/datafiles).<br>
+      ![](../blob/main/setupWebIndexFileExplorer.PNG)
 
 15. Back in GameMaker, click on the **Game Options button.** <br>
+      ![](../blob/main/setupWebIDEConfigurations.PNG)
 
 16. Go into the **HTML5** platform settings<br>
+      ![](../blob/main/setupWebHTML5Settings.PNG)
 
 17. In the **Advanced** section go to the &quot;Include file as index.html&quot; dropdown and select the **index.html** option (this is the file we have just added to the included files).<br>
+      ![](../blob/main/setupWebCustomIndexFile.PNG)
 
 18. Press **Apply** and the main setup for all Firebase Web modules is finished!
 
