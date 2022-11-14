@@ -15,48 +15,48 @@
 >
 > The **SDK** version is only available for the Android, iOS and Web targets; if you&#39;re targeting other devices, please follow the steps for **REST API** .
 
-* [Create Project](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Setup\Create_Project.htm) (skip this if you already have a project)
-* [Firebase Console](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Setup\Firebase_Console.htm) (enabling Firebase Realtime Database)
-* [Platform Setup](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Setup\Platform_Setup.htm) (configuring SDKs or REST API)
+* [Create Project](Guides_Analytics#Create_Project) (skip this if you already have a project)
+* [Firebase Console](Guides_Realtime#Firebase_Console) (enabling Firebase Realtime Database)
+* [Platform Setup](Guides_Realtime#Platform_Setup) (configuring SDKs or REST API)
 
 ## Functions
 
-  The Firebase Realtime Database extension was implemented using a fluent-API (method chaining) approach and the entry point for interacting with the database is using the function [FirebaseRealTime](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\FirebaseRealTime.htm), which will return a ***&lt;<em><strong>dbEntryRef*** &gt;</strong> </em> of the database ** .
+  The Firebase Realtime Database extension was implemented using a fluent-API (method chaining) approach and the entry point for interacting with the database is using the function [FirebaseRealTime](Functions_Realtime#FirebaseRealTime), which will return a ***&lt;<em><strong>dbEntryRef*** &gt;</strong> </em> of the database ** .
   The following functions are given for working with Firebase Firestore extension:
 
-* [FirebaseRealTime](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\FirebaseRealTime.htm) (entry point)
-* *&lt;<em>dbEntryRef* &gt;</em>.[Child](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\new_topic6.htm)
-* *&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em>.[Delete](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\new_topic2.htm)
-* *&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em>.[Exists](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\new_topic1.htm)
-* *&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em>.[Listener](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\new_topic.htm)
-* *&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em>.[ListenerRemove](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\new_topic3.htm)
-* *&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em>.[ListenerRemoveAll](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\new_topic4.htm)
-* *&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em>.[Parent](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\new_topic7.htm)
-* *&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em>.[Path](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\new_topic5.htm)
-* *&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em>.[Push](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\new_topic8.htm)
-* *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em>.</em>[Set](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\Set.htm)
-* *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[Read](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\Read.htm)
+* [FirebaseRealTime](Functions_Realtime#FirebaseRealTime) (entry point)
+* *&lt;<em>dbEntryRef* &gt;</em>.[Child](Functions_Realtime#&lt;dbEntryRef&gt;_Child)
+* *&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em>.[Delete](Functions_Realtime#&lt;dbEntryRef&gt;_Delete)
+* *&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em>.[Exists](Functions_Realtime#&lt;dbEntryRef&gt;_Exists)
+* *&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em>.[Listener](Functions_Realtime#&lt;dbEntryRef&gt;_Listener)
+* *&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em>.[ListenerRemove](Functions_Realtime#&lt;dbEntryRef&gt;_ListenerRemove)
+* *&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em>.[ListenerRemoveAll](Functions_Realtime#&lt;dbEntryRef&gt;_ListenerRemoveAll)
+* *&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em>.[Parent](Functions_Realtime#&lt;dbEntryRef&gt;_Parent)
+* *&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em>.[Path](Functions_Realtime#&lt;dbEntryRef&gt;_Path)
+* *&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em>.[Push](Functions_Realtime#&lt;dbEntryRef&gt;_Push)
+* *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em>.</em>[Set](Functions_Realtime#&lt;dbEntryRef&gt;_Set)
+* *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[Read](Functions_Realtime#&lt;dbEntryRef&gt;_Read)
       <ul>
         <li> *The functions given below should only be used for filtering data when reading from the database using the `Read()` function given above.* </li>
-        <li> **  *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[EndAt](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\Read\new_topic13.htm)</li>
-        <li> **  *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[EqualTo](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\Read\new_topic11.htm)</li>
-        <li> **  *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[LimitToFirst](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\Read\LimitToFirst.htm)</li>
-        <li> **  *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[LimitToLast](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\Read\new_topic14.htm)</li>
-        <li> **  *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[OrderByChild](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\Read\new_topic10.htm)</li>
-        <li> *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[OrderByKey](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\Read\new_topic9.htm)</li>
-        <li> *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[OrderByValue](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\Read\New_Topic9OrderByValue.htm)</li>
-        <li> *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[StartAt](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\Read\new_topic12.htm)</li>
+        <li> **  *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[EndAt](Read_Functions_Realtime#&lt;dbEntryRef&gt;_EndAt)</li>
+        <li> **  *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[EqualTo](Read_Functions_Realtime#&lt;dbEntryRef&gt;_EqualTo)</li>
+        <li> **  *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[LimitToFirst](Read_Functions_Realtime#&lt;dbEntryRef&gt;_LimitToFirst)</li>
+        <li> **  *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[LimitToLast](Read_Functions_Realtime#&lt;dbEntryRef&gt;_LimitToLast)</li>
+        <li> **  *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[OrderByChild](Read_Functions_Realtime#&lt;dbEntryRef&gt;_OrderByChild)</li>
+        <li> *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[OrderByKey](Read_Functions_Realtime#&lt;dbEntryRef&gt;_OrderByKey)</li>
+        <li> *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[OrderByValue](Read_Functions_Realtime#&lt;dbEntryRef&gt;_OrderByValue)</li>
+        <li> *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[StartAt](Read_Functions_Realtime#&lt;dbEntryRef&gt;_StartAt)</li>
       </ul>
 
 * *The functions given below should only be used for filtering data when reading from the database using the `Read()` function given above.* 
-* **  *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[EndAt](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\Read\new_topic13.htm)
-* **  *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[EqualTo](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\Read\new_topic11.htm)
-* **  *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[LimitToFirst](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\Read\LimitToFirst.htm)
-* **  *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[LimitToLast](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\Read\new_topic14.htm)
-* **  *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[OrderByChild](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\Read\new_topic10.htm)
-* *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[OrderByKey](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\Read\new_topic9.htm)
-* *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[OrderByValue](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\Read\New_Topic9OrderByValue.htm)
-* *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[StartAt](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\RealTime\Functions\Read\new_topic12.htm)
+* **  *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[EndAt](Read_Functions_Realtime#&lt;dbEntryRef&gt;_EndAt)
+* **  *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[EqualTo](Read_Functions_Realtime#&lt;dbEntryRef&gt;_EqualTo)
+* **  *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[LimitToFirst](Read_Functions_Realtime#&lt;dbEntryRef&gt;_LimitToFirst)
+* **  *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[LimitToLast](Read_Functions_Realtime#&lt;dbEntryRef&gt;_LimitToLast)
+* **  *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[OrderByChild](Read_Functions_Realtime#&lt;dbEntryRef&gt;_OrderByChild)
+* *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[OrderByKey](Read_Functions_Realtime#&lt;dbEntryRef&gt;_OrderByKey)
+* *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[OrderByValue](Read_Functions_Realtime#&lt;dbEntryRef&gt;_OrderByValue)
+* *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[StartAt](Read_Functions_Realtime#&lt;dbEntryRef&gt;_StartAt)
 
 
 <br><br>

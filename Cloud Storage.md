@@ -11,21 +11,21 @@
 
   Before starting to use any Firebase extensions, you are required to follow some initial configuration steps.
 
-* [Create Project](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Setup\Create_Project.htm)
-* [Firebase Console](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\CloudStorage\Setup\Firebase_Console.htm)
-* [Platform Setup](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\CloudStorage\Setup\Platform_Setup.htm)
+* [Create Project](Guides_Analytics#Create_Project)
+* [Firebase Console](Guides_Cloud-Storage#Firebase_Console)
+* [Platform Setup](Guides_Cloud-Storage#Platform_Setup)
 
 ## Functions
 
   The following functions are provided for working with the Firebase Cloud Storage extension:
 
-* [FirebaseStorage_Cancel](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\CloudStorage\Functions\FirebaseStorage_Cancel.htm)
-* [FirebaseStorage_Delete](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\CloudStorage\Functions\FirebaseStorage_Delete.htm)
-* [FirebaseStorage_Download](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\CloudStorage\Functions\FirebaseStorage_Download.htm)
-* [FirebaseStorage_GetURL](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\CloudStorage\Functions\FirebaseStorage_GetURL.htm)
-* [FirebaseStorage_List](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\CloudStorage\Functions\FirebaseStorage_List.htm)
-* [FirebaseStorage_ListAll](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\CloudStorage\Functions\FirebaseStorage_ListAll.htm)
-* [FirebaseStorage_Upload](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\CloudStorage\Functions\FirebaseStorage_Upload.htm)
+* [FirebaseStorage_Cancel](Functions_Cloud-Storage#FirebaseStorage_Cancel)
+* [FirebaseStorage_Delete](Functions_Cloud-Storage#FirebaseStorage_Delete)
+* [FirebaseStorage_Download](Functions_Cloud-Storage#FirebaseStorage_Download)
+* [FirebaseStorage_GetURL](Functions_Cloud-Storage#FirebaseStorage_GetURL)
+* [FirebaseStorage_List](Functions_Cloud-Storage#FirebaseStorage_List)
+* [FirebaseStorage_ListAll](Functions_Cloud-Storage#FirebaseStorage_ListAll)
+* [FirebaseStorage_Upload](Functions_Cloud-Storage#FirebaseStorage_Download)
 
 
 <br><br>

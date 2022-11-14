@@ -11,19 +11,19 @@
 
   Before starting to use any Firebase extensions, you are required to follow some initial configuration steps. However if you&#39;ve already done these for any of the other modules you can skip this configuration section and go straight to using the API functions.
 
-* [Create Project](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Setup\Create_Project.htm)
-* [Platform Setup](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\CloudMessaging\Platform_Setup.htm) ( **iOS** requires some additional steps)
+* [Create Project](Guides_Analytics#Create_Project)
+* [Platform Setup](Guides_Cloud-Messaging#Platform_Setup) ( **iOS** requires some additional steps)
 
 ## Functions
 
   The following functions are provided for working with the Firebase Cloud Messaging extension:
 
-* [FirebaseCloudMessaging_DeleteToken](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\CloudMessaging\Functions\FirebaseCloudMessaging_DeleteToken.htm)
-* [FirebaseCloudMessaging_GetToken](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\CloudMessaging\Functions\FirebaseCloudMessaging_GetToken.htm)
-* [FirebaseCloudMessaging_IsAutoInitEnabled](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\CloudMessaging\Functions\FirebaseCloudMessaging_IsAutoInitEnabled.htm)
-* [FirebaseCloudMessaging_SetAutoInitEnabled](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\CloudMessaging\Functions\FirebaseCloudMessaging_SetAutoInitEnabled.htm)
-* [FirebaseCloudMessaging_SubscribeToTopic](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\CloudMessaging\Functions\FirebaseCloudMessaging_SubscribeToTopic.htm)
-* [FirebaseCloudMessaging_UnsubscribeFromTopic](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\CloudMessaging\Functions\FirebaseCloudMessaging_UnsubscribeFromTopic.htm)
+* [FirebaseCloudMessaging_DeleteToken](Functions_Cloud-Messaging#FirebaseCloudMessaging_DeleteToken)
+* [FirebaseCloudMessaging_GetToken](Functions_Cloud-Messaging#FirebaseCloudMessaging_GetToken)
+* [FirebaseCloudMessaging_IsAutoInitEnabled](Functions_Cloud-Messaging#FirebaseCloudMessaging_IsAutoInitEnabled)
+* [FirebaseCloudMessaging_SetAutoInitEnabled](Functions_Cloud-Messaging#FirebaseCloudMessaging_SetAutoInitEnabled)
+* [FirebaseCloudMessaging_SubscribeToTopic](Functions_Cloud-Messaging#FirebaseCloudMessaging_SubscribeToTopic)
+* [FirebaseCloudMessaging_UnsubscribeFromTopic](Functions_Cloud-Messaging#FirebaseCloudMessaging_UnsubscribeFromTopic)
 
 
 <br><br>

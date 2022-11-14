@@ -12,25 +12,25 @@
 
   Before starting to use any Firebase extensions, you are required to follow some general configuration steps; however the Crashlytics extension has some specific requirements which you can read in the pages below:
 
-* [Create Project](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Setup\Create_Project.htm)
-* [Platform Setup](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Crashlytics\Setup\Platform_Setup.htm)
-* [Building on iOS](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Crashlytics\Setup\Building_on_iOS.htm)
+* [Create Project](Guides_Analytics#Create_Project)
+* [Platform Setup](Guides_Crashlytics#Crashlytics Setup)
+* [Building on iOS](Guides_Crashlytics#Building_on_iOS)
 
 ## Functions
 
   The following functions are given for working with Firebase Crashlytics extension:
 
-* [FirebaseCrashlytics_Crash](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Crashlytics\Functions\FirebaseCrashlytics_Crash.htm)
-* [FirebaseCrashlytics_CrashlyticsCollectionEnabled_Check](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Crashlytics\Functions\FirebaseCrashlytics_CrashlyticsCollectionEnabled_Check.htm)
-* [FirebaseCrashlytics_CrashlyticsCollectionEnabled_Set](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Crashlytics\Functions\FirebaseCrashlytics_CrashlyticsCollectionEnabled_Set.htm)
-* [FirebaseCrashlytics_DidCrashOnPreviousExecution](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Crashlytics\Functions\new_topic5.htm)
-* [FirebaseCrashlytics_Log](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Crashlytics\Functions\FirebaseCrashlytics_Log.htm)
-* [FirebaseCrashlytics_RecordException](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Crashlytics\Functions\FirebaseCrashlytics_RecordException.htm)
-* [FirebaseCrashlytics_SetCustomKey](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Crashlytics\Functions\FirebaseCrashlytics_SetCustomKey.htm)
-* [FirebaseCrashlytics_SetUserIdentifier](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Crashlytics\Functions\FirebaseCrashlytics_SetUserIdentifier.htm)
-* [FirebaseCrashlytics_UnsentReports_Check](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Crashlytics\Functions\FirebaseCrashlytics_UnsentReports_Check.htm)
-* [FirebaseCrashlytics_UnsentReports_Delete](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Crashlytics\Functions\FirebaseCrashlytics_UnsentReports_Delete.htm)
-* [FirebaseCrashlytics_UnsentReports_Send](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\Crashlytics\Functions\FirebaseCrashlytics_UnsentReports_Send.htm)
+* [FirebaseCrashlytics_Crash](Functions_Crashlytics#FirebaseCrashlytics_Crash)
+* [FirebaseCrashlytics_CrashlyticsCollectionEnabled_Check](Functions_Crashlytics#FirebaseCrashlytics_CrashlyticsCollectionEnabled_Check)
+* [FirebaseCrashlytics_CrashlyticsCollectionEnabled_Set](Functions_Crashlytics#FirebaseCrashlytics_CrashlyticsCollectionEnabled_Set)
+* [FirebaseCrashlytics_DidCrashOnPreviousExecution](Functions_Crashlytics#FirebaseCrashlytics_DidCrashOnPreviousExecution)
+* [FirebaseCrashlytics_Log](Functions_Crashlytics#FirebaseCrashlytics_Log)
+* [FirebaseCrashlytics_RecordException](Functions_Crashlytics#FirebaseCrashlytics_RecordException)
+* [FirebaseCrashlytics_SetCustomKey](Functions_Crashlytics#FirebaseCrashlytics_SetCustomKey)
+* [FirebaseCrashlytics_SetUserIdentifier](Functions_Crashlytics#FirebaseCrashlytics_SetUserIdentifier)
+* [FirebaseCrashlytics_UnsentReports_Check](Functions_Crashlytics#FirebaseCrashlytics_UnsentReports_Check)
+* [FirebaseCrashlytics_UnsentReports_Delete](Functions_Crashlytics#FirebaseCrashlytics_UnsentReports_Delete)
+* [FirebaseCrashlytics_UnsentReports_Send](Functions_Crashlytics#FirebaseCrashlytics_UnsentReports_Send)
 
 
 <br><br>
