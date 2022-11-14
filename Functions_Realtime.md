@@ -368,7 +368,7 @@ FirebaseRealTime().ListenerRemoveAll()
 >
 > Paths are a representation of references in the database (i.e.: the path to get `"Opera X YoYoGames"` is `"Testing/String"`).
 
-  ![](../blob/main/docs/assets/realtimeNode.png)
+  ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/realtimeNode.png)
 
 <br>
 
@@ -491,7 +491,7 @@ var dbEntryRef = FirebaseRealTime().Path(dbPath).Parent().Child("magic").Set(99)
 
   This method is useful for storing arrays inside the database. Database elements can be of type **string** , **real** or **struct** , meaning that arrays are not a valid type within a Firebase Realtime Database. This method attaches an auto-generated child location to the current database entry reference.
   In this image below we can see the auto-generated keys in &quot;Testing/List&quot;.
-  ![](../blob/main/docs/assets/realtimePush.png)
+  ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/realtimePush.png)
 
 <br>
 
