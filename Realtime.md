@@ -36,7 +36,8 @@
 * *&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em>.[Push](Functions_Realtime#&lt;dbEntryRef&gt;_Push)
 * *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em>.</em>[Set](Functions_Realtime#&lt;dbEntryRef&gt;_Set)
 * *<em>&lt;<em><em><em><em><em>dbEntryRef* </em></em></em></em>&gt;</em></em>.[Read](Functions_Realtime#&lt;dbEntryRef&gt;_Read)
-* *The functions given below should only be used for filtering data when reading from the database using the `Read()` function given above.* 
+
+*The functions given below should only be used for filtering data when reading from the database using the `Read()` function given above.* 
     * *&lt;dbEntryRef&gt;*.[EndAt](Functions_Realtime#&lt;dbEntryRef&gt;_EndAt)
     * *&lt;dbEntryRef&gt;*.[EqualTo](Functions_Realtime#&lt;dbEntryRef&gt;_EqualTo)
     * *&lt;dbEntryRef&gt;*.[LimitToFirst](Functions_Realtime#&lt;dbEntryRef&gt;_LimitToFirst)
