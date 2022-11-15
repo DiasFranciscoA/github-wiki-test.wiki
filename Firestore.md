@@ -21,20 +21,20 @@
 
 ## Functions
 
-  The Firestore extension was implemented using a fluent-API (method chaining) approach and the entry point for interacting with the database is using the function [FirebaseFirestore](Functions_Firestore#FirebaseFirestore), which will return a ***&lt;dbReference&gt;*** , that can be either a ** *&lt;dbC* ** ***ollection&gt;*** or a ** *&lt;dbD* ** ***ocument&gt;*** .
+  The Firestore extension was implemented using a fluent-API (method chaining) approach and the entry point for interacting with the database is using the function [FirebaseFirestore](Functions_Firestore#FirebaseFirestore), which will return a **&lt;dbReference&gt;**, that can be either a **&lt;dbCollection&gt;** or a **&lt;dbDocument&gt;**.
   The following functions are given for working with the Firebase Firestore extension:
 
 * [FirebaseFirestore](Functions_Firestore#FirebaseFirestore) (entry point)
-* *&lt;<em>dbReference* &gt;</em>.[Child](Functions_Firestore#&lt;dbReference&gt;_Child)
-* *&lt;<em>dbReference* &gt;</em>.[Delete](Functions_Firestore#&lt;dbReference&gt;_Delete)
-* *&lt;<em>dbReference* &gt;</em>.[Listener](Functions_Firestore#&lt;dbReference&gt;_Listener)
-* *&lt;<em>dbReference* &gt;</em>.[ListenerRemove](Functions_Firestore#&lt;dbReference&gt;_ListenerRemove)
-* *&lt;<em>dbReference* &gt;</em>.[ListenerRemoveAll](Functions_Firestore#&lt;dbReference&gt;_ListenerRemoveAll)
-* *&lt;<em>dbReference* &gt;</em>.[Parent](Functions_Firestore#&lt;dbReference&gt;_Parent)
-* *&lt;<em>dbReference* &gt;</em>.[Read](Functions_Firestore#&lt;dbReference&gt;_Read)
-* *&lt;<em>dbReference* &gt;</em>.[Set](Functions_Firestore#&lt;dbReference&gt;_Set)
-* *&lt;<em>dbReference* &gt;</em>.[Update](Functions_Firestore#&lt;dbReference&gt;_Update)
-* *&lt;dbCollection&gt;* .[Query](Functions_Firestore#&lt;dbReference&gt;_Query)
+* *&lt;dbReference&gt;*.[Child](Functions_Firestore#&lt;dbReference&gt;_Child)
+* *&lt;dbReference&gt;*.[Delete](Functions_Firestore#&lt;dbReference&gt;_Delete)
+* *&lt;dbReference&gt;*.[Listener](Functions_Firestore#&lt;dbReference&gt;_Listener)
+* *&lt;dbReference&gt;*.[ListenerRemove](Functions_Firestore#&lt;dbReference&gt;_ListenerRemove)
+* *&lt;dbReference&gt;*.[ListenerRemoveAll](Functions_Firestore#&lt;dbReference&gt;_ListenerRemoveAll)
+* *&lt;dbReference&gt;*.[Parent](Functions_Firestore#&lt;dbReference&gt;_Parent)
+* *&lt;dbReference&gt;*.[Read](Functions_Firestore#&lt;dbReference&gt;_Read)
+* *&lt;dbReference&gt;*.[Set](Functions_Firestore#&lt;dbReference&gt;_Set)
+* *&lt;dbReference&gt;*.[Update](Functions_Firestore#&lt;dbReference&gt;_Update)
+* *&lt;dbCollection&gt;*.[Query](Functions_Firestore#&lt;dbReference&gt;_Query)
       <ul>
         <li> *The functions given below should only be used for filtering data when querying the database using the `Query()` function given above.* </li>
         <li> **  *&lt;<em><em>dbCollection* </em>&gt;</em>.[EndAt](Functions_Firestore#&lt;dbReference&gt;_EndAt)</li>
