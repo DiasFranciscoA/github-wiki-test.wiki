@@ -12,7 +12,7 @@
 2. Select your database location and click on **Next** .<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/realtimeStep1.PNG)
 
-3. Select **Start in**  **test mode** ** (otherwise you will need add your own rules for production mode) and click on **Next** .<br>
+3. Select **Start in**  **test mode**  **(otherwise you will need add your own rules for production mode) and click on Next** .<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/realtimeStep2.PNG)
 
 4. You are now ready to start using Firebase Realtime Database extension.
@@ -55,7 +55,7 @@
 1. On your Firebase project&#39;s dashboard, click on **Realtime Database** and copy your database&#39;s link.<br>
         ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/realtimeDatabaseLink.png)
  ** 
-2. In your GameMaker project, open the script **YYFirebaseRealTime** and paste your link ** in the **Database URL** field (1) at the bottom of the window also change the config value to use the REST API (2).<br>
+2. In your GameMaker project, open the script **YYFirebaseRealTime** and paste your link **in the Database URL** field (1) at the bottom of the window also change the config value to use the REST API (2).<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/realtimeExtOpt.png)
 
 3. You now have the Firebase Realtime extension configured to use the REST API.

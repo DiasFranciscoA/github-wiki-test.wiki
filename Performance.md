@@ -4,7 +4,8 @@
 
 # <a name="Performance_Monitoring_Overview">Performance Monitoring Overview
 
-  Firebase Performance Monitoring is a service that helps you to gain insight into the performance characteristics of your Apple, Android, and web apps.
+  ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/overviewPerformanceMonitoring.png)
+Firebase Performance Monitoring is a service that helps you to gain insight into the performance characteristics of your Apple, Android, and web apps.
   You use the Performance Monitoring SDK to collect performance data from your app, then review and analyze that data in the Firebase console. Performance Monitoring helps you to understand in real time where the performance of your app can be improved so that you can use that information to fix performance issues.
 
 ## General Functions
@@ -27,7 +28,7 @@
 * [FirebasePerformance_HttpMetric_SetRequestPayloadSize](Functions_Performance#FirebasePerformance_HttpMetric_SetRequestPayloadSize)
 * [FirebasePerformance_HttpMetric_SetResponseContentType](Functions_Performance#FirebasePerformance_HttpMetric_SetResponseContentType)
 * [FirebasePerformance_HttpMetric_SetResponsePayloadSize](Functions_Performance#FirebasePerformance_HttpMetric_SetResponsePayloadSize)
-* [FirebasePerformance_HttpMetric_Start](Functions_Performance#FirebasePerformance_HttpMetric_Start.htm)
+* [FirebasePerformance_HttpMetric_Start](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\PerformanceMonitoring\Functions\HttpMetric\FirebasePerformance_HttpMetric_Start(.htm)
 * [FirebasePerformance_HttpMetric_Stop](Functions_Performance#FirebasePerformance_HttpMetric_Stop)
 
 ## Trace Functions

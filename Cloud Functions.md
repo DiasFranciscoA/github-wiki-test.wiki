@@ -4,6 +4,8 @@
 
 # <a name="Cloud_Functions_Overview">Cloud Functions Overview
 
+  ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/Cloud FunctionsBanner.png)
+
   Cloud Functions for Firebase is a server-less framework that lets you automatically run backend code in response to events triggered by Firebase features and HTTPS requests. Your JavaScript or TypeScript code is stored in Google&#39;s cloud and runs in a managed environment, meaning there is no need to manage and scale your own servers.
   Check the [official page](https://firebase.google.com/docs/functions) for more information.
 

@@ -9,7 +9,7 @@
 1. On your Firebase project&#39;s dashboard, click on **Firestore Database** and then Create Database:<br>
         ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/firestoreEnable.PNG)
 
-2. Select **Start in**  **test mode** ** (otherwise you will need add your own rules for production mode) and click on **Next** .<br>
+2. Select **Start in**  **test mode**  **(otherwise you will need add your own rules for production mode) and click on Next** .<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/firestoreSetp1.PNG)
 
 3. Select your database server location and click on **Enable** .<br>

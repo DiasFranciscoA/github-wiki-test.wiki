@@ -13,12 +13,12 @@
 
 ## Enabling Remote Config
 
-1. Go to ** **Remote Config** ** and click on the **Create configuration** button:<br>
+1. Go to **Remote Config**  **and click on the Create configuration** button:<br>
           ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/remoteConfigEnable.PNG)
 
-2. Click on the **Add parameter** button: ** <br>
+2. Click on the **Add parameter** button:<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/remoteConfigAddParameter.PNG)
- ** ** ** 
+ ** 
 
 3. Add a **Parameter name (key)** and a **Default value (string/real),** then click **Save:** <br>
           ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/remoteConfigCreateParameter.PNG)

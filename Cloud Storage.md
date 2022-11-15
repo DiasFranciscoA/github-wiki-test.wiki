@@ -4,6 +4,8 @@
 
 # <a name="Cloud_Storage_Overview">Cloud Storage Overview
 
+  ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/storageBanner.png)
+
   Cloud Storage for Firebase is a powerful, simple, and cost-effective object storage service. The Firebase SDKs for Cloud Storage add Google security to file uploads and downloads for your Firebase apps, regardless of network quality.
   Check the [official page](https://firebase.google.com/docs/storage) for more information.
 

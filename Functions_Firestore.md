@@ -4,7 +4,7 @@
 
 # <a name="&lt;dbReference&gt;_Child">&lt;dbReference&gt;.Child
 
-  The method appends the given relative path to the current path of a **&lt;dbReference&gt;** struct.
+  The method appends the given relative path to the current path of a &lt;dbReference&gt; struct.
 
 <br>
 
@@ -34,7 +34,7 @@ dbReference Struct
 var rootPath = "database";
 var dbReference = FirebaseFirestore(rootPath).Child("players/hero");
 ```
-  The code sample above will create a **&lt;dbReference&gt;** to the `"database"` path and afterwards appends the relative path `"player/hero"` to it, meaning the resulting reference (`dbReference`) now points to the `"database/player/hero"` path.
+  The code sample above will create a &lt;dbReference&gt; to the `"database"` path and afterwards appends the relative path `"player/hero"` to it, meaning the resulting reference (`dbReference`) now points to the `"database/player/hero"` path.
 
 <br><br>
 
@@ -50,7 +50,7 @@ var dbReference = FirebaseFirestore(rootPath).Child("players/hero");
 
 > **:warning: IMPORTANT**
 >
-> This function will only work on **dbDocuments** ; if you pass in a **dbCollection** it won&#39;t be deleted.
+> This function will only work on dbDocuments; if you pass in a dbCollection it won&#39;t be deleted.
 
 <br>
 
@@ -118,11 +118,11 @@ if (async_load[? "type"] == "FirebaseFirestore_Document_Delete")
 
 # <a name="FirebaseFirestore">FirebaseFirestore
 
-  This function is the entry point for database interactions using the Firebase Firestore extension.  It returns a **&lt;dbReference&gt;** that can further be modified and configured using chained methods.
+  This function is the entry point for database interactions using the Firebase Firestore extension.  It returns a &lt;dbReference&gt; that can further be modified and configured using chained methods.
 
 > **:information_source: NOTE**
 >
-> Firebase Firestore implements a fluent-API meaning almost all functions return **self** allowing them to be chained and for you to build complex database interactions while keeping the code clean and easy to follow. Entries in the database are structs and are referred as ** *&lt;dbReference** &gt; in this documentation (they can be either a **&lt;dbDocument&gt;** or a **&lt;dbCollection&gt;** depending on the path ** ). These, under the hood, are structs that point to a specific path in the database (they are NOT the actual entry).
+> Firebase Firestore implements a fluent-API meaning almost all functions return **self** allowing them to be chained and for you to build complex database interactions while keeping the code clean and easy to follow. Entries in the database are structs and are referred as *&lt; **dbReference* &gt;** in this documentation (they can be either a &lt;dbDocument&gt; or a &lt;dbCollection&gt; depending on the path). These, under the hood, are structs that point to a specific path in the database (they are NOT the actual entry).
 
 <br>
 
@@ -155,7 +155,7 @@ var json = json_stringify(data);
 FirebaseFirestore("playersCollection/heroDocument").Set(json);
 
 ```
-  The code sample above will create a data structure (`data`) that will be stored inside the database. This data needs to be converted to string using the [json_stringify](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_stringify.htm) function. Afterwards it creates a **&lt;dbReference&gt;** to the path `"playersCollection/heroDocument"` and calls the [Set](#&lt;dbReference&gt;_Set) method on it (setting the database path to the specified value).
+  The code sample above will create a data structure (`data`) that will be stored inside the database. This data needs to be converted to string using the [json_stringify](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_stringify.htm) function. Afterwards it creates a &lt;dbReference&gt; to the path `"playersCollection/heroDocument"` and calls the [Set](#&lt;dbReference&gt;_Set) method on it (setting the database path to the specified value).
 
 
 <br><br>
@@ -338,7 +338,7 @@ FirebaseFirestore().ListenerRemoveAll()
 
 # <a name="&lt;dbReference&gt;_Parent">&lt;dbReference&gt;.Parent
 
-  This method goes up the hierarchy to the parent path of the current **&lt;dbReference&gt;** struct.
+  This method goes up the hierarchy to the parent path of the current &lt;dbReference&gt; struct.
 
 <br>
 
@@ -364,7 +364,7 @@ dbReference Struct
 var dbPath = "database/player/hero";
 var dbReference = FirebaseFirestore(dbPath).Parent();
 ```
-  The code above creates a **&lt;dbReference&gt;** to the `"database/player/hero"` path and afterwards goes up to the parent path meaning the resulting reference (`dbReference`) now points to the `"database/player"` path.
+  The code above creates a &lt;dbReference&gt; to the `"database/player/hero"` path and afterwards goes up to the parent path meaning the resulting reference (`dbReference`) now points to the `"database/player"` path.
 
 
 <br><br>
@@ -446,7 +446,7 @@ if (async_load[? "type"] == "FirebaseFirestore_Document_Read")
 
 # <a name="&lt;dbReference&gt;_Set">&lt;dbReference&gt;.Set
 
-  This method creates or overwrites a document on the database. If **&lt;dbReference&gt;** is a collections then a document will be automatically created with an auto-generated name. If you wish to update an existing document instead of replacing it use [Update](#&lt;dbReference&gt;_Update) instead. This function returns a listener identifier.
+  This method creates or overwrites a document on the database. If &lt;dbReference&gt; is a collections then a document will be automatically created with an auto-generated name. If you wish to update an existing document instead of replacing it use [Update](#&lt;dbReference&gt;_Update) instead. This function returns a listener identifier.
   This is an asynchronous function that will trigger the **Async Social** event when the task is finished.
 
 <br>
@@ -525,7 +525,7 @@ if (async_load[? "type"] == "FirebaseFirestore_Document_Set")
 
 > **:information_source: NOTE**
 >
-> This function will only work on **dbDocuments** ; if you pass in a **dbCollection** it won&#39;t be updated.
+> This function will only work on dbDocuments; if you pass in a dbCollection it won&#39;t be updated.
 
 <br>
 
