@@ -38,27 +38,16 @@
 * *&lt;dbEntryRef* &gt;.[Push](Functions_Realtime#&lt;dbEntryRef&gt;_Push)
 * *&lt;dbEntryRef* &gt;.[Set](Functions_Realtime#&lt;dbEntryRef&gt;_Set)
 * *&lt;dbEntryRef* &gt;.[Read](Functions_Realtime#&lt;dbEntryRef&gt;_Read)
-      <ul>
-        <li> *The functions given below should only be used for filtering data when reading from the database using the `Read()` function given above.* </li>
-        <li> *&lt;dbEntryRef* &gt;.[EndAt](Functions_Realtime#&lt;dbEntryRef&gt;_EndAt)</li>
-        <li> *&lt;dbEntryRef* &gt;.[EqualTo](Functions_Realtime#&lt;dbEntryRef&gt;_EqualTo)</li>
-        <li> *&lt;dbEntryRef* &gt;.[LimitToFirst](Functions_Realtime#&lt;dbEntryRef&gt;_LimitToFirst)</li>
-        <li> *&lt;dbEntryRef* &gt;.[LimitToLast](Functions_Realtime#&lt;dbEntryRef&gt;_LimitToLast)</li>
-        <li> *&lt;dbEntryRef* &gt;.[OrderByChild](Functions_Realtime#&lt;dbEntryRef&gt;_OrderByChild)</li>
-        <li> *&lt;dbEntryRef* &gt;.[OrderByKey](Functions_Realtime#&lt;dbEntryRef&gt;_OrderByKey)</li>
-        <li> *&lt;dbEntryRef* &gt;.[OrderByValue](Functions_Realtime#&lt;dbEntryRef&gt;_OrderByValue)</li>
-        <li> *&lt;dbEntryRef* &gt;.[StartAt](Functions_Realtime#&lt;dbEntryRef&gt;_StartAt)</li>
-      </ul>
 
 * *The functions given below should only be used for filtering data when reading from the database using the `Read()` function given above.* 
-* *&lt;dbEntryRef* &gt;.[EndAt](Functions_Realtime#&lt;dbEntryRef&gt;_EndAt)
-* *&lt;dbEntryRef* &gt;.[EqualTo](Functions_Realtime#&lt;dbEntryRef&gt;_EqualTo)
-* *&lt;dbEntryRef* &gt;.[LimitToFirst](Functions_Realtime#&lt;dbEntryRef&gt;_LimitToFirst)
-* *&lt;dbEntryRef* &gt;.[LimitToLast](Functions_Realtime#&lt;dbEntryRef&gt;_LimitToLast)
-* *&lt;dbEntryRef* &gt;.[OrderByChild](Functions_Realtime#&lt;dbEntryRef&gt;_OrderByChild)
-* *&lt;dbEntryRef* &gt;.[OrderByKey](Functions_Realtime#&lt;dbEntryRef&gt;_OrderByKey)
-* *&lt;dbEntryRef* &gt;.[OrderByValue](Functions_Realtime#&lt;dbEntryRef&gt;_OrderByValue)
-* *&lt;dbEntryRef* &gt;.[StartAt](Functions_Realtime#&lt;dbEntryRef&gt;_StartAt)
+    * *&lt;dbEntryRef* &gt;.[EndAt](Functions_Realtime#&lt;dbEntryRef&gt;_EndAt)
+    * *&lt;dbEntryRef* &gt;.[EqualTo](Functions_Realtime#&lt;dbEntryRef&gt;_EqualTo)
+    * *&lt;dbEntryRef* &gt;.[LimitToFirst](Functions_Realtime#&lt;dbEntryRef&gt;_LimitToFirst)
+    * *&lt;dbEntryRef* &gt;.[LimitToLast](Functions_Realtime#&lt;dbEntryRef&gt;_LimitToLast)
+    * *&lt;dbEntryRef* &gt;.[OrderByChild](Functions_Realtime#&lt;dbEntryRef&gt;_OrderByChild)
+    * *&lt;dbEntryRef* &gt;.[OrderByKey](Functions_Realtime#&lt;dbEntryRef&gt;_OrderByKey)
+    * *&lt;dbEntryRef* &gt;.[OrderByValue](Functions_Realtime#&lt;dbEntryRef&gt;_OrderByValue)
+    * *&lt;dbEntryRef* &gt;.[StartAt](Functions_Realtime#&lt;dbEntryRef&gt;_StartAt)
 
 <br><br>
 
