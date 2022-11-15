@@ -4,11 +4,11 @@
 
 # <a name="FirebaseRealTime">FirebaseRealTime
 
-  This function is the entry point for database interactions using the Firebase Realtime Database extension.  It returns a ***&lt;<strong><em>dbEntryRef* ** &gt;</strong></em> that can be further modified and configured using chained methods.
+  This function is the entry point for database interactions using the Firebase Realtime Database extension.  It returns a **&lt;dbEntryRef* ** &gt; that can be further modified and configured using chained methods.
 
 > **:information_source: NOTE**
 >
-> The Firebase Realtime Database implements a fluent-API meaning almost all functions return **self** allowing them to be chained and for you to build complex database interactions while keeping the code clean and easy to follow. Entries in the database are structs and are referred to in this documentation as ** *&lt;dbEntryRef&gt;* ** *.* **** These, under the hood, are structs that point to a specific path in the database (they are NOT the actual entry). **** 
+> The Firebase Realtime Database implements a fluent-API meaning almost all functions return **self** allowing them to be chained and for you to build complex database interactions while keeping the code clean and easy to follow. Entries in the database are structs and are referred to in this documentation as ** *&lt;dbEntryRef&gt;* ** *.* ** These, under the hood, are structs that point to a specific path in the database (they are NOT the actual entry). ** 
 
 <br>
 
@@ -362,7 +362,7 @@ FirebaseRealTime().ListenerRemoveAll()
 
 # <a name="&lt;dbEntryRef&gt;_Path">&lt;dbEntryRef&gt;.Path
 
-  This method attaches a path reference to the current database&#39;s ***&lt;dbEntryRef&gt;** .* 
+  This method attaches a path reference to the current database&#39;s **&lt;dbEntryRef&gt;** .* 
 
 > **:information_source: NOTE**
 >
@@ -409,7 +409,7 @@ FirebaseRealTime().Path("Testing/String").Read();
 
 # <a name="&lt;dbEntryRef&gt;_Child">&lt;dbEntryRef&gt;.Child
 
-  This method appends the given relatives path to the current path of a Realtime Database ***&lt;<em><strong>dbEntryRef*** &gt;</strong></em> struct.
+  This method appends the given relatives path to the current path of a Realtime Database **&lt;dbEntryRef** &gt; struct.
 
 <br>
 
@@ -439,7 +439,7 @@ dbEntryRef Struct
 var parentNode = "characters/player";
 var nodeRef = FirebaseRealTime().Path(parentNode).Child("heath");
 ```
-  The code sample above will create a ***&lt;dbNodeRef&gt;*** to the `"characters/player"` path (using the [Path](#&lt;dbEntryRef&gt;_Path) method) and afterwards append the relative path `"health"` to it, meaning the resulting reference (`nodeRef`) now points to the `"characters/player/health"` path.
+  The code sample above will create a **&lt;dbNodeRef&gt;** to the `"characters/player"` path (using the [Path](#&lt;dbEntryRef&gt;_Path) method) and afterwards append the relative path `"health"` to it, meaning the resulting reference (`nodeRef`) now points to the `"characters/player/health"` path.
 
 
 <br><br>
@@ -451,7 +451,7 @@ var nodeRef = FirebaseRealTime().Path(parentNode).Child("heath");
 
 # <a name="&lt;dbEntryRef&gt;_Parent">&lt;dbEntryRef&gt;.Parent
 
-  This method goes up the hierarchy to the parent path of the current ***&lt;dbEntryRef&gt;*** struct.
+  This method goes up the hierarchy to the parent path of the current **&lt;dbEntryRef&gt;** struct.
 
 <br>
 
@@ -477,7 +477,7 @@ dbEntryRef Struct
 var dbPath = "players/hero/name";
 var dbEntryRef = FirebaseRealTime().Path(dbPath).Parent().Child("magic").Set(99);
 ```
-  The code above creates a ***&lt;dbEntryRef&gt;*** to the `"players/hero/name"` path (using the [Path](#&lt;dbEntryRef&gt;_Path) function) and afterwards goes up to the parent path meaning the resulting reference (`dbEntryRef`) now points to the `"players/hero"` path. We then go into the child database entry (using the [Child](#&lt;dbEntryRef&gt;_Child) method) and finally set this new reference (`"players/hero/magic"`) to the value `99` (using the [Set](#&lt;dbEntryRef&gt;_Set) method).
+  The code above creates a **&lt;dbEntryRef&gt;** to the `"players/hero/name"` path (using the [Path](#&lt;dbEntryRef&gt;_Path) function) and afterwards goes up to the parent path meaning the resulting reference (`dbEntryRef`) now points to the `"players/hero"` path. We then go into the child database entry (using the [Child](#&lt;dbEntryRef&gt;_Child) method) and finally set this new reference (`"players/hero/magic"`) to the value `99` (using the [Set](#&lt;dbEntryRef&gt;_Set) method).
 
 
 <br><br>

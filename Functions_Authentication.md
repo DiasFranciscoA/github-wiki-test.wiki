@@ -44,7 +44,7 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_ChangeDisplayName"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|errorMessage|string|The readable error message **<strong><strong>:eight_pointed_black_star: OPTIONAL** </strong></strong>|
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -120,7 +120,7 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_ChangeEmail"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|errorMessage|string|The readable error message **<strong><strong>:eight_pointed_black_star: OPTIONAL** </strong></strong>|
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -196,7 +196,7 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_ChangePassword"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|errorMessage|string|The readable error message **<strong><strong>:eight_pointed_black_star: OPTIONAL** </strong></strong>|
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -272,7 +272,7 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_ChangePhotoURL"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|errorMessage|string|The readable error message **<strong><strong>:eight_pointed_black_star: OPTIONAL** </strong></strong>|
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -344,7 +344,7 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_DeleteAccount"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|errorMessage|string|The readable error message **<strong><strong>:eight_pointed_black_star: OPTIONAL** </strong></strong>|
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -529,8 +529,8 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_GetIdToken"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|The idToken (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|The idToken (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -650,27 +650,27 @@ var photoUrl = FirebaseAuthentication_GetPhotoUrl();
 ```gml
 [
     {
-        "email":"******@privaterelay.appleid.com",
+        "email":"**@privaterelay.appleid.com",
         "providerId":"apple.com",
-        "rawId":"**********",
-        "federatedId":"************"
+        "rawId":"**",
+        "federatedId":"**"
     },
     {
-        "displayName":"*********",
-        "photoUrl":"https:***********",
+        "displayName":"**",
+        "photoUrl":"https:**",
         "providerId":"facebook.com",
-        "rawId":"*********",
-        "federatedId":"********"
+        "rawId":"**",
+        "federatedId":"**"
     },
     {
-        "displayName":"****",
-        "photoUrl":"https:************",
+        "displayName":"**",
+        "photoUrl":"https:**",
         "providerId":"playgames.google.com",
-        "rawId":"**********",
-        "federatedId":"***********"
+        "rawId":"**",
+        "federatedId":"**"
     },
     {
-        "phoneNumber":"***********",
+        "phoneNumber":"**",
         "providerId":"phone"
     }
 ]
@@ -760,33 +760,33 @@ var uid = FirebaseAuthentication_GetUID();
    "kind":"identitytoolkit#GetAccountInfoResponse",
    "users":[
       {
-         "email":"**********",
-         "localId":"************8",
+         "email":"**",
+         "localId":"**8",
          "emailVerified":true,
          "phoneNumber":true,
          "providerUserInfo":[
             {
-               "email":"******@privaterelay.appleid.com",
+               "email":"**@privaterelay.appleid.com",
                "providerId":"apple.com",
-               "rawId":"**********",
-               "federatedId":"************"
+               "rawId":"**",
+               "federatedId":"**"
             },
             {
-               "displayName":"*********",
-               "photoUrl":"https:***********",
+               "displayName":"**",
+               "photoUrl":"https:**",
                "providerId":"facebook.com",
-               "rawId":"*********",
-               "federatedId":"********"
+               "rawId":"**",
+               "federatedId":"**"
             },
             {
-               "displayName":"****",
-               "photoUrl":"https:************",
+               "displayName":"**",
+               "photoUrl":"https:**",
                "providerId":"playgames.google.com",
-               "rawId":"**********",
-               "federatedId":"***********"
+               "rawId":"**",
+               "federatedId":"**"
             },
             {
-               "phoneNumber":"***********",
+               "phoneNumber":"**",
                "providerId":"phone"
             }
          ]
@@ -875,8 +875,8 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_LinkWithEmailPassword"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|User raw data (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|User raw data (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -952,8 +952,8 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_LinkWithOAuthCredential"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|User raw data (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|User raw data (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -1027,8 +1027,8 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_LinkWithPhoneNumber"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|User raw data (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|User raw data (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -1101,8 +1101,8 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_ReauthenticateWithEmail"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|User raw data (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|User raw data (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -1253,7 +1253,7 @@ Asynchronous Social Event
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
 |value|string|User raw data (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -1321,8 +1321,8 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_RecaptchaParams"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|A json formatted string with **recaptchaSiteKey** (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|A json formatted string with **recaptchaSiteKey** (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -1391,8 +1391,8 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_RefreshUserData"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|A json formatted string with the **recaptchaSiteKey** value (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|A json formatted string with the **recaptchaSiteKey** value (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -1465,7 +1465,7 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_SendEmailVerification"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -1537,8 +1537,8 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_SendPasswordResetEmail"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|The return value (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|The return value (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -1574,7 +1574,7 @@ if (async_load[? "type"] == "FirebaseAuthentication_SendPasswordResetEmail")
 
 # <a name="FirebaseAuthentication_SendVerificationCode">FirebaseAuthentication_SendVerificationCode
 
-  This function sends a verification code and requests for a **sessionInfo** ****** key (used for [Phone](LogIns_Authentication#Phone Authentication) based authentication), it then returns a listener identifier that can be used for tracking progress on the request.
+  This function sends a verification code and requests for a **sessionInfo** ** key (used for [Phone](LogIns_Authentication#Phone Authentication) based authentication), it then returns a listener identifier that can be used for tracking progress on the request.
   This is an asynchronous function that will trigger the **Async Social** event during progress and when finished.
 
 <br>
@@ -1611,8 +1611,8 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_SendVerificationCode"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|A json formatted string with the **sessionInfo** ****** value (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|A json formatted string with the **sessionInfo** ** value (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -1680,8 +1680,8 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_SignIn_Anonymously"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|A json formatted string with the user's raw data ****** (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|A json formatted string with the user's raw data ** (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -1754,8 +1754,8 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_SignIn_Email"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|A json formatted string with the user's raw data ****** (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|A json formatted string with the user's raw data ** (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -1830,8 +1830,8 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_SignIn_OAuth"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|A json formatted string with the user's raw data ****** (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|A json formatted string with the user's raw data ** (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -1903,8 +1903,8 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_SignInWithCustomToken"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|A json formatted string with the user's raw data ****** (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|A json formatted string with the user's raw data ** (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -1978,8 +1978,8 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_SignInWithPhoneNumber"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|A json formatted string with the user's raw data ****** (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|A json formatted string with the user's raw data ** (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -2088,8 +2088,8 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_SignUp_Email"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|A json formatted string with the user's raw data ****** (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|A json formatted string with the user's raw data ** (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -2161,7 +2161,7 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_UnlinkProvider"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -2233,8 +2233,8 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_LinkWithGameCenter"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|A json formatted string with the user's raw data ****** (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|A json formatted string with the user's raw data ** (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -2310,8 +2310,8 @@ Asynchronous Social Event
 |type|string|The string `"SDKFirebaseAuthentication_LinkWithProvider"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|A json formatted string with the user's raw data ****** (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|A json formatted string with the user's raw data ** (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -2383,8 +2383,8 @@ Asynchronous Social Event
 |type|string|The string `"FirebaseAuthentication_ReauthenticateWithGameCenter"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|A json formatted string with the user's raw data ****** (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|A json formatted string with the user's raw data ** (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -2460,8 +2460,8 @@ Asynchronous Social Event
 |type|string|The string `"SDKFirebaseAuthentication_ReauthenticateWithProvider"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|A json formatted string with the user's raw data ****** (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|A json formatted string with the user's raw data ** (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -2533,8 +2533,8 @@ Asynchronous Social Event
 |type|string|The string `"SDKFirebaseAuthentication_SignIn_GameCenter"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|A json formatted string with the user's raw data ****** (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
-|errorMessage|string|The readable error message **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|A json formatted string with the user's raw data ** (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
+|errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>
 
@@ -2610,7 +2610,7 @@ Asynchronous Social Event
 |type|string|The string `"SDKFirebaseAuthentication_SignInWithProvider"`|
 |listener|real|The asynchronous listener ID.|
 |status|real|The HTTP status response code (see [reference](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes))|
-|value|string|A json formatted string with the user's raw data ****** (if status == 200) **<strong>:eight_pointed_black_star: OPTIONAL** </strong>|
+|value|string|A json formatted string with the user's raw data ** (if status == 200) **:eight_pointed_black_star: OPTIONAL** |
 |errorMessage|string|The readable error message **:eight_pointed_black_star: OPTIONAL** |
 
 <br>

@@ -6,10 +6,10 @@
 
   Before being able to use the Firebase Firestore extension we need to configure a new database to work with in the [Firebase Console](https://console.firebase.google.com/). Follow the steps below to get your first database set up.
 
-1. On your Firebase project&#39;s dashboard, click on **Firestore Database** and then <strong>Create Database:<br>
+1. On your Firebase project&#39;s dashboard, click on **Firestore Database** and then Create Database:<br>
         ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/firestoreEnable.PNG)
-</strong>
-2. Select **Start in**  **test mode** ****** (otherwise you will need add your own rules for production mode) and click on **Next** .<br>
+
+2. Select **Start in**  **test mode** ** (otherwise you will need add your own rules for production mode) and click on **Next** .<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/firestoreSetp1.PNG)
 
 3. Select your database server location and click on **Enable** .<br>
@@ -52,12 +52,12 @@
 
   This setup is necessary for syncing the Firebase console with the REST API implementation of the extension.
 
-1. On your Firebase console, click on the **Settings** icon (next to **Project Overview** ) and then on **Project settings** .<strong><br>
+1. On your Firebase console, click on the **Settings** icon (next to **Project Overview** ) and then on **Project settings** .<br>
         ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/setupProjectSettings.PNG)
-</strong>
-2. Copy the **Project ID** .<em><strong><br>
+
+2. Copy the **Project ID** .<br>
           ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/setupProjectSettingsPage.png)
-</strong></em>
+
 3. In your GameMaker Studio project, open the **YYFirebaseFirestore** extension window using the asset browser. And fill in the **Project ID** information (1) also make sure you select the REST API mode (2) to make sure it works on all the available platforms.<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/FirestoreExtOpt.png)
 

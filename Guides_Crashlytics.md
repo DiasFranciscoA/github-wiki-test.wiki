@@ -33,9 +33,9 @@
 
 ## Enabling Crashlytics
 
-1. On your Firebase console, select **Crashlytics** under &quot;Release &amp; Monitor&quot;; then ****** select your **Android** / **iOS** project ****** and click on **Enable Crashlytics** .<em><strong><br>
+1. On your Firebase console, select **Crashlytics** under &quot;Release &amp; Monitor&quot;; then ** select your **Android** / **iOS** project ** and click on **Enable Crashlytics** .<br>
           ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/crashlyticsEnable.png)
-</strong></em>
+
 2. On this screen, the Firebase console will wait for a test crash from your app. To skip this screen you need to build a project (see [Building on iOS](#Building_on_iOS) if you are building for the iOS target), unplug your device and run a call to the included [FirebaseCrashlytics_Crash](Functions_Crashlytics#FirebaseCrashlytics_Crash) function.<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/crashlyticsWaiting.png)
 

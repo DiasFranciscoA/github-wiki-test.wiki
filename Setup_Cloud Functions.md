@@ -9,12 +9,12 @@
 1. We&#39;ll move to the folder where we want work using the `cd $Path` command (this will change the path you&#39;re working in):<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/cloudfunctions__cd.PNG)
 
-2. We now need to call the ****** `firebase init` ****** command:<br>
+2. We now need to call the ** `firebase init` ** command:<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/image.png)
  ** 
 
 3. You will be asked &quot; **Are you ready to proceed?** &quot;, where your response should be **Y** (yes).
-4. Now use the arrow keys to navigate the list and select **Functions** ****** with the **Space** key; after that, press the **Enter** key to continue.<br>
+4. Now use the arrow keys to navigate the list and select **Functions** ** with the **Space** key; after that, press the **Enter** key to continue.<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/image1.png)
 
 5. At this point we recommend using an existing Firebase project (as this will make configuration easier).<br>
@@ -25,7 +25,7 @@
 
 7. Choose **JavaScript** (for the purpose of this tutorial).<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/image4.png)
- **** 
+ ** 
 
 8. Choose **N** (unless you are experienced with JS and wish to use ESLint).<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/image5.png)
@@ -67,7 +67,7 @@
 
   This guide covers setting up and enabling Cloud Functions from inside the [Firebase Console](https://console.firebase.google.com/).
 
-1. Head over to the ** **Functions** section, **** however to use this you will need to have upgraded your project to Blaze (pay as you go).<br>
+1. Head over to the ** **Functions** section, ** however to use this you will need to have upgraded your project to Blaze (pay as you go).<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/upgrade projectPNG.PNG)
 
 2. After upgrading the project you will see an **Instructions** button that you need to click on:<br>
@@ -76,7 +76,7 @@
 3. The first instruction is to use `npm install -g firebase-tools` in the command line (you will need to install [NodeJS](https://nodejs.org/) for this).<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/Cloud Functions.PNG)
 
-4. After some loading you need to click on ***Continue*** , after which you will see the following page:<br>
+4. After some loading you need to click on **Continue** , after which you will see the following page:<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/CloudFunctions2.PNG)
 
 5. We are done configuring the Firebase Console. We can now continue to [creating and deploying a Cloud Functions project](#Create_and_Deploy).

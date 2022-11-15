@@ -6,13 +6,13 @@
 
   Before being able to use the Firebase Realtime Database extension we need to configure a new database to work with in the [Firebase Console](https://console.firebase.google.com/). Follow the steps below to get your first database set up.
 
-1. On your Firebase project, click on **Realtime Database** and select **Create Database** .<em><strong><br>
+1. On your Firebase project, click on **Realtime Database** and select **Create Database** .<br>
           ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/realtimeEnable.PNG)
-</strong></em>
+
 2. Select your database location and click on **Next** .<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/realtimeStep1.PNG)
 
-3. Select **Start in**  **test mode** ****** (otherwise you will need add your own rules for production mode) and click on **Next** .<br>
+3. Select **Start in**  **test mode** ** (otherwise you will need add your own rules for production mode) and click on **Next** .<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/realtimeStep2.PNG)
 
 4. You are now ready to start using Firebase Realtime Database extension.
@@ -37,7 +37,7 @@
 
 ## Advanced Configuration
 
-   ****** The Firebase Realtime Database extension by default uses SDKs on **Android** , **iOS** and **Web** targets and uses REST API on all other exports, but you can change this behavior (e.g.: forcing REST API to be used even on SDK enabled platforms) by changing the extension options value (2) in the extension window.
+   ** The Firebase Realtime Database extension by default uses SDKs on **Android** , **iOS** and **Web** targets and uses REST API on all other exports, but you can change this behavior (e.g.: forcing REST API to be used even on SDK enabled platforms) by changing the extension options value (2) in the extension window.
   ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/realtimeExtOpt.png)
 
 
@@ -52,10 +52,10 @@
 
   This setup is necessary for syncing the Firebase Realtime Database console with the REST API implementation. 
 
-1. On your Firebase project&#39;s dashboard, click on **Realtime Database** and copy your database&#39;s link.<strong><br>
+1. On your Firebase project&#39;s dashboard, click on **Realtime Database** and copy your database&#39;s link.<br>
         ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/realtimeDatabaseLink.png)
-</strong> ****** 
-2. In your GameMaker project, open the script **YYFirebaseRealTime** and paste your link ****** in the **Database URL** field (1) at the bottom of the window also change the config value to use the REST API (2).<br>
+ ** 
+2. In your GameMaker project, open the script **YYFirebaseRealTime** and paste your link ** in the **Database URL** field (1) at the bottom of the window also change the config value to use the REST API (2).<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/realtimeExtOpt.png)
 
 3. You now have the Firebase Realtime extension configured to use the REST API.

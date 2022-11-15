@@ -13,19 +13,18 @@
 
 ## Enabling Remote Config
 
-1. Go to ** **Remote Config** ****** and click on the **Create configuration** button:<em><strong><br>
+1. Go to ** **Remote Config** ** and click on the **Create configuration** button:<br>
           ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/remoteConfigEnable.PNG)
-</strong></em>
-2. Click on the **Add parameter** button: ** <br>
-      <em><strong>![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/remoteConfigAddParameter.PNG)
-</strong></em> ** ** ** 
 
-3. Add a **Parameter name (key)** and a **Default value (string/real),** then click **Save:** <em><strong><br>
+2. Click on the **Add parameter** button: ** <br>
+      ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/remoteConfigAddParameter.PNG)
+ ** ** ** 
+
+3. Add a **Parameter name (key)** and a **Default value (string/real),** then click **Save:** <br>
           ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/remoteConfigCreateParameter.PNG)
-</strong></em>
+
 4. After adding all your parameters, don&#39;t forget to click **Publish changes:** <br>
-      <strong>![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/remoteConfigPublish.PNG)
-</strong>
+      ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/remoteConfigPublish.PNG)
 
 5. You are now all set to use the Remote Config extension!
 

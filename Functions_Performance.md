@@ -42,7 +42,7 @@ FirebasePerformance_setPerformanceCollectionEnabled(!FirebasePerformance_isPerfo
 # <a name="FirebasePerformance_setPerformanceCollectionEnabled">FirebasePerformance_setPerformanceCollectionEnabled
 
   Enables or disables performance monitoring. This setting is persisted and applied on future invocations of your application. By default, performance monitoring is enabled.
-  To disable performance monitoring before of start the app in the extension injection change ***firebase_performance_collection_enabled*** to ***false*** 
+  To disable performance monitoring before of start the app in the extension injection change **firebase_performance_collection_enabled** to **false** 
 
 <br>
 

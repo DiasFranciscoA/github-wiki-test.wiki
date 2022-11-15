@@ -6,10 +6,10 @@
 
   Before we are able to use the Firebase Authentication extension, we need to enable it within the [Firebase Console](https://console.firebase.google.com/).
 
-1. On your Firebase project, click on **Authentication** and then the **Get Started** button.<em><strong><br>
+1. On your Firebase project, click on **Authentication** and then the **Get Started** button.<br>
           ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/authenticationEnable.PNG)
-</strong></em>
-2. Go to the **Sign-in method** tab ****** and choose the providers that you want to use (in the image below you can see the providers compatible with GameMaker at the moment)<br>
+
+2. Go to the **Sign-in method** tab ** and choose the providers that you want to use (in the image below you can see the providers compatible with GameMaker at the moment)<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/authenticationProviders.PNG)
 
 3. You&#39;ve now finished configuring the Firebase Console for using the Firebase Authentication extension.
@@ -49,18 +49,18 @@
 
   This setup is necessary for syncing the Firebase Authentication console with the REST API implementation.
 
-1. On your Firebase console, click on the **Settings** icon (next to **Project Overview** ) and then on <strong>Project settings:<br>
+1. On your Firebase console, click on the **Settings** icon (next to **Project Overview** ) and then on Project settings:<br>
         ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/setupProjectSettings.PNG)
-</strong>
-2. Now copy your **Web API Key** (shown at the bottom):<em><strong><br>
+
+2. Now copy your **Web API Key** (shown at the bottom):<br>
           ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/setupProjectSettingsPage.png)
-</strong></em>
-3. In your GameMaker Studio project, open the extension **<strong>YYFirebaseAuthentication** </strong>.<br>
+
+3. In your GameMaker Studio project, open the extension **YYFirebaseAuthentication** .<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/authenticationExtension.png)
 
-4. You should now past your **<strong><strong>WebAPI Key** </strong></strong> ****** in the correct field on the extension options at the bottom of the window. Also make sure you enable the **Only_REST_API** mode to make sure it will work on the available exports.![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/authenticationExtOptions.png)
+4. You should now past your **WebAPI Key**  ** in the correct field on the extension options at the bottom of the window. Also make sure you enable the **Only_REST_API** mode to make sure it will work on the available exports.![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/authenticationExtOptions.png)
 
-5. Add an instance of ** **Obj_FirebaseREST_StartLogIn** ****** in your very first room.<br>
+5. Add an instance of ** **Obj_FirebaseREST_StartLogIn** ** in your very first room.<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/authenticationRESTStartLogIn.PNG)
  ** 
 
