@@ -50,18 +50,18 @@
         <li> *&lt;<em><em>dbCollection* </em>&gt;</em>.[WhereNotEqual](Functions_Firestore#&lt;dbReference&gt;_WhereNotEqual)</li>
       </ul>
 
-* *The functions given below should only be used for filtering data when querying the database using the `Query()` function given above.* 
-* **  *&lt;<em><em>dbCollection* </em>&gt;</em>.[EndAt](Functions_Firestore#&lt;dbReference&gt;_EndAt)
-* **  *&lt;<em><em>dbCollection* </em>&gt;</em>.[Limit](Functions_Firestore#&lt;dbReference&gt;_Limit)
-* **  *&lt;<em><em>dbCollection* </em>&gt;</em>.[OrderBy](Functions_Firestore#&lt;dbReference&gt;_OrderBy)
-* **  *&lt;<em><em>dbCollection* </em>&gt;</em>.[StartAt](Functions_Firestore#&lt;dbReference&gt;_StartAt)
-* **  *&lt;<em><em>dbCollection* </em>&gt;</em>.[Where](Functions_Firestore#&lt;dbReference&gt;_Where)
-* *&lt;<em><em>dbCollection* </em>&gt;</em>.[WhereEqual](Functions_Firestore#&lt;dbReference&gt;_WhereEqual)
-* *&lt;<em><em>dbCollection* </em>&gt;</em>.[WhereGreaterThan](Functions_Firestore#&lt;dbReference&gt;_WhereGreaterThan)
-* *&lt;<em><em>dbCollection* </em>&gt;</em>.[WhereGreaterThanOrEqual](Functions_Firestore#&lt;dbReference&gt;_WhereGreaterThanOrEqual)
-* *&lt;<em><em>dbCollection* </em>&gt;</em>.[WhereLessThan](Functions_Firestore#&lt;dbReference&gt;_WhereLessThan)
-* *&lt;<em><em>dbCollection* </em>&gt;</em>.[WhereLessThanOrEqual](Functions_Firestore#&lt;dbReference&gt;_WhereLessThanOrEqual)
-* *&lt;<em><em>dbCollection* </em>&gt;</em>.[WhereNotEqual](Functions_Firestore#&lt;dbReference&gt;_WhereNotEqual)
+* *The functions given below should only be used for filtering data when querying the database using the `Query()` function given above.
+*&lt;dbCollection&gt;*.[EndAt](Functions_Firestore#&lt;dbReference&gt;_EndAt)
+*&lt;dbCollection&gt;*.[Limit](Functions_Firestore#&lt;dbReference&gt;_Limit)
+*&lt;dbCollection&gt;*.[OrderBy](Functions_Firestore#&lt;dbReference&gt;_OrderBy)
+*&lt;dbCollection&gt;*.[StartAt](Functions_Firestore#&lt;dbReference&gt;_StartAt)
+*&lt;dbCollection&gt;*.[Where](Functions_Firestore#&lt;dbReference&gt;_Where)
+*&lt;dbCollection&gt;*.[WhereEqual](Functions_Firestore#&lt;dbReference&gt;_WhereEqual)
+*&lt;dbCollection&gt;*.[WhereGreaterThan](Functions_Firestore#&lt;dbReference&gt;_WhereGreaterThan)
+*&lt;dbCollection&gt;*.[WhereGreaterThanOrEqual](Functions_Firestore#&lt;dbReference&gt;_WhereGreaterThanOrEqual)
+*&lt;bbCollection&gt;*.[WhereLessThan](Functions_Firestore#&lt;dbReference&gt;_WhereLessThan)
+*&lt;dbCollection&gt;*.[WhereLessThanOrEqual](Functions_Firestore#&lt;dbReference&gt;_WhereLessThanOrEqual)
+*&lt;dbCollection&gt;*.[WhereNotEqual](Functions_Firestore#&lt;dbReference&gt;_WhereNotEqual)
 
 
 <br><br>
