@@ -28,7 +28,7 @@ Firebase Performance Monitoring is a service that helps you to gain insight into
 * [FirebasePerformance_HttpMetric_SetRequestPayloadSize](Functions_Performance#FirebasePerformance_HttpMetric_SetRequestPayloadSize)
 * [FirebasePerformance_HttpMetric_SetResponseContentType](Functions_Performance#FirebasePerformance_HttpMetric_SetResponseContentType)
 * [FirebasePerformance_HttpMetric_SetResponsePayloadSize](Functions_Performance#FirebasePerformance_HttpMetric_SetResponsePayloadSize)
-* [FirebasePerformance_HttpMetric_Start](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\FirebaseDocs\PerformanceMonitoring\Functions\HttpMetric\FirebasePerformance_HttpMetric_Start(.htm)
+* [FirebasePerformance_HttpMetric_Start](Functions_Performance#FirebasePerformance_HttpMetric_Start)
 * [FirebasePerformance_HttpMetric_Stop](Functions_Performance#FirebasePerformance_HttpMetric_Stop)
 
 ## Trace Functions
