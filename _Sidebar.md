@@ -26,6 +26,6 @@
   * ### [Realtime Database](Realtime)
     * ### [Guides](Guides_Realtime)
     * ### [Functions](Functions_Realtime)
-  * ### [Firestore](Remote-Config)
-    * ### [Guides](Guides_Rmote-Config)
+  * ### [Remote Config](Remote-Config)
+    * ### [Guides](Guides_Remote-Config)
     * ### [Functions](Functions_Remote-Config)
