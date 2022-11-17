@@ -11,7 +11,7 @@
 
 |Key|Type|Description|
 |----|----|----|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |UserId|string|The Product User ID of the user who got this score|
 |Score|real|Leaderboard score|
@@ -33,7 +33,7 @@
 
 |Key|Type|Description|
 |----|----|----|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |UserId|string|The Product User ID associated with this record|
 |Rank|real|Sorted position on leaderboard|
@@ -57,7 +57,7 @@
 
 |Key|Type|Description|
 |----|----|----|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |LeaderboardId|string|Unique ID to identify leaderboard.|
 |StatName|string|Name of stat used to rank leaderboard.|

@@ -11,10 +11,10 @@
 
   These functions are provided for handling progression snapshot:
 
-* [EpicGames_ProgressionSnapshot_AddProgression](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\ProgressionSnapshot\EOS_ProgressionSnapshot_AddProgression.htm)
-* [EpicGames_ProgressionSnapshot_BeginSnapshot](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\ProgressionSnapshot\EOS_ProgressionSnapshot_BeginSnapshot.htm)
-* [EpicGames_ProgressionSnapshot_DeleteSnapshot](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\ProgressionSnapshot\EOS_ProgressionSnapshot_DeleteSnapshot.htm)
-* [EpicGames_ProgressionSnapshot_EndSnapshot](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\ProgressionSnapshot\EOS_ProgressionSnapshot_EndSnapshot.htm)
+* [EpicGames_ProgressionSnapshot_AddProgression](#EpicGames_ProgressionSnapshot_AddProgression)
+* [EpicGames_ProgressionSnapshot_BeginSnapshot](#EpicGames_ProgressionSnapshot_BeginSnapshot)
+* [EpicGames_ProgressionSnapshot_DeleteSnapshot](#EpicGames_ProgressionSnapshot_DeleteSnapshot)
+* [EpicGames_ProgressionSnapshot_EndSnapshot](#EpicGames_ProgressionSnapshot_EndSnapshot)
 * [EpicGames_ProgressionSnapshot_SubmitSnapshot](#EpicGames_ProgressionSnapshot_SubmitSnapshot)
 
 
@@ -63,7 +63,7 @@ N/A
 identifier = EpicGames_ProgressionSnapshot_BeginSnapshot(local_UserId)
 EpicGames_ProgressionSnapshot_AddProgression(identifier, "PlayerName", "Hero");
 ```
-  The code sample above shows an example of how to create a snapshot ([EpicGames_ProgressionSnapshot_BeginSnapshot](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\ProgressionSnapshot\EOS_ProgressionSnapshot_BeginSnapshot.htm)) and add a progression value to it.
+  The code sample above shows an example of how to create a snapshot ([EpicGames_ProgressionSnapshot_BeginSnapshot](#EpicGames_ProgressionSnapshot_BeginSnapshot)) and add a progression value to it.
 
 
 <br><br>
@@ -114,7 +114,7 @@ real
 identifier = EpicGames_ProgressionSnapshot_BeginSnapshot(local_UserId)
 EpicGames_ProgressionSnapshot_AddProgression(identifier, "PlayerName", "Hero");
 ```
-  The code sample above shows how to create a snapshot and add a progression value to it ([EpicGames_ProgressionSnapshot_AddProgression](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\ProgressionSnapshot\EOS_ProgressionSnapshot_AddProgression.htm)).
+  The code sample above shows how to create a snapshot and add a progression value to it ([EpicGames_ProgressionSnapshot_AddProgression](#EpicGames_ProgressionSnapshot_AddProgression)).
 
 
 <br><br>
@@ -164,7 +164,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|real|`"EpicGames_ProgressionSnapshot_DeleteSnapshot"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID|
 
@@ -235,7 +235,7 @@ struct
 
 |Key|Type|Description|
 |----|----|----|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 
 <br>
@@ -303,7 +303,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|`"EpicGames_ProgressionSnapshot_SubmitSnapshot"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID|
 

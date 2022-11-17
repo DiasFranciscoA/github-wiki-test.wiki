@@ -12,7 +12,7 @@
 
 |Key|Type|Description|
 |----|----|----|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |DisplayName|string|The display name of the external account. Can be null|
 |AccountId|string|The ID of the external account. Can be null|
@@ -32,7 +32,7 @@
 
 |Key|Type|Description|
 |----|----|----|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |DisplayName|string|The display name. This may be null|
 |Country|string|The name of the owner's country. This may be null|

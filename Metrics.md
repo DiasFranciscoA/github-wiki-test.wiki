@@ -10,14 +10,14 @@
 
   These functions are provided for handling metrics:
 
-* [EpicGames_Metrics_BeginPlayerSession](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Metrics\EOS_Metrics_BeginPlayerSession.htm)
+* [EpicGames_Metrics_BeginPlayerSession](#EpicGames_Metrics_BeginPlayerSession)
 * [EpicGames_Metrics_EndPlayerSession](#EpicGames_Metrics_EndPlayerSession)
 
 ## Constants
 
   These are the constants used by this API:
 
-* [EpicGames AccountId Type](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Metrics\Constants\EpicGames_AccountId_Type.htm)
+* [EpicGames AccountId Type](Metrics_Constants#EpicGames_AccountId_Type)
 * [EpicGames Controller Type](Metrics_Constants#EpicGames_Controller_Type)
 
 
@@ -48,7 +48,7 @@ EpicGames_Metrics_BeginPlayerSession(accountID, DisplayName, AccountIdType, Cont
 |----|----|----|
 |accountID|string|An Epic Account ID. Set this field when AccountIdType is set to `EpicGames_MAIT_Epic`.|
 |DisplayName|string|The in-game display name for the user.|
-|AccountIdType|[EpicGames AccountId Type](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Metrics\Constants\EpicGames_AccountId_Type.htm)|Account ID type that is set in the union.|
+|AccountIdType|[EpicGames AccountId Type](Metrics_Constants#EpicGames_AccountId_Type)|Account ID type that is set in the union.|
 |ControllerType|[EpicGames Controller Type](Metrics_Constants#EpicGames_Controller_Type)|The user's game controller type.|
 |ServerIp|string|IP address of the game server hosting the game session. For a localhost session, set to `undefined`. If both IPv4 and IPv6 addresses are available, use the **IPv6** address.|
 |GameSessionId|string|Optional, application-defined custom match session identifier. If the identifier is not used, set to `undefined` which will be shown in the Played Sessions listing at the user profile dashboard.|
@@ -63,7 +63,7 @@ struct
 
 |key|type|Description|
 |----|----|----|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 
 <br>
@@ -126,7 +126,7 @@ struct
 
 |key|type|Description|
 |----|----|----|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 
 <br>

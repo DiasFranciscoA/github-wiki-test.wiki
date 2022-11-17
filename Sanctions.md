@@ -10,8 +10,8 @@
 
   These functions are provided for handling sanctions:
 
-* [EpicGames_Sanctions_CopyPlayerSanctionByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Sanctions\EOS_Sanctions_CopyPlayerSanctionByIndex.htm)
-* [EpicGames_Sanctions_GetPlayerSanctionCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Sanctions\EOS_Sanctions_GetPlayerSanctionCount.htm)
+* [EpicGames_Sanctions_CopyPlayerSanctionByIndex](#EpicGames_Sanctions_CopyPlayerSanctionByIndex)
+* [EpicGames_Sanctions_GetPlayerSanctionCount](#EpicGames_Sanctions_GetPlayerSanctionCount)
 * [EpicGames_Sanctions_QueryActivePlayerSanctions](#EpicGames_Sanctions_QueryActivePlayerSanctions)
 
 
@@ -128,7 +128,7 @@ for(var i = 0 ; i < count ; i++)
     var Action = struct.Action
 }
 ```
-  The above code will show an example of how the function should be used. After a successcull call to [EpicGames_Sanctions_QueryActivePlayerSanctions](#EpicGames_Sanctions_QueryActivePlayerSanctions), the function [EpicGames_Sanctions_GetPlayerSanctionCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Sanctions\EOS_Sanctions_GetPlayerSanctionCount.htm) will return the number of entries in the query array which can then be accessed using the [EpicGames_Sanctions_CopyPlayerSanctionByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Sanctions\EOS_Sanctions_CopyPlayerSanctionByIndex.htm)  function.
+  The above code will show an example of how the function should be used. After a successcull call to [EpicGames_Sanctions_QueryActivePlayerSanctions](#EpicGames_Sanctions_QueryActivePlayerSanctions), the function [EpicGames_Sanctions_GetPlayerSanctionCount](#EpicGames_Sanctions_GetPlayerSanctionCount) will return the number of entries in the query array which can then be accessed using the [EpicGames_Sanctions_CopyPlayerSanctionByIndex](#EpicGames_Sanctions_CopyPlayerSanctionByIndex)  function.
 
 
 <br><br>
@@ -141,10 +141,10 @@ for(var i = 0 ; i < count ; i++)
 # <a name="EpicGames_Sanctions_QueryActivePlayerSanctions">EpicGames_Sanctions_QueryActivePlayerSanctions
 
   Start an asynchronous query to retrieve any active sanctions for a specified user.
-  Once the callback has been fired with a successful [EpicGames Result](EpicGames_Result#Heading), it is possible to call one of the following functions:
+  Once the callback has been fired with a successful [EpicGames Result](#Heading), it is possible to call one of the following functions:
 
-* [EpicGames_Sanctions_CopyPlayerSanctionByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Sanctions\EOS_Sanctions_CopyPlayerSanctionByIndex.htm)
-* [EpicGames_Sanctions_GetPlayerSanctionCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Sanctions\EOS_Sanctions_GetPlayerSanctionCount.htm)
+* [EpicGames_Sanctions_CopyPlayerSanctionByIndex](#EpicGames_Sanctions_CopyPlayerSanctionByIndex)
+* [EpicGames_Sanctions_GetPlayerSanctionCount](#EpicGames_Sanctions_GetPlayerSanctionCount)
 
   This is an asynchronous function that will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when the task is finished.
 
@@ -184,7 +184,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_Sanctions_QueryActivePlayerSanctions"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 

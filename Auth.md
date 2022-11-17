@@ -8,22 +8,22 @@
 
 ## Guides
 
-  This guide provides details on the [Authentication Flow](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\Guides\External_Login_Flow_Guide.htm).
+  This guide provides details on the [Authentication Flow](#External_Login_Flow_Guide).
 
 ## Functions
 
   These functions are provided for handling authentication:
 
-* [EpicGames_Auth_AddNotifyLoginStatusChanged](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_AddNotifyLoginStatusChanged.htm)
-* [EpicGames_Auth_CopyIdToken](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_CopyIdToken.htm)
-* [EpicGames_Auth_CopyUserAuthToken](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_CopyUserAuthToken.htm)
-* [EpicGames_Auth_DeletePersistentAuth](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_DeletePersistentAuth.htm)
-* [EpicGames_Auth_GetLoginStatus](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_GetLoginStatus.htm)
-* [EpicGames_Auth_GetSelectedAccountId](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_GetSelectedAccountId.htm)
-* [EpicGames_Auth_LinkAccount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_LinkAccount.htm)
-* [EpicGames_Auth_Login](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_Login.htm)
-* [EpicGames_Auth_Logout](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_Logout.htm)
-* [EpicGames_Auth_QueryIdToken](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_QueryIdToken.htm)
+* [EpicGames_Auth_AddNotifyLoginStatusChanged](#EpicGames_Auth_AddNotifyLoginStatusChanged)
+* [EpicGames_Auth_CopyIdToken](#EpicGames_Auth_CopyIdToken)
+* [EpicGames_Auth_CopyUserAuthToken](#EpicGames_Auth_CopyUserAuthToken)
+* [EpicGames_Auth_DeletePersistentAuth](#EpicGames_Auth_DeletePersistentAuth)
+* [EpicGames_Auth_GetLoginStatus](#EpicGames_Auth_GetLoginStatus)
+* [EpicGames_Auth_GetSelectedAccountId](#EpicGames_Auth_GetSelectedAccountId)
+* [EpicGames_Auth_LinkAccount](#EpicGames_Auth_LinkAccount)
+* [EpicGames_Auth_Login](#EpicGames_Auth_Login)
+* [EpicGames_Auth_Logout](#EpicGames_Auth_Logout)
+* [EpicGames_Auth_QueryIdToken](#EpicGames_Auth_QueryIdToken)
 * [EpicGames_Auth_RemoveNotifyLoginStatusChanged](#EpicGames_Auth_RemoveNotifyLoginStatusChanged)
 * [EpicGames_Auth_VerifyIdToken](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_VerifyIdToken.htm)
 
@@ -32,9 +32,9 @@
   These are the constants used by this API:
 
 * [EAuth Scope Flags](Auth_Constants#EAuth_Scope_Flags)
-* [ELogin Credential Type](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\Constants\ELogin_Credential_Type.htm)
-* [External Credential Type](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\Constants\External_Credential_Type.htm)
-* [Login Status](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\Constants\Login_Status.htm)
+* [ELogin Credential Type](Auth_Constants#ELogin_Credential_Type)
+* [External Credential Type](Auth_Constants#External_Credential_Type)
+* [Login Status](Auth_Constants#Login_Status)
 
 
 <br><br>
@@ -46,11 +46,11 @@
 
 # <a name="External_Login_Flow_Guide">External Login Flow Guide
 
-  This is a detailed login flow for external accounts (the required credentials depend on the [External Credential Type](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\Constants\External_Credential_Type.htm) used with the [EpicGames_Auth_Login](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_Login.htm) API)
+  This is a detailed login flow for external accounts (the required credentials depend on the [External Credential Type](Auth_Constants#External_Credential_Type) used with the [EpicGames_Auth_Login](#EpicGames_Auth_Login) API)
 
-1. Game [EpicGames_Auth_Login](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_Login.htm) calls with the `EOS_LCT_ExternalAuth` credential type.
-2. [EpicGames_Auth_Login](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_Login.htm) callback returns a status `EpicGames_InvalidUser` with a non-undefined EOS_ContinuanceToken in the EOS_Auth_LoginCallbackInfo data.
-3. Game calls [EpicGames_Auth_LinkAccount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_LinkAccount.htm) with the EOS_ContinuanceToken to initiate the login flow for linking the platform account with the user&#39;s Epic account.
+1. Game [EpicGames_Auth_Login](#EpicGames_Auth_Login) calls with the `EOS_LCT_ExternalAuth` credential type.
+2. [EpicGames_Auth_Login](#EpicGames_Auth_Login) callback returns a status `EpicGames_InvalidUser` with a non-undefined EOS_ContinuanceToken in the EOS_Auth_LoginCallbackInfo data.
+3. Game calls [EpicGames_Auth_LinkAccount](#EpicGames_Auth_LinkAccount) with the EOS_ContinuanceToken to initiate the login flow for linking the platform account with the user&#39;s Epic account.
 4. EOS SDK automatically opens the local default web browser and takes the user to the Epic account portal web page.
       <ol>
         <li>The user is able to login to their existing Epic account or create a new account if needed.</li>
@@ -59,7 +59,7 @@
 
 5. The user is able to login to their existing Epic account or create a new account if needed.
 6. In the meantime, EOS SDK will internally keep polling the backend for a completion status of the login flow.
-7. Once user completes the login, cancels it or if the login flow times out, [EpicGames_Auth_LinkAccount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_LinkAccount.htm) invokes the completion callback to the caller.
+7. Once user completes the login, cancels it or if the login flow times out, [EpicGames_Auth_LinkAccount](#EpicGames_Auth_LinkAccount) invokes the completion callback to the caller.
 8. If the user was logged in successfully, `EpicGames_Success` is returned in the callback event. Otherwise, an error result code is returned accordingly.
 
 
@@ -106,8 +106,8 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_Auth_AddNotifyLoginStatusChanged"`|
-|CurrentStatus|[EpicGames Login Status](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\Constants\Login_Status.htm)|The status at the time of the notification|
-|PrevStatus|[EpicGames Login Status](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\Constants\Login_Status.htm)|The status prior to the change|
+|CurrentStatus|[EpicGames Login Status](Auth_Constants#Login_Status)|The status at the time of the notification|
+|PrevStatus|[EpicGames Login Status](Auth_Constants#Login_Status)|The status prior to the change|
 
 <br>
 
@@ -143,7 +143,7 @@ if (async_load[? "type"] == "EpicGames_Auth_AddNotifyLoginStatusChanged")
 
 # <a name="EpicGames_Auth_CopyIdToken">EpicGames_Auth_CopyIdToken
 
-  Fetch an ID token for an Epic Account ID. ID tokens are used to securely verify user identities with online services. The most common use case is using an ID token to authenticate the local user by their selected account ID, which is the account ID that should be used to access any game-scoped data for the current application. An ID token for the selected account ID of a locally authenticated user will always be readily available. To retrieve it for the selected account ID, you can use [EpicGames_Auth_CopyIdToken](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_CopyIdToken.htm) directly after a successful user login.
+  Fetch an ID token for an Epic Account ID. ID tokens are used to securely verify user identities with online services. The most common use case is using an ID token to authenticate the local user by their selected account ID, which is the account ID that should be used to access any game-scoped data for the current application. An ID token for the selected account ID of a locally authenticated user will always be readily available. To retrieve it for the selected account ID, you can use [EpicGames_Auth_CopyIdToken](#EpicGames_Auth_CopyIdToken) directly after a successful user login.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -171,7 +171,7 @@ Struct
 
 |key|type|Description|
 |----|----|----|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |JsonWebToken|string|The ID token as a Json Web Token (JWT) string.|
 |AccountId|string|The Epic Account ID described by the ID token. Use EpicGames_EpicAccountId_FromString to populate this field when validating a received ID token.|
@@ -227,7 +227,7 @@ struct
 
 |key|type|Description|
 |----|----|----|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |JsonWebToken|string|The ID token as a Json Web Token (JWT) string|
 |AccountId|string|The Epic Account ID associated with this auth token|
@@ -236,10 +236,10 @@ struct
 |AuthType|real|Type of auth token (EpicGames_ATT_Client or EpicGames_ATT_User)|
 |ClientId|string|Client ID that requested this token|
 |ExpiresAt|string|Absolute time in UTC before the access token expires, in ISO 8601 format|
-|ExpiresIn|real|Time before the access token expires, in seconds, relative to the call to [EpicGames_Auth_CopyUserAuthToken](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_CopyUserAuthToken.htm)|
+|ExpiresIn|real|Time before the access token expires, in seconds, relative to the call to [EpicGames_Auth_CopyUserAuthToken](#EpicGames_Auth_CopyUserAuthToken)|
 |RefreshToken|string|Refresh token.|
 |RefreshExpiresAt|string|Absolute time in UTC before the refresh token expires, in ISO 8601 format|
-|RefreshExpiresIn|real|Time before the access token expires, in seconds, relative to the call to [EpicGames_Auth_CopyUserAuthToken](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_CopyUserAuthToken.htm)|
+|RefreshExpiresIn|real|Time before the access token expires, in seconds, relative to the call to [EpicGames_Auth_CopyUserAuthToken](#EpicGames_Auth_CopyUserAuthToken)|
 
 <br>
 
@@ -451,7 +451,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_Auth_LinkAccount"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |AccountID|string|The epic account ID used upon calling the function that generated this callback.|
 |identifier|real|The asynchronous listener ID.|
@@ -510,11 +510,11 @@ EpicGames_Auth_Login(type, scope_flags, id, token, external_type)
 
 |Argument|Type|Description|
 |----|----|----|
-|type|[ELogin Credential Type](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\Constants\ELogin_Credential_Type.htm)|Type of login. Needed to identify the auth method to use|
+|type|[ELogin Credential Type](Auth_Constants#ELogin_Credential_Type)|Type of login. Needed to identify the auth method to use|
 |scope_flags|[EAuth Scope Flags](Auth_Constants#EAuth_Scope_Flags)|Auth scope flags are permissions to request from the user while they are logging in. This is a bitwise-or union (|, pipe symbol) of [EAuth Scope Flags](Auth_Constants#EAuth_Scope_Flags).|
-|id|string|ID of the user logging in, based on [ELogin Credential Type](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\Constants\ELogin_Credential_Type.htm)|
+|id|string|ID of the user logging in, based on [ELogin Credential Type](Auth_Constants#ELogin_Credential_Type)|
 |token|string|Credentials or token related to the user logging in|
-|external_type|[External Credential Type](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\Constants\External_Credential_Type.htm)|Type of external login. Needed to identify the external auth method to use. Used when login type is set to `EpicGames_LCT_ExternalAuth`, ignored otherwise (see [External Login Flow Guide](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\Guides\External_Login_Flow_Guide.htm) for more details)|
+|external_type|[External Credential Type](Auth_Constants#External_Credential_Type)|Type of external login. Needed to identify the external auth method to use. Used when login type is set to `EpicGames_LCT_ExternalAuth`, ignored otherwise (see [External Login Flow Guide](#External_Login_Flow_Guide) for more details)|
 
 <br>
 
@@ -535,7 +535,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_Auth_Login"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID|
 |AccountID|string|The Epic Account ID of the local user who has logged in|
@@ -619,7 +619,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_Auth_Logout"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID|
 
@@ -676,7 +676,7 @@ EpicGames_Auth_QueryIdToken(accountID, accountID_target)
 |Argument|Type|Description|
 |----|----|----|
 |accountID|string|The Epic Account ID of the local authenticated user.|
-|accountID_target|string|The target Epic Account ID for which to query an ID token. This account id may be the same as the input LocalUserId or another merged account id associated with the local user's Epic account. An ID token for the selected account id of a locally authenticated user will always be readily available. To retrieve it for the selected account ID, you can use [EpicGames_Auth_CopyIdToken](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_CopyIdToken.htm) directly after a successful user login.|
+|accountID_target|string|The target Epic Account ID for which to query an ID token. This account id may be the same as the input LocalUserId or another merged account id associated with the local user's Epic account. An ID token for the selected account id of a locally authenticated user will always be readily available. To retrieve it for the selected account ID, you can use [EpicGames_Auth_CopyIdToken](#EpicGames_Auth_CopyIdToken) directly after a successful user login.|
 
 <br>
 
@@ -697,7 +697,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_Auth_QueryIdToken"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 
@@ -774,7 +774,7 @@ var handle = EpicGames_Auth_AddNotifyLoginStatusChanged()
 //...
 EpicGames_Auth_RemoveNotifyLoginStatusChanged(handle)
 ```
-  The code sample above enables the login status notifications ([EpicGames_Auth_AddNotifyLoginStatusChanged](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\EOS_Auth_AddNotifyLoginStatusChanged.htm)) and later disables them by refering to the previous generated handle.
+  The code sample above enables the login status notifications ([EpicGames_Auth_AddNotifyLoginStatusChanged](#EpicGames_Auth_AddNotifyLoginStatusChanged)) and later disables them by refering to the previous generated handle.
 
 
 <br><br>

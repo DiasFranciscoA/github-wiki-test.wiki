@@ -11,14 +11,14 @@
 
   These functions are provided for handling friend lists:
 
-* [EpicGames_Friends_AcceptInvite](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\EOS_Friends_AcceptInvite.htm)
-* [EpicGames_Friends_AddNotifyFriendsUpdate](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\EOS_Friends_AddNotifyFriendsUpdate.htm)
-* [EpicGames_Friends_GetFriendAtIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\EOS_Friends_GetFriendAtIndex.htm)
-* [EpicGames_Friends_GetFriendsCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\EOS_Friends_GetFriendsCount.htm)
-* [EpicGames_Friends_GetStatus](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\EOS_Friends_GetStatus.htm)
-* [EpicGames_Friends_QueryFriends](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\EOS_Friends_QueryFriends.htm)
-* [EpicGames_Friends_RejectInvite](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\EOS_Friends_RejectInvite.htm)
-* [EpicGames_Friends_RemoveNotifyFriendsUpdate](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\EOS_Friends_RemoveNotifyFriendsUpdate.htm)
+* [EpicGames_Friends_AcceptInvite](#EpicGames_Friends_AcceptInvite)
+* [EpicGames_Friends_AddNotifyFriendsUpdate](#EpicGames_Friends_AddNotifyFriendsUpdate)
+* [EpicGames_Friends_GetFriendAtIndex](#EpicGames_Friends_GetFriendAtIndex)
+* [EpicGames_Friends_GetFriendsCount](#EpicGames_Friends_GetFriendsCount)
+* [EpicGames_Friends_GetStatus](#EpicGames_Friends_GetStatus)
+* [EpicGames_Friends_QueryFriends](#EpicGames_Friends_QueryFriends)
+* [EpicGames_Friends_RejectInvite](#EpicGames_Friends_RejectInvite)
+* [EpicGames_Friends_RemoveNotifyFriendsUpdate](#EpicGames_Friends_RemoveNotifyFriendsUpdate)
 * [EpicGames_Friends_SendInvite](#EpicGames_Friends_SendInvite)
 
 ## Constants
@@ -76,7 +76,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_Friends_AcceptInvite"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 
@@ -193,7 +193,7 @@ if(async_load[? "identifier"] = identifier)
 
 > **:information_source: NOTE**
 >
-> Requires a previous call to [EpicGames_Friends_QueryFriends](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\EOS_Friends_QueryFriends.htm) to store values in cache.
+> Requires a previous call to [EpicGames_Friends_QueryFriends](#EpicGames_Friends_QueryFriends) to store values in cache.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -210,7 +210,7 @@ EpicGames_Friends_GetFriendAtIndex(accountID, index)
 |Argument|Type|Description|
 |----|----|----|
 |accountID|string|The user account identifier to get the friend data from.|
-|index|real|Index into the friend list. This value must be between 0 and [EpicGames_Friends_GetFriendsCount()](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\EOS_Friends_GetFriendsCount.htm) - 1 inclusively.|
+|index|real|Index into the friend list. This value must be between 0 and [EpicGames_Friends_GetFriendsCount()](#EpicGames_Friends_GetFriendsCount) - 1 inclusively.|
 
 <br>
 
@@ -247,7 +247,7 @@ for(var i = 0 ; i < count; i++)
 
 > **:information_source: NOTE**
 >
-> Requires a previous call to [EpicGames_Friends_QueryFriends](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\EOS_Friends_QueryFriends.htm) to store values in cache.
+> Requires a previous call to [EpicGames_Friends_QueryFriends](#EpicGames_Friends_QueryFriends) to store values in cache.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -284,7 +284,7 @@ for(var i = 0 ; i < account ; i++)
     var friend_account = EpicGames_Friends_GetFriendAtIndex(accountID,i)
 }
 ```
-  The above code will show an example of how the function should be used. After a successcull call to [EpicGames_Friends_QueryFriends](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\EOS_Friends_QueryFriends.htm), the function [EpicGames_Friends_GetFriendsCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\EOS_Friends_GetFriendsCount.htm) will return the number of entries in the query array which can then be accessed using the [EpicGames_Friends_GetFriendAtIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\EOS_Friends_GetFriendAtIndex.htm) function.
+  The above code will show an example of how the function should be used. After a successcull call to [EpicGames_Friends_QueryFriends](#EpicGames_Friends_QueryFriends), the function [EpicGames_Friends_GetFriendsCount](#EpicGames_Friends_GetFriendsCount) will return the number of entries in the query array which can then be accessed using the [EpicGames_Friends_GetFriendAtIndex](#EpicGames_Friends_GetFriendAtIndex) function.
 
 
 <br><br>
@@ -350,10 +350,10 @@ else
 # <a name="EpicGames_Friends_QueryFriends">EpicGames_Friends_QueryFriends
 
   Starts an asynchronous task that reads the user&#39;s friends list from the backend service, caching it for future use.
-  Once the callback has been fired with a successful [EpicGames Result](EpicGames_Result#Heading), it is possible to call one of the following functions:
+  Once the callback has been fired with a successful [EpicGames Result](#Heading), it is possible to call one of the following functions:
 
-* [EpicGames_Friends_GetFriendAtIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\EOS_Friends_GetFriendAtIndex.htm)
-* [EpicGames_Friends_GetFriendsCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\EOS_Friends_GetFriendsCount.htm)
+* [EpicGames_Friends_GetFriendAtIndex](#EpicGames_Friends_GetFriendAtIndex)
+* [EpicGames_Friends_GetFriendsCount](#EpicGames_Friends_GetFriendsCount)
 
   This is an asynchronous function that will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when the task is finished.
 
@@ -392,7 +392,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_Friends_QueryFriends"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 
@@ -470,7 +470,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_Friends_RejectInvite"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 
@@ -525,7 +525,7 @@ EpicGames_Friends_RemoveNotifyFriendsUpdate(id)
 
 |Argument|Type|Description|
 |----|----|----|
-|id|real|The handle representing the registered callback (return by [EpicGames_Friends_AddNotifyFriendsUpdate](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\EOS_Friends_AddNotifyFriendsUpdate.htm))|
+|id|real|The handle representing the registered callback (return by [EpicGames_Friends_AddNotifyFriendsUpdate](#EpicGames_Friends_AddNotifyFriendsUpdate))|
 
 <br>
 
@@ -546,7 +546,7 @@ handle = EpicGames_Friends_AddNotifyFriendsUpdate()
 //...
 EpicGames_Friends_RemoveNotifyFriendsUpdate(handle)
 ```
-  The code sample above enables the friend update notifications ([EpicGames_Friends_AddNotifyFriendsUpdate](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\EOS_Friends_AddNotifyFriendsUpdate.htm)) and later disables them by refering to the previous generated handle.
+  The code sample above enables the friend update notifications ([EpicGames_Friends_AddNotifyFriendsUpdate](#EpicGames_Friends_AddNotifyFriendsUpdate)) and later disables them by refering to the previous generated handle.
 
 
 <br><br>
@@ -597,7 +597,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_Friends_SendInvite"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 

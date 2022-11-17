@@ -4,16 +4,16 @@
 
 # <a name="Stats">Stats
 
-  The [Stats Interface](https://dev.epicgames.com/docs/game-services/eos-stats-interface) provides the ability for developers to manage users&#39;  **stats**  for an application, which can include any statistical data that a developer wishes to track, such as the number of items collected, the player&#39;s fastest completion time for a level, the total number of victories or losses, or the number of times that a user has performed a certain action. You can use stats to determine when to unlock [Achievements](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\Achievements.htm) and how to use rank users in [Leaderboards](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\Leaderboards.htm).
+  The [Stats Interface](https://dev.epicgames.com/docs/game-services/eos-stats-interface) provides the ability for developers to manage users&#39;  **stats**  for an application, which can include any statistical data that a developer wishes to track, such as the number of items collected, the player&#39;s fastest completion time for a level, the total number of victories or losses, or the number of times that a user has performed a certain action. You can use stats to determine when to unlock [Achievements](Achievements#Achievements) and how to use rank users in [Leaderboards](Leaderboards#Leaderboards).
 
 ## Functions
 
   These functions are provided for handling stats:
 
-* [EpicGames_Stats_CopyStatByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Stats\EOS_Stats_CopyStatByIndex.htm)
-* [EpicGames_Stats_CopyStatByName](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Stats\EOS_Stats_CopyStatByName.htm)
-* [EpicGames_Stats_GetStatsCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Stats\EOS_Stats_GetStatsCount.htm)
-* [EpicGames_Stats_IngestStat](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Stats\EOS_Stats_IngestStat.htm)
+* [EpicGames_Stats_CopyStatByIndex](#EpicGames_Stats_CopyStatByIndex)
+* [EpicGames_Stats_CopyStatByName](#EpicGames_Stats_CopyStatByName)
+* [EpicGames_Stats_GetStatsCount](#EpicGames_Stats_GetStatsCount)
+* [EpicGames_Stats_IngestStat](#EpicGames_Stats_IngestStat)
 * [EpicGames_Stats_QueryStats](#EpicGames_Stats_QueryStats)
 
 ## Structures
@@ -181,7 +181,7 @@ for(var i = 0 ; i < count ; i ++)
     var Name = struct.Name
 }
 ```
-  The above code will show an example of how the function should be used. After a successcull call to [EpicGames_Stats_QueryStats](#EpicGames_Stats_QueryStats), the function [EpicGames_Stats_GetStatsCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Stats\EOS_Stats_GetStatsCount.htm) will return the number of entries in the query array which can then be accessed using the [EpicGames_Stats_CopyStatByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Stats\EOS_Stats_CopyStatByIndex.htm) function.
+  The above code will show an example of how the function should be used. After a successcull call to [EpicGames_Stats_QueryStats](#EpicGames_Stats_QueryStats), the function [EpicGames_Stats_GetStatsCount](#EpicGames_Stats_GetStatsCount) will return the number of entries in the query array which can then be accessed using the [EpicGames_Stats_CopyStatByIndex](#EpicGames_Stats_CopyStatByIndex) function.
 
 
 <br><br>
@@ -234,7 +234,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_Stats_IngestStat"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 
@@ -274,11 +274,11 @@ if(async_load[? "identifier"] = identifier)
 # <a name="EpicGames_Stats_QueryStats">EpicGames_Stats_QueryStats
 
   Query for a list of stats for a specific player.
-  Once the callback has been fired with a successful [EpicGames Result](EpicGames_Result#Heading), it is possible to call one of the following functions:
+  Once the callback has been fired with a successful [EpicGames Result](#Heading), it is possible to call one of the following functions:
 
-* [EpicGames_Stats_CopyStatByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Stats\EOS_Stats_CopyStatByIndex.htm)
-* [EpicGames_Stats_CopyStatByName](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Stats\EOS_Stats_CopyStatByName.htm)
-* [EpicGames_Stats_GetStatsCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Stats\EOS_Stats_GetStatsCount.htm)
+* [EpicGames_Stats_CopyStatByIndex](#EpicGames_Stats_CopyStatByIndex)
+* [EpicGames_Stats_CopyStatByName](#EpicGames_Stats_CopyStatByName)
+* [EpicGames_Stats_GetStatsCount](#EpicGames_Stats_GetStatsCount)
 
   This is an asynchronous function that will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when the task is finished.
 
@@ -320,7 +320,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_Stats_QueryStats"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 

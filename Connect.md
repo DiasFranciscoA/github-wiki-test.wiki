@@ -10,14 +10,14 @@
 
   These functions are provided for handling connectivity:
 
-* [EpicGames_Connect_AddNotifyAuthExpiration](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Connect\EOS_Connect_AddNotifyAuthExpiration.htm)
-* [EpicGames_Connect_AddNotifyLoginStatusChanged](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Connect\EOS_Connect_AddNotifyLoginStatusChanged.htm)
-* [EpicGames_Connect_CopyIdToken](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Connect\EOS_Connect_CopyIdToken.htm)
-* [EpicGames_Connect_CopyProductUserInfo](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Connect\EOS_Connect_CopyProductUserInfo.htm)
-* [EpicGames_Connect_CreateUser](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Connect\EOS_Connect_CreateUser.htm)
-* [EpicGames_Connect_GetLoginStatus](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Connect\EOS_Connect_GetLoginStatus.htm)
-* [EpicGames_Connect_Login](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Connect\EOS_Connect_Login.htm)
-* [EpicGames_Connect_RemoveNotifyAuthExpiration](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Connect\EOS_Connect_RemoveNotifyAuthExpiration.htm)
+* [EpicGames_Connect_AddNotifyAuthExpiration](#EpicGames_Connect_AddNotifyAuthExpiration)
+* [EpicGames_Connect_AddNotifyLoginStatusChanged](#EpicGames_Connect_AddNotifyLoginStatusChanged)
+* [EpicGames_Connect_CopyIdToken](#EpicGames_Connect_CopyIdToken)
+* [EpicGames_Connect_CopyProductUserInfo](#EpicGames_Connect_CopyProductUserInfo)
+* [EpicGames_Connect_CreateUser](#EpicGames_Connect_CreateUser)
+* [EpicGames_Connect_GetLoginStatus](#EpicGames_Connect_GetLoginStatus)
+* [EpicGames_Connect_Login](#EpicGames_Connect_Login)
+* [EpicGames_Connect_RemoveNotifyAuthExpiration](#EpicGames_Connect_RemoveNotifyAuthExpiration)
 * [EpicGames_Connect_RemoveNotifyLoginStatusChanged](#EpicGames_Connect_RemoveNotifyLoginStatusChanged)
 
 ## Structures
@@ -140,8 +140,8 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_Connect_AddNotifyLoginStatusChanged"`|
-|CurrentStatus|[EpicGames Login Status](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\Constants\Login_Status.htm)|The status at the time of the notification|
-|PrevStatus|[EpicGames Login Status](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\Constants\Login_Status.htm)|The status prior to the change|
+|CurrentStatus|[EpicGames Login Status](Auth_Constants#Login_Status)|The status at the time of the notification|
+|PrevStatus|[EpicGames Login Status](Auth_Constants#Login_Status)|The status prior to the change|
 
 <br>
 
@@ -206,7 +206,7 @@ struct
 
 |keys|type|Description|
 |----|----|----|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |JsonWebToken|string|The ID token as a Json Web Token (JWT) string.|
 |ProductUserId|string|The Product User ID described by the ID token.|
@@ -317,7 +317,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_Connect_CreateUser"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 |LocalUserId|string|If the operation succeeded, this is the Product User ID of the local user who was created. :eight_pointed_black_star: OPTIONAL|
@@ -422,7 +422,7 @@ EpicGames_Connect_Login(type, access_token, display_name)
 
 |Argument|Type|Description|
 |----|----|----|
-|type|[External Credential Type](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\Constants\External_Credential_Type.htm)|Type of external login; identifies the auth method to use.|
+|type|[External Credential Type](Auth_Constants#External_Credential_Type)|Type of external login; identifies the auth method to use.|
 |access_token|string|External token associated with the user logging in.|
 |display_name|string|The user's display name on the identity provider systems.|
 
@@ -445,7 +445,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_Connect_Login"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 |LocalUserId|string|If the operation succeeded, this is the Product User ID of the local user who logged in. :eight_pointed_black_star: OPTIONAL|
@@ -501,7 +501,7 @@ EpicGames_Connect_RemoveNotifyAuthExpiration(id)
 
 |Argument|Type|Description|
 |----|----|----|
-|id|real|The handle representing the registered callback (return by [EpicGames_Connect_AddNotifyAuthExpiration](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Connect\EOS_Connect_AddNotifyAuthExpiration.htm))|
+|id|real|The handle representing the registered callback (return by [EpicGames_Connect_AddNotifyAuthExpiration](#EpicGames_Connect_AddNotifyAuthExpiration))|
 
 <br>
 
@@ -522,7 +522,7 @@ AddNotifyAuthExpiration_id = EpicGames_Connect_AddNotifyAuthExpiration()
 //...
 EpicGames_Connect_RemoveNotifyAuthExpiration(AddNotifyAuthExpiration_id)
 ```
-  The code sample above enables the auth expiration notifications ([EpicGames_Connect_AddNotifyAuthExpiration](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Connect\EOS_Connect_AddNotifyAuthExpiration.htm)) and later disables them by refering to the previous generated handle.
+  The code sample above enables the auth expiration notifications ([EpicGames_Connect_AddNotifyAuthExpiration](#EpicGames_Connect_AddNotifyAuthExpiration)) and later disables them by refering to the previous generated handle.
 
 
 <br><br>
@@ -550,7 +550,7 @@ EpicGames_Connect_RemoveNotifyLoginStatusChanged(Id)
 
 |Argument|Type|Description|
 |----|----|----|
-|Id|real|The handle representing the registered callback (return by [EpicGames_Connect_AddNotifyLoginStatusChanged](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Connect\EOS_Connect_AddNotifyLoginStatusChanged.htm))|
+|Id|real|The handle representing the registered callback (return by [EpicGames_Connect_AddNotifyLoginStatusChanged](#EpicGames_Connect_AddNotifyLoginStatusChanged))|
 
 <br>
 
@@ -571,7 +571,7 @@ NotifyLoginStatusChanged_id = EpicGames_Connect_AddNotifyLoginStatusChanged()
 //...
 EpicGames_Connect_RemoveNotifyLoginStatusChanged(NotifyLoginStatusChanged_id)
 ```
-  The code sample above enables the login status changed notifications ([EpicGames_Connect_AddNotifyLoginStatusChanged](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Connect\EOS_Connect_AddNotifyLoginStatusChanged.htm)) and later disables them by refering to the previous generated handle.
+  The code sample above enables the login status changed notifications ([EpicGames_Connect_AddNotifyLoginStatusChanged](#EpicGames_Connect_AddNotifyLoginStatusChanged)) and later disables them by refering to the previous generated handle.
 
 
 <br><br>

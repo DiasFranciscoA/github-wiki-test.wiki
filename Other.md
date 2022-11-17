@@ -10,15 +10,15 @@
 
   Provided functions:
 
-* [EpicGames_GetVersion](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Others\new_topic.htm)
-* [EpicGames_Logging_SetLogLevel](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Others\New_Topic-copy.htm)
+* [EpicGames_GetVersion](#EpicGames_GetVersion)
+* [EpicGames_Logging_SetLogLevel](#EpicGames_Logging_SetLogLevel)
 * [EpicGames_Shutdown](#EpicGames_Shutdown)
 
 ## Constants
 
   These are the constants used by this API:
 
-* [EpicGames Logging Category](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Others\Constants\EpicGames_Logging_Category.htm)
+* [EpicGames Logging Category](Other_Constants#EpicGames_Logging_Category)
 * [EpicGames Logging Level](Other_Constants#EpicGames_Logging_Level)
 
 
@@ -60,7 +60,7 @@ string
 ```gml
 show_debug_message("EpicOnlineServices Version: " + EpicGames_GetVersion())
 ```
-  The above code will show an example of how the function should be used. The function [EpicGames_GetVersion](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Others\new_topic.htm) will return the current version of the SDK.
+  The above code will show an example of how the function should be used. The function [EpicGames_GetVersion](#EpicGames_GetVersion) will return the current version of the SDK.
 
 
 <br><br>
@@ -92,7 +92,7 @@ EpicGames_Logging_SetLogLevel(category, logLevel)
 
 |Argument|Type|Description|
 |----|----|----|
-|category|[EpicGames Logging Category](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Others\Constants\EpicGames_Logging_Category.htm)|The specific log category to configure. Use `EpicGames_LC_ALL_CATEGORIES` to configure all categories simultaneously to the same log level. Check the constants  [EpicGames Logging Category](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Others\Constants\EpicGames_Logging_Category.htm)|
+|category|[EpicGames Logging Category](Other_Constants#EpicGames_Logging_Category)|The specific log category to configure. Use `EpicGames_LC_ALL_CATEGORIES` to configure all categories simultaneously to the same log level. Check the constants  [EpicGames Logging Category](Other_Constants#EpicGames_Logging_Category)|
 |logLevel|[EpicGames Logging Level](Other_Constants#EpicGames_Logging_Level)|the log level to use for the log category. Check the constants [EpicGames Logging Level](Other_Constants#EpicGames_Logging_Level)|
 
 <br>
@@ -155,7 +155,7 @@ struct
 
 |key|type|Description|
 |----|----|----|
-|status|[EpicGames Result](EpicGames_Result#Heading)|EpicGames_EResult|
+|status|[EpicGames Result](#Heading)|EpicGames_EResult|
 |status_message|string|Text representation of the status code|
 
 <br>

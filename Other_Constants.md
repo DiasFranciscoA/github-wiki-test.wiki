@@ -6,7 +6,7 @@
 
   These constants represent the available logging categories, and are to be used with the function:
 
-* [EpicGames_Logging_SetLogLevel](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Others\New_Topic-copy.htm)
+* [EpicGames_Logging_SetLogLevel](Other#EpicGames_Logging_SetLogLevel)
 
 |EpicGames Logging Category Constant|Description|
 |----|----|
@@ -58,7 +58,7 @@
 
   These constants represent the available logging levels. When a log message is output, it has an associated log level. Messages will only be sent to the callback function if the message&#39;s associated log level is less than or equal to the configured log level for that category. Use these constants with:
 
-* [EpicGames_Logging_SetLogLevel](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Others\New_Topic-copy.htm)
+* [EpicGames_Logging_SetLogLevel](Other#EpicGames_Logging_SetLogLevel)
 
 |EpicGames Logging Level Constant|Description|
 |----|----|

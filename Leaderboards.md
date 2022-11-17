@@ -10,17 +10,17 @@
 
   These functions are provided for handling leaderboards:
 
-* [EpicGames_Leaderboards_CopyLeaderboardDefinitionByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_CopyLeaderboardDefinitionByIndex.htm)
-* [EpicGames_Leaderboards_CopyLeaderboardDefinitionByLeaderboardId](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_CopyLeaderboardDefinitionByLeaderboardId.htm)
-* [EpicGames_Leaderboards_CopyLeaderboardRecordByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_CopyLeaderboardRecordByIndex.htm)
-* [EpicGames_Leaderboards_CopyLeaderboardRecordByUserId](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_CopyLeaderboardRecordByUserId.htm)
-* [EpicGames_Leaderboards_CopyLeaderboardUserScoreByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_CopyLeaderboardUserScoreByIndex.htm)
-* [EpicGames_Leaderboards_CopyLeaderboardUserScoreByUserId](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_CopyLeaderboardUserScoreByUserId.htm)
-* [EpicGames_Leaderboards_GetLeaderboardDefinitionCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_GetLeaderboardDefinitionCount.htm)
-* [EpicGames_Leaderboards_GetLeaderboardRecordCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_GetLeaderboardRecordCount.htm)
-* [EpicGames_Leaderboards_GetLeaderboardUserScoreCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_GetLeaderboardUserScoreCount.htm)
-* [EpicGames_Leaderboards_QueryLeaderboardDefinitions](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_QueryLeaderboardDefinitions.htm)
-* [EpicGames_Leaderboards_QueryLeaderboardRanks](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_QueryLeaderboardRanks.htm)
+* [EpicGames_Leaderboards_CopyLeaderboardDefinitionByIndex](#EpicGames_Leaderboards_CopyLeaderboardDefinitionByIndex)
+* [EpicGames_Leaderboards_CopyLeaderboardDefinitionByLeaderboardId](#EpicGames_Leaderboards_CopyLeaderboardDefinitionByLeaderboardId)
+* [EpicGames_Leaderboards_CopyLeaderboardRecordByIndex](#EpicGames_Leaderboards_CopyLeaderboardRecordByIndex)
+* [EpicGames_Leaderboards_CopyLeaderboardRecordByUserId](#EpicGames_Leaderboards_CopyLeaderboardRecordByUserId)
+* [EpicGames_Leaderboards_CopyLeaderboardUserScoreByIndex](#EpicGames_Leaderboards_CopyLeaderboardUserScoreByIndex)
+* [EpicGames_Leaderboards_CopyLeaderboardUserScoreByUserId](#EpicGames_Leaderboards_CopyLeaderboardUserScoreByUserId)
+* [EpicGames_Leaderboards_GetLeaderboardDefinitionCount](#EpicGames_Leaderboards_GetLeaderboardDefinitionCount)
+* [EpicGames_Leaderboards_GetLeaderboardRecordCount](#EpicGames_Leaderboards_GetLeaderboardRecordCount)
+* [EpicGames_Leaderboards_GetLeaderboardUserScoreCount](#EpicGames_Leaderboards_GetLeaderboardUserScoreCount)
+* [EpicGames_Leaderboards_QueryLeaderboardDefinitions](#EpicGames_Leaderboards_QueryLeaderboardDefinitions)
+* [EpicGames_Leaderboards_QueryLeaderboardRanks](#EpicGames_Leaderboards_QueryLeaderboardRanks)
 * [EpicGames_Leaderboards_QueryLeaderboardUserScores](#EpicGames_Leaderboards_QueryLeaderboardUserScores)
 
 ## Structures
@@ -28,8 +28,8 @@
   These are the structures used by this API:
 
 * [LeaderboardDefinition](Leaderboards_Structures#LeaderboardDefinition)
-* [LeaderboardRecord](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\Structures\LeaderboardRecord.htm)
-* [LeaderboardUserScore](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\Structures\LeaderboardUserScore.htm)
+* [LeaderboardRecord](Leaderboards_Structures#LeaderboardRecord)
+* [LeaderboardUserScore](Leaderboards_Structures#LeaderboardUserScore)
 
 
 <br><br>
@@ -45,7 +45,7 @@
 
 > **:information_source: NOTE**
 >
-> Requires a previous call to [EpicGames_Leaderboards_QueryLeaderboardDefinitions](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_QueryLeaderboardDefinitions.htm) to store values in cache.
+> Requires a previous call to [EpicGames_Leaderboards_QueryLeaderboardDefinitions](#EpicGames_Leaderboards_QueryLeaderboardDefinitions) to store values in cache.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -99,7 +99,7 @@ for(var i = 0 ; i < count ; i++)
 
 > **:information_source: NOTE**
 >
-> Requires a previous call to [EpicGames_Leaderboards_QueryLeaderboardDefinitions](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_QueryLeaderboardDefinitions.htm) to store values in cache.
+> Requires a previous call to [EpicGames_Leaderboards_QueryLeaderboardDefinitions](#EpicGames_Leaderboards_QueryLeaderboardDefinitions) to store values in cache.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -152,7 +152,7 @@ if(struct.status == EpicGames_Success)
 
 > **:information_source: NOTE**
 >
-> Requires a previous call to [EpicGames_Leaderboards_QueryLeaderboardRanks](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_QueryLeaderboardRanks.htm) to store values in cache.
+> Requires a previous call to [EpicGames_Leaderboards_QueryLeaderboardRanks](#EpicGames_Leaderboards_QueryLeaderboardRanks) to store values in cache.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -206,7 +206,7 @@ for(var i = 0 ; i < count ; i++)
 
 > **:information_source: NOTE**
 >
-> Requires a previous call to [EpicGames_Leaderboards_QueryLeaderboardRanks](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_QueryLeaderboardRanks.htm) to store values in cache.
+> Requires a previous call to [EpicGames_Leaderboards_QueryLeaderboardRanks](#EpicGames_Leaderboards_QueryLeaderboardRanks) to store values in cache.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -368,7 +368,7 @@ if(struct.status == EpicGames_Success)
 
 > **:information_source: NOTE**
 >
-> Requires a previous call to [EpicGames_Leaderboards_QueryLeaderboardDefinitions](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_QueryLeaderboardDefinitions.htm) to store values in cache.
+> Requires a previous call to [EpicGames_Leaderboards_QueryLeaderboardDefinitions](#EpicGames_Leaderboards_QueryLeaderboardDefinitions) to store values in cache.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -402,7 +402,7 @@ for(var i = 0 ; i < count ; i++)
     var LeaderboardId = struct.LeaderboardId
 }
 ```
-  The above code will show an example of how the function should be used. After a successcull call to [EpicGames_Leaderboards_QueryLeaderboardDefinitions](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_QueryLeaderboardDefinitions.htm), the function [EpicGames_Leaderboards_GetLeaderboardDefinitionCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_GetLeaderboardDefinitionCount.htm) will return the number of entries in the query array which can then be accessed using the[EpicGames_Leaderboards_CopyLeaderboardDefinitionByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_CopyLeaderboardDefinitionByIndex.htm)  function.
+  The above code will show an example of how the function should be used. After a successcull call to [EpicGames_Leaderboards_QueryLeaderboardDefinitions](#EpicGames_Leaderboards_QueryLeaderboardDefinitions), the function [EpicGames_Leaderboards_GetLeaderboardDefinitionCount](#EpicGames_Leaderboards_GetLeaderboardDefinitionCount) will return the number of entries in the query array which can then be accessed using the[EpicGames_Leaderboards_CopyLeaderboardDefinitionByIndex](#EpicGames_Leaderboards_CopyLeaderboardDefinitionByIndex)  function.
 
 
 <br><br>
@@ -418,7 +418,7 @@ for(var i = 0 ; i < count ; i++)
 
 > **:information_source: NOTE**
 >
-> Requires a previous call to [EpicGames_Leaderboards_QueryLeaderboardRanks](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_QueryLeaderboardRanks.htm) to store values in cache.
+> Requires a previous call to [EpicGames_Leaderboards_QueryLeaderboardRanks](#EpicGames_Leaderboards_QueryLeaderboardRanks) to store values in cache.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -452,7 +452,7 @@ for(var i = 0 ; i < count ; i++)
     var Rank = struct.Rank
 }
 ```
-  The above code will show an example of how the function should be used. After a successcull call to [EpicGames_Leaderboards_QueryLeaderboardRanks](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_QueryLeaderboardRanks.htm), the function [EpicGames_Leaderboards_GetLeaderboardRecordCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_GetLeaderboardRecordCount.htm) will return the number of entries in the query array which can then be accessed using the [EpicGames_Leaderboards_CopyLeaderboardRecordByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_CopyLeaderboardRecordByIndex.htm) function.
+  The above code will show an example of how the function should be used. After a successcull call to [EpicGames_Leaderboards_QueryLeaderboardRanks](#EpicGames_Leaderboards_QueryLeaderboardRanks), the function [EpicGames_Leaderboards_GetLeaderboardRecordCount](#EpicGames_Leaderboards_GetLeaderboardRecordCount) will return the number of entries in the query array which can then be accessed using the [EpicGames_Leaderboards_CopyLeaderboardRecordByIndex](#EpicGames_Leaderboards_CopyLeaderboardRecordByIndex) function.
 
 
 <br><br>
@@ -502,7 +502,7 @@ for(var i = 0 ; i < count ; i++)
     var Score = struct.Score
 }
 ```
-  The above code will show an example of how the function should be used. After a successcull call to [EpicGames_Leaderboards_QueryLeaderboardUserScores](#EpicGames_Leaderboards_QueryLeaderboardUserScores), the function [EpicGames_Leaderboards_GetLeaderboardUserScoreCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_GetLeaderboardUserScoreCount.htm) will return the number of entries in the query array which can then be accessed using the [EpicGames_Leaderboards_CopyLeaderboardUserScoreByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_CopyLeaderboardUserScoreByIndex.htm) function.
+  The above code will show an example of how the function should be used. After a successcull call to [EpicGames_Leaderboards_QueryLeaderboardUserScores](#EpicGames_Leaderboards_QueryLeaderboardUserScores), the function [EpicGames_Leaderboards_GetLeaderboardUserScoreCount](#EpicGames_Leaderboards_GetLeaderboardUserScoreCount) will return the number of entries in the query array which can then be accessed using the [EpicGames_Leaderboards_CopyLeaderboardUserScoreByIndex](#EpicGames_Leaderboards_CopyLeaderboardUserScoreByIndex) function.
 
 
 <br><br>
@@ -515,11 +515,11 @@ for(var i = 0 ; i < count ; i++)
 # <a name="EpicGames_Leaderboards_QueryLeaderboardDefinitions">EpicGames_Leaderboards_QueryLeaderboardDefinitions
 
   Query for a list of existing leaderboards definitions including their attributes.
-  Once the callback has been fired with a successful [EpicGames Result](EpicGames_Result#Heading), it is possible to call one of the following functions:
+  Once the callback has been fired with a successful [EpicGames Result](#Heading), it is possible to call one of the following functions:
 
-* [EpicGames_Leaderboards_CopyLeaderboardDefinitionByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_CopyLeaderboardDefinitionByIndex.htm)
-* [EpicGames_Leaderboards_CopyLeaderboardDefinitionByLeaderboardId](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_CopyLeaderboardDefinitionByLeaderboardId.htm)
-* [EpicGames_Leaderboards_GetLeaderboardDefinitionCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_GetLeaderboardDefinitionCount.htm)
+* [EpicGames_Leaderboards_CopyLeaderboardDefinitionByIndex](#EpicGames_Leaderboards_CopyLeaderboardDefinitionByIndex)
+* [EpicGames_Leaderboards_CopyLeaderboardDefinitionByLeaderboardId](#EpicGames_Leaderboards_CopyLeaderboardDefinitionByLeaderboardId)
+* [EpicGames_Leaderboards_GetLeaderboardDefinitionCount](#EpicGames_Leaderboards_GetLeaderboardDefinitionCount)
 
   This is an asynchronous function that will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when the task is finished.
 
@@ -560,7 +560,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|`"EpicGames_Leaderboards_QueryLeaderboardDefinitions"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID|
 
@@ -600,11 +600,11 @@ if(async_load[? "identifier"] = identifier)
 # <a name="EpicGames_Leaderboards_QueryLeaderboardRanks">EpicGames_Leaderboards_QueryLeaderboardRanks
 
   Retrieves top leaderboard records by rank in the leaderboard matching the given leaderboard ID. 
-  Once the callback has been fired with a successful [EpicGames Result](EpicGames_Result#Heading), it is possible to call one of the following functions:
+  Once the callback has been fired with a successful [EpicGames Result](#Heading), it is possible to call one of the following functions:
 
-* [EpicGames_Leaderboards_CopyLeaderboardRecordByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_CopyLeaderboardRecordByIndex.htm)
-* [EpicGames_Leaderboards_CopyLeaderboardRecordByUserId](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_CopyLeaderboardRecordByUserId.htm)
-* [EpicGames_Leaderboards_GetLeaderboardRecordCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_GetLeaderboardRecordCount.htm)
+* [EpicGames_Leaderboards_CopyLeaderboardRecordByIndex](#EpicGames_Leaderboards_CopyLeaderboardRecordByIndex)
+* [EpicGames_Leaderboards_CopyLeaderboardRecordByUserId](#EpicGames_Leaderboards_CopyLeaderboardRecordByUserId)
+* [EpicGames_Leaderboards_GetLeaderboardRecordCount](#EpicGames_Leaderboards_GetLeaderboardRecordCount)
 
   This is an asynchronous function that will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when the task is finished.
 
@@ -644,7 +644,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|`"EpicGames_Leaderboards_QueryLeaderboardRanks"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID|
 
@@ -684,11 +684,11 @@ if (async_load[? "identifier"] = identifier)
 # <a name="EpicGames_Leaderboards_QueryLeaderboardUserScores">EpicGames_Leaderboards_QueryLeaderboardUserScores
 
   Query for a list of scores for a given list of users.
-  Once the callback has been fired with a successful [EpicGames Result](EpicGames_Result#Heading), it is possible to call one of the following functions:
+  Once the callback has been fired with a successful [EpicGames Result](#Heading), it is possible to call one of the following functions:
 
-* [EpicGames_Leaderboards_CopyLeaderboardUserScoreByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_CopyLeaderboardUserScoreByIndex.htm)
-* [EpicGames_Leaderboards_CopyLeaderboardUserScoreByUserId](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_CopyLeaderboardUserScoreByUserId.htm)
-* [EpicGames_Leaderboards_GetLeaderboardUserScoreCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\EOS_Leaderboards_GetLeaderboardUserScoreCount.htm)
+* [EpicGames_Leaderboards_CopyLeaderboardUserScoreByIndex](#EpicGames_Leaderboards_CopyLeaderboardUserScoreByIndex)
+* [EpicGames_Leaderboards_CopyLeaderboardUserScoreByUserId](#EpicGames_Leaderboards_CopyLeaderboardUserScoreByUserId)
+* [EpicGames_Leaderboards_GetLeaderboardUserScoreCount](#EpicGames_Leaderboards_GetLeaderboardUserScoreCount)
 
   This is an asynchronous function that will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when the task is finished.
 
@@ -732,7 +732,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|`"EpicGames_Leaderboards_QueryLeaderboardUserScores"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID|
 

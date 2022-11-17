@@ -10,20 +10,20 @@
 
   These functions are provided for handling user info:
 
-* [EpicGames_UserInfo_CopyExternalUserInfoByAccountId](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UserInfo\EOS_UserInfo_CopyExternalUserInfoByAccountId.htm)
-* [EpicGames_UserInfo_CopyExternalUserInfoByAccountType](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UserInfo\EOS_UserInfo_CopyExternalUserInfoByAccountType.htm)
-* [EpicGames_UserInfo_CopyExternalUserInfoByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UserInfo\EOS_UserInfo_CopyExternalUserInfoByIndex.htm)
-* [EpicGames_UserInfo_CopyUserInfo](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UserInfo\EOS_UserInfo_CopyUserInfo.htm)
-* [EpicGames_UserInfo_GetExternalUserInfoCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UserInfo\EOS_UserInfo_GetExternalUserInfoCount.htm)
-* [EpicGames_UserInfo_QueryUserInfo](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UserInfo\EOS_UserInfo_QueryUserInfo.htm)
-* [EpicGames_UserInfo_QueryUserInfoByDisplayName](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UserInfo\EOS_UserInfo_QueryUserInfoByDisplayName.htm)
+* [EpicGames_UserInfo_CopyExternalUserInfoByAccountId](#EpicGames_UserInfo_CopyExternalUserInfoByAccountId)
+* [EpicGames_UserInfo_CopyExternalUserInfoByAccountType](#EpicGames_UserInfo_CopyExternalUserInfoByAccountType)
+* [EpicGames_UserInfo_CopyExternalUserInfoByIndex](#EpicGames_UserInfo_CopyExternalUserInfoByIndex)
+* [EpicGames_UserInfo_CopyUserInfo](#EpicGames_UserInfo_CopyUserInfo)
+* [EpicGames_UserInfo_GetExternalUserInfoCount](#EpicGames_UserInfo_GetExternalUserInfoCount)
+* [EpicGames_UserInfo_QueryUserInfo](#EpicGames_UserInfo_QueryUserInfo)
+* [EpicGames_UserInfo_QueryUserInfoByDisplayName](#EpicGames_UserInfo_QueryUserInfoByDisplayName)
 * [EpicGames_UserInfo_QueryUserInfoByExternalAccount](#EpicGames_UserInfo_QueryUserInfoByExternalAccount)
 
 ## Structures
 
   These are the structures used by this API:
 
-* [ExternalUserInfo](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UserInfo\Structures\ExternalUserInfo.htm)
+* [ExternalUserInfo](UserInfo_Structures#ExternalUserInfo)
 * [UserInfo](UserInfo_Structures#Heading)
 
 ## Constants
@@ -305,7 +305,7 @@ for(var i = 0 ; i < count ; i ++)
     DisplayName = struct.DisplayName
 }
 ```
-  The above code will show an example of how the function should be used. After a successcull call to [EpicGames_UserInfo_QueryUserInfoByExternalAccount](#EpicGames_UserInfo_QueryUserInfoByExternalAccount), the function [EpicGames_UserInfo_GetExternalUserInfoCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UserInfo\EOS_UserInfo_GetExternalUserInfoCount.htm) will return the number of entries in the query array which can then be accessed using the [EpicGames_UserInfo_CopyExternalUserInfoByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UserInfo\EOS_UserInfo_CopyExternalUserInfoByIndex.htm) function.
+  The above code will show an example of how the function should be used. After a successcull call to [EpicGames_UserInfo_QueryUserInfoByExternalAccount](#EpicGames_UserInfo_QueryUserInfoByExternalAccount), the function [EpicGames_UserInfo_GetExternalUserInfoCount](#EpicGames_UserInfo_GetExternalUserInfoCount) will return the number of entries in the query array which can then be accessed using the [EpicGames_UserInfo_CopyExternalUserInfoByIndex](#EpicGames_UserInfo_CopyExternalUserInfoByIndex) function.
 
 
 <br><br>
@@ -318,7 +318,7 @@ for(var i = 0 ; i < count ; i ++)
 # <a name="EpicGames_UserInfo_QueryUserInfo">EpicGames_UserInfo_QueryUserInfo
 
   This function is used to start an asynchronous query to retrieve information, such as display name, about another account.
-  Once the callback has been fired with a successful [EpicGames Result](EpicGames_Result#Heading), it is possible to call the function:
+  Once the callback has been fired with a successful [EpicGames Result](#Heading), it is possible to call the function:
 
 * [EpicGames_UserInfo_CopyUserInfo](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UserInfo\EpicGames_UserInfo_CopyUserInfo.htm) 
 
@@ -362,7 +362,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_UserInfo_QueryUserInfo"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 
@@ -402,7 +402,7 @@ if(async_load[? "identifier"] = identifier)
 # <a name="EpicGames_UserInfo_QueryUserInfoByDisplayName">EpicGames_UserInfo_QueryUserInfoByDisplayName
 
   This function is used to start an asynchronous query to retrieve user information by display name. This can be useful for getting the AccountId for a display name.
-  Once the callback has been fired with a successful [EpicGames Result](EpicGames_Result#Heading), it is possible to call the function:
+  Once the callback has been fired with a successful [EpicGames Result](#Heading), it is possible to call the function:
 
 * [EpicGames_UserInfo_CopyUserInfo](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UserInfo\EpicGames_UserInfo_CopyUserInfo.htm) 
 
@@ -445,7 +445,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_UserInfo_QueryUserInfoByDisplayName"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 
@@ -485,13 +485,13 @@ if(async_load[? "identifier"] = identifier)
 # <a name="EpicGames_UserInfo_QueryUserInfoByExternalAccount">EpicGames_UserInfo_QueryUserInfoByExternalAccount
 
   This function is used to start an asynchronous query to retrieve user information by external accounts. This can be useful for getting the AccountId for external accounts.
-  Once the callback has been fired with a successful [EpicGames Result](EpicGames_Result#Heading), it is possible to call one of the following functions:
+  Once the callback has been fired with a successful [EpicGames Result](#Heading), it is possible to call one of the following functions:
 
-* [EpicGames_UserInfo_CopyExternalUserInfoByAccountId](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UserInfo\EOS_UserInfo_CopyExternalUserInfoByAccountId.htm)
-* [EpicGames_UserInfo_CopyExternalUserInfoByAccountType](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UserInfo\EOS_UserInfo_CopyExternalUserInfoByAccountType.htm)
-* [EpicGames_UserInfo_CopyExternalUserInfoByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UserInfo\EOS_UserInfo_CopyExternalUserInfoByIndex.htm)
+* [EpicGames_UserInfo_CopyExternalUserInfoByAccountId](#EpicGames_UserInfo_CopyExternalUserInfoByAccountId)
+* [EpicGames_UserInfo_CopyExternalUserInfoByAccountType](#EpicGames_UserInfo_CopyExternalUserInfoByAccountType)
+* [EpicGames_UserInfo_CopyExternalUserInfoByIndex](#EpicGames_UserInfo_CopyExternalUserInfoByIndex)
 
-  to receive a [ExternalUserInfo](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UserInfo\Structures\ExternalUserInfo.htm) containing the available information.
+  to receive a [ExternalUserInfo](UserInfo_Structures#ExternalUserInfo) containing the available information.
   This is an asynchronous function that will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when the task is finished.
 
 > **:eight_pointed_black_star: EXTERNAL**
@@ -531,7 +531,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_UserInfo_QueryUserInfoByExternalAccount"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 

@@ -10,16 +10,16 @@
 
   These functions are provided for handling achievements:
 
-* [EpicGames_Achievements_AddNotifyAchievementsUnlockedV2](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_AddNotifyAchievementsUnlockedV2.htm)
-* [EpicGames_Achievements_CopyAchievementDefinitionV2ByAchievementId](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_CopyAchievementDefinitionV2ByAchievementId.htm)
-* [EpicGames_Achievements_CopyAchievementDefinitionV2ByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_CopyAchievementDefinitionV2ByIndex.htm)
-* [EpicGames_Achievements_CopyPlayerAchievementByAchievementId](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_CopyPlayerAchievementByAchievementId.htm)
-* [EpicGames_Achievements_CopyPlayerAchievementByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_CopyPlayerAchievementByIndex.htm)
-* [EpicGames_Achievements_GetAchievementDefinitionCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_GetAchievementDefinitionCount.htm)
-* [EpicGames_Achievements_GetPlayerAchievementCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_GetPlayerAchievementCount.htm)
-* [EpicGames_Achievements_QueryDefinitions](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_QueryDefinitions.htm)
-* [EpicGames_Achievements_QueryPlayerAchievements](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_QueryPlayerAchievements.htm)
-* [EpicGames_Achievements_RemoveNotifyAchievementsUnlocked](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_RemoveNotifyAchievementsUnlocked.htm)
+* [EpicGames_Achievements_AddNotifyAchievementsUnlockedV2](#EpicGames_Achievements_AddNotifyAchievementsUnlockedV2)
+* [EpicGames_Achievements_CopyAchievementDefinitionV2ByAchievementId](#EpicGames_Achievements_CopyAchievementDefinitionV2ByAchievementId)
+* [EpicGames_Achievements_CopyAchievementDefinitionV2ByIndex](#EpicGames_Achievements_CopyAchievementDefinitionV2ByIndex)
+* [EpicGames_Achievements_CopyPlayerAchievementByAchievementId](#EpicGames_Achievements_CopyPlayerAchievementByAchievementId)
+* [EpicGames_Achievements_CopyPlayerAchievementByIndex](#EpicGames_Achievements_CopyPlayerAchievementByIndex)
+* [EpicGames_Achievements_GetAchievementDefinitionCount](#EpicGames_Achievements_GetAchievementDefinitionCount)
+* [EpicGames_Achievements_GetPlayerAchievementCount](#EpicGames_Achievements_GetPlayerAchievementCount)
+* [EpicGames_Achievements_QueryDefinitions](#EpicGames_Achievements_QueryDefinitions)
+* [EpicGames_Achievements_QueryPlayerAchievements](#EpicGames_Achievements_QueryPlayerAchievements)
+* [EpicGames_Achievements_RemoveNotifyAchievementsUnlocked](#EpicGames_Achievements_RemoveNotifyAchievementsUnlocked)
 * [EpicGames_Achievements_UnlockAchievement](#EpicGames_Achievements_UnlockAchievement)
 
 ## Structures
@@ -27,7 +27,7 @@
   These are the structures used by this API:
 
 * [AchievementDefinition](Achievements_Structures#AchievementDefinition)
-* [PlayerAchievement](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\Structures\PlayerAchievement.htm)
+* [PlayerAchievement](Achievements_Structures#PlayerAchievement)
 
 
 <br><br>
@@ -74,7 +74,7 @@ Asynchronous Social Event
 |----|----|----|
 |type|string|`"EpicGames_Achievements_AddNotifyAchievementsUnlockedV2"`|
 |UnlockTime|int64|POSIX timestamp when the achievement was unlocked|
-|AchievementId|string|The Achievement ID for the achievement that was unlocked. Pass this to [EpicGames_Achievements_CopyPlayerAchievementByAchievementId](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_CopyPlayerAchievementByAchievementId.htm) to get the full achievement information|
+|AchievementId|string|The Achievement ID for the achievement that was unlocked. Pass this to [EpicGames_Achievements_CopyPlayerAchievementByAchievementId](#EpicGames_Achievements_CopyPlayerAchievementByAchievementId) to get the full achievement information|
 |UserId|string|The Product User ID for the user who received the unlocked achievements notification|
 
 <br>
@@ -116,7 +116,7 @@ if(async_load[? "identifier"] = identifier)
 
 > **:information_source: NOTE**
 >
-> Requires a previous call to [EpicGames_Achievements_QueryDefinitions](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_QueryDefinitions.htm) to store values in cache.
+> Requires a previous call to [EpicGames_Achievements_QueryDefinitions](#EpicGames_Achievements_QueryDefinitions) to store values in cache.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -169,7 +169,7 @@ if(struct.status == EpicGames_Success)
 
 > **:information_source: NOTE**
 >
-> Requires a previous call to [EpicGames_Achievements_QueryDefinitions](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_QueryDefinitions.htm) to store values in cache.
+> Requires a previous call to [EpicGames_Achievements_QueryDefinitions](#EpicGames_Achievements_QueryDefinitions) to store values in cache.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -225,7 +225,7 @@ for(var i = 0 ; i < EpicGames_Achievements_GetAchievementDefinitionCount() ; i +
 
 > **:information_source: NOTE**
 >
-> Requires a previous call to [EpicGames_Achievements_QueryPlayerAchievements](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_QueryPlayerAchievements.htm) to store values in cache.
+> Requires a previous call to [EpicGames_Achievements_QueryPlayerAchievements](#EpicGames_Achievements_QueryPlayerAchievements) to store values in cache.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -280,7 +280,7 @@ if(struct.status == EpicGames_Success)
 
 > **:information_source: NOTE**
 >
-> Requires a previous call to [EpicGames_Achievements_QueryPlayerAchievements](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_QueryPlayerAchievements.htm) to store values in cache.
+> Requires a previous call to [EpicGames_Achievements_QueryPlayerAchievements](#EpicGames_Achievements_QueryPlayerAchievements) to store values in cache.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -338,7 +338,7 @@ for(var i = 0 ; i < EpicGames_Achievements_GetPlayerAchievementCount(userID) ; i
 
 > **:information_source: NOTE**
 >
-> Requires a previous call to [EpicGames_Achievements_QueryDefinitions](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_QueryDefinitions.htm) to store values in cache.
+> Requires a previous call to [EpicGames_Achievements_QueryDefinitions](#EpicGames_Achievements_QueryDefinitions) to store values in cache.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -374,7 +374,7 @@ for(var i = 0 ; i < EpicGames_Achievements_GetAchievementDefinitionCount() ; i +
     }
 }
 ```
-  The above code will show an example of how the function should be used. After a successcull call to [EpicGames_Achievements_QueryDefinitions,](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_QueryDefinitions.htm) the function [EpicGames_Achievements_GetAchievementDefinitionCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_GetAchievementDefinitionCount.htm) will return the number of entries in the query array which can then be accessed using the [EpicGames_Achievements_CopyAchievementDefinitionV2ByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_CopyAchievementDefinitionV2ByIndex.htm) function.
+  The above code will show an example of how the function should be used. After a successcull call to [EpicGames_Achievements_QueryDefinitions,](#EpicGames_Achievements_QueryDefinitions) the function [EpicGames_Achievements_GetAchievementDefinitionCount](#EpicGames_Achievements_GetAchievementDefinitionCount) will return the number of entries in the query array which can then be accessed using the [EpicGames_Achievements_CopyAchievementDefinitionV2ByIndex](#EpicGames_Achievements_CopyAchievementDefinitionV2ByIndex) function.
 
 
 <br><br>
@@ -390,7 +390,7 @@ for(var i = 0 ; i < EpicGames_Achievements_GetAchievementDefinitionCount() ; i +
 
 > **:information_source: NOTE**
 >
-> Requires a previous call to [EpicGames_Achievements_QueryPlayerAchievements](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_QueryPlayerAchievements.htm) to store values in cache.
+> Requires a previous call to [EpicGames_Achievements_QueryPlayerAchievements](#EpicGames_Achievements_QueryPlayerAchievements) to store values in cache.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -430,7 +430,7 @@ for(var i = 0 ; i < EpicGames_Achievements_GetPlayerAchievementCount(userID) ; i
     }
 }
 ```
-  The above code will show an example of how the function should be used. After a successcull call to [EpicGames_Achievements_QueryPlayerAchievements](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_QueryPlayerAchievements.htm), the function [EpicGames_Achievements_GetPlayerAchievementCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_GetPlayerAchievementCount.htm) will return the number of entries in the query array which can then be accessed using the [EpicGames_Achievements_CopyPlayerAchievementByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_CopyPlayerAchievementByIndex.htm) function.
+  The above code will show an example of how the function should be used. After a successcull call to [EpicGames_Achievements_QueryPlayerAchievements](#EpicGames_Achievements_QueryPlayerAchievements), the function [EpicGames_Achievements_GetPlayerAchievementCount](#EpicGames_Achievements_GetPlayerAchievementCount) will return the number of entries in the query array which can then be accessed using the [EpicGames_Achievements_CopyPlayerAchievementByIndex](#EpicGames_Achievements_CopyPlayerAchievementByIndex) function.
 
 
 <br><br>
@@ -443,11 +443,11 @@ for(var i = 0 ; i < EpicGames_Achievements_GetPlayerAchievementCount(userID) ; i
 # <a name="EpicGames_Achievements_QueryDefinitions">EpicGames_Achievements_QueryDefinitions
 
   Query for a list of definitions for all existing achievements, including localized text, icon IDs and whether an achievement is hidden.
-  Once the callback has been fired with a successful [EpicGames Result](EpicGames_Result#Heading), it is possible to call one of the following functions:
+  Once the callback has been fired with a successful [EpicGames Result](#Heading), it is possible to call one of the following functions:
 
-* [EpicGames_Achievements_CopyAchievementDefinitionV2ByAchievementId](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_CopyAchievementDefinitionV2ByAchievementId.htm)
-* [EpicGames_Achievements_CopyAchievementDefinitionV2ByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_CopyAchievementDefinitionV2ByIndex.htm)
-* [EpicGames_Achievements_GetAchievementDefinitionCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_GetAchievementDefinitionCount.htm)
+* [EpicGames_Achievements_CopyAchievementDefinitionV2ByAchievementId](#EpicGames_Achievements_CopyAchievementDefinitionV2ByAchievementId)
+* [EpicGames_Achievements_CopyAchievementDefinitionV2ByIndex](#EpicGames_Achievements_CopyAchievementDefinitionV2ByIndex)
+* [EpicGames_Achievements_GetAchievementDefinitionCount](#EpicGames_Achievements_GetAchievementDefinitionCount)
 
   This is an asynchronous function that will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when the task is finished.
 
@@ -486,7 +486,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|`"EpicGames_Achievements_QueryDefinitions"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID|
 
@@ -526,11 +526,11 @@ if(async_load[? "identifier"] = identifier)
 # <a name="EpicGames_Achievements_QueryPlayerAchievements">EpicGames_Achievements_QueryPlayerAchievements
 
   Query for a list of achievements for a specific player, including progress towards completion for each achievement.
-  Once the callback has been fired with a successful [EpicGames Result](EpicGames_Result#Heading), it is possible to call one of the following functions:
+  Once the callback has been fired with a successful [EpicGames Result](#Heading), it is possible to call one of the following functions:
 
-* [EpicGames_Achievements_CopyPlayerAchievementByAchievementId](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_CopyPlayerAchievementByAchievementId.htm)
-* [EpicGames_Achievements_CopyPlayerAchievementByIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_CopyPlayerAchievementByIndex.htm)
-* [EpicGames_Achievements_GetPlayerAchievementCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_GetPlayerAchievementCount.htm)
+* [EpicGames_Achievements_CopyPlayerAchievementByAchievementId](#EpicGames_Achievements_CopyPlayerAchievementByAchievementId)
+* [EpicGames_Achievements_CopyPlayerAchievementByIndex](#EpicGames_Achievements_CopyPlayerAchievementByIndex)
+* [EpicGames_Achievements_GetPlayerAchievementCount](#EpicGames_Achievements_GetPlayerAchievementCount)
 
   This is an asynchronous function that will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when the task is finished.
 
@@ -570,7 +570,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|`"EpicGames_Achievements_QueryPlayerAchievements"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID|
 
@@ -627,7 +627,7 @@ EpicGames_Achievements_RemoveNotifyAchievementsUnlocked(id)
 
 |Argument|Type|Description|
 |----|----|----|
-|id|real|The notification registration handle (return by [EpicGames_Achievements_AddNotifyAchievementsUnlockedV2](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_AddNotifyAchievementsUnlockedV2.htm))|
+|id|real|The notification registration handle (return by [EpicGames_Achievements_AddNotifyAchievementsUnlockedV2](#EpicGames_Achievements_AddNotifyAchievementsUnlockedV2))|
 
 <br>
 
@@ -648,7 +648,7 @@ handle = EpicGames_Achievements_AddNotifyAchievementsUnlockedV2()
 //...
 EpicGames_Achievements_RemoveNotifyAchievementsUnlocked(handle)
 ```
-  The code sample above enables the achievement unlock notifications ([EpicGames_Achievements_AddNotifyAchievementsUnlockedV2](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\EOS_Achievements_AddNotifyAchievementsUnlockedV2.htm)) and later disables them by refering to the previous generated handle.
+  The code sample above enables the achievement unlock notifications ([EpicGames_Achievements_AddNotifyAchievementsUnlockedV2](#EpicGames_Achievements_AddNotifyAchievementsUnlockedV2)) and later disables them by refering to the previous generated handle.
 
 
 <br><br>
@@ -699,7 +699,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_Achievements_UnlockAchievement"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 

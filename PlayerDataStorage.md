@@ -10,16 +10,16 @@
 
   These functions are provided for handling player data storage:
 
-* [EpicGames_PlayerDataStorage_CopyFileMetadataAtIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_CopyFileMetadataAtIndex.htm)
-* [EpicGames_PlayerDataStorage_CopyFileMetadataByFilename](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_CopyFileMetadataByFilename.htm)
-* [EpicGames_PlayerDataStorage_DeleteCache](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_DeleteCache.htm)
-* [EpicGames_PlayerDataStorage_DeleteFile](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_DeleteFile.htm)
-* [EpicGames_PlayerDataStorage_DuplicateFile](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_DuplicateFile.htm)
-* [EpicGames_PlayerDataStorage_GetFileMetadataCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_GetFileMetadataCount.htm)
-* [EpicGames_PlayerDataStorage_QueryFile](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_QueryFile.htm)
-* [EpicGames_PlayerDataStorage_QueryFileList](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_QueryFileList.htm)
-* [EpicGames_PlayerDataStorage_ReadFile](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_ReadFile.htm)
-* [EpicGames_PlayerDataStorage_WriteFile](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_WriteFile.htm)
+* [EpicGames_PlayerDataStorage_CopyFileMetadataAtIndex](#EpicGames_PlayerDataStorage_CopyFileMetadataAtIndex)
+* [EpicGames_PlayerDataStorage_CopyFileMetadataByFilename](#EpicGames_PlayerDataStorage_CopyFileMetadataByFilename)
+* [EpicGames_PlayerDataStorage_DeleteCache](#EpicGames_PlayerDataStorage_DeleteCache)
+* [EpicGames_PlayerDataStorage_DeleteFile](#EpicGames_PlayerDataStorage_DeleteFile)
+* [EpicGames_PlayerDataStorage_DuplicateFile](#EpicGames_PlayerDataStorage_DuplicateFile)
+* [EpicGames_PlayerDataStorage_GetFileMetadataCount](#EpicGames_PlayerDataStorage_GetFileMetadataCount)
+* [EpicGames_PlayerDataStorage_QueryFile](#EpicGames_PlayerDataStorage_QueryFile)
+* [EpicGames_PlayerDataStorage_QueryFileList](#EpicGames_PlayerDataStorage_QueryFileList)
+* [EpicGames_PlayerDataStorage_ReadFile](#EpicGames_PlayerDataStorage_ReadFile)
+* [EpicGames_PlayerDataStorage_WriteFile](#EpicGames_PlayerDataStorage_WriteFile)
 * [EpicGames_PlayerDataStorageFileTransferRequest_CancelRequest](#EpicGames_PlayerDataStorageFileTransferRequest_CancelRequest)
 
 ## Structures
@@ -38,11 +38,11 @@
 
 # <a name="EpicGames_PlayerDataStorage_CopyFileMetadataAtIndex">EpicGames_PlayerDataStorage_CopyFileMetadataAtIndex
 
-  Get the cached copy of a file&#39;s metadata by index. The metadata will be for the last retrieved or successfully saved version, and will not include any local changes that have not been committed by calling [EpicGames_PlayerDataStorage_WriteFile](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_WriteFile.htm).
+  Get the cached copy of a file&#39;s metadata by index. The metadata will be for the last retrieved or successfully saved version, and will not include any local changes that have not been committed by calling [EpicGames_PlayerDataStorage_WriteFile](#EpicGames_PlayerDataStorage_WriteFile).
 
 > **:information_source: NOTE**
 >
-> Requires a previous call to [EpicGames_PlayerDataStorage_QueryFileList](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_QueryFileList.htm) to store values in cache.
+> Requires a previous call to [EpicGames_PlayerDataStorage_QueryFileList](#EpicGames_PlayerDataStorage_QueryFileList) to store values in cache.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -97,7 +97,7 @@ for(var i = 0 ; i < count ; i ++)
 
 > **:information_source: NOTE**
 >
-> Requires a previous call to [EpicGames_PlayerDataStorage_QueryFileList](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_QueryFileList.htm) to store values in cache.
+> Requires a previous call to [EpicGames_PlayerDataStorage_QueryFileList](#EpicGames_PlayerDataStorage_QueryFileList) to store values in cache.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -185,7 +185,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|`"EpicGames_PlayerDataStorage_DeleteCache"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 
@@ -263,7 +263,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|`"EpicGames_PlayerDataStorage_DeleteFile"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 
@@ -302,7 +302,7 @@ if (async_load[? "identifier"] = identifier)
 
 # <a name="EpicGames_PlayerDataStorage_DuplicateFile">EpicGames_PlayerDataStorage_DuplicateFile
 
-  Copies the data of an existing file to a new filename. This action happens entirely on the server and will not upload the contents of the source destination file from the host. This function paired with a subsequent [EpicGames_PlayerDataStorage_DeleteFile](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_DeleteFile.htm) can be used to rename a file. If successful, the destination file&#39;s metadata will be updated in our local cache.
+  Copies the data of an existing file to a new filename. This action happens entirely on the server and will not upload the contents of the source destination file from the host. This function paired with a subsequent [EpicGames_PlayerDataStorage_DeleteFile](#EpicGames_PlayerDataStorage_DeleteFile) can be used to rename a file. If successful, the destination file&#39;s metadata will be updated in our local cache.
   This is an asynchronous function that will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when the task is finished.
 
 > **:eight_pointed_black_star: EXTERNAL**
@@ -342,7 +342,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|`"EpicGames_PlayerDataStorage_DuplicateFile"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 
@@ -385,7 +385,7 @@ if (async_load[? "identifier"] = identifier)
 
 > **:information_source: NOTE**
 >
-> Requires a previous call to [EpicGames_PlayerDataStorage_QueryFileList](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_QueryFileList.htm) to store values in cache.
+> Requires a previous call to [EpicGames_PlayerDataStorage_QueryFileList](#EpicGames_PlayerDataStorage_QueryFileList) to store values in cache.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -423,7 +423,7 @@ for (var i = 0 ; i < count ; i ++)
     Filename = struct.Filename;
 }
 ```
-  The above code will show an example of how the function should be used. After a successcull call to [EpicGames_PlayerDataStorage_QueryFileList](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_QueryFileList.htm), the function [EpicGames_PlayerDataStorage_GetFileMetadataCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_GetFileMetadataCount.htm) will return the number of entries in the query array which can then be accessed using the [EpicGames_PlayerDataStorage_CopyFileMetadataAtIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_CopyFileMetadataAtIndex.htm) function.
+  The above code will show an example of how the function should be used. After a successcull call to [EpicGames_PlayerDataStorage_QueryFileList](#EpicGames_PlayerDataStorage_QueryFileList), the function [EpicGames_PlayerDataStorage_GetFileMetadataCount](#EpicGames_PlayerDataStorage_GetFileMetadataCount) will return the number of entries in the query array which can then be accessed using the [EpicGames_PlayerDataStorage_CopyFileMetadataAtIndex](#EpicGames_PlayerDataStorage_CopyFileMetadataAtIndex) function.
 
 
 <br><br>
@@ -478,7 +478,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|`"EpicGames_PlayerDataStorage_QueryFile"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 
@@ -518,11 +518,11 @@ if (async_load[? "identifier"] = identifier)
 # <a name="EpicGames_PlayerDataStorage_QueryFileList">EpicGames_PlayerDataStorage_QueryFileList
 
   Query the file metadata, such as file names, size, and a MD5 hash of the data, for all files owned by this user for this application. This is not required before a file may be opened, saved, copied, or deleted.
-  Once the callback has been fired with a successful [EpicGames Result](EpicGames_Result#Heading), it is possible to call one of the following functions:
+  Once the callback has been fired with a successful [EpicGames Result](#Heading), it is possible to call one of the following functions:
 
-* [EpicGames_PlayerDataStorage_CopyFileMetadataAtIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_CopyFileMetadataAtIndex.htm)
-* [EpicGames_PlayerDataStorage_CopyFileMetadataByFilename](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_CopyFileMetadataByFilename.htm)
-* [EpicGames_PlayerDataStorage_GetFileMetadataCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\EOS_PlayerDataStorage_GetFileMetadataCount.htm)
+* [EpicGames_PlayerDataStorage_CopyFileMetadataAtIndex](#EpicGames_PlayerDataStorage_CopyFileMetadataAtIndex)
+* [EpicGames_PlayerDataStorage_CopyFileMetadataByFilename](#EpicGames_PlayerDataStorage_CopyFileMetadataByFilename)
+* [EpicGames_PlayerDataStorage_GetFileMetadataCount](#EpicGames_PlayerDataStorage_GetFileMetadataCount)
 
   This is an asynchronous function that will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when the task is finished.
 
@@ -561,7 +561,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|`"EpicGames_PlayerDataStorage_QueryFileList"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 
@@ -640,7 +640,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|`"EpicGames_PlayerDataStorage_ReadFile"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 
@@ -719,7 +719,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|`"EpicGames_PlayerDataStorage_WriteFile"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 
@@ -796,7 +796,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|`"EpicGames_PlayerDataStorageFileTransferRequest_CancelRequest"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID|
 

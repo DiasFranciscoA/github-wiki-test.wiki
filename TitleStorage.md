@@ -4,19 +4,19 @@
 
 # <a name="Title_Storage">Title Storage
 
-  The [Title Storage Interface](https://dev.epicgames.com/docs/game-services/title-storage) enables developers using  **Epic Online Services**  (EOS) to retrieve encrypted data from cloud servers. Data that you store through this interface is accessible to any user on any device where they can log in. While similar to the [Player Data Storage](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\PlayerDataStorage.htm), this interface is specialized to handle game-specific data rather than user-specific data, and can provide different versions of files based on the user&#39;s platform, region, or other conditions.
+  The [Title Storage Interface](https://dev.epicgames.com/docs/game-services/title-storage) enables developers using  **Epic Online Services**  (EOS) to retrieve encrypted data from cloud servers. Data that you store through this interface is accessible to any user on any device where they can log in. While similar to the [Player Data Storage](PlayerDataStorage#Player_Data_Storage), this interface is specialized to handle game-specific data rather than user-specific data, and can provide different versions of files based on the user&#39;s platform, region, or other conditions.
 
 ## Functions
 
   These functions are provided for handling title storage:
 
-* [EpicGames_TitleStorage_CopyFileMetadataAtIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\TitleStorage\EOS_TitleStorage_CopyFileMetadataAtIndex.htm)
-* [EpicGames_TitleStorage_CopyFileMetadataByFilename](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\TitleStorage\EOS_TitleStorage_CopyFileMetadataByFilename.htm)
-* [EpicGames_TitleStorage_DeleteCache](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\TitleStorage\EOS_TitleStorage_DeleteCache.htm)
-* [EpicGames_TitleStorage_GetFileMetadataCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\TitleStorage\EOS_TitleStorage_GetFileMetadataCount.htm)
-* [EpicGames_TitleStorage_QueryFile](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\TitleStorage\EOS_TitleStorage_QueryFile.htm)
-* [EpicGames_TitleStorage_QueryFileList](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\TitleStorage\EOS_TitleStorage_QueryFileList.htm)
-* [EpicGames_TitleStorage_ReadFile](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\TitleStorage\EOS_TitleStorage_ReadFile.htm)
+* [EpicGames_TitleStorage_CopyFileMetadataAtIndex](#EpicGames_TitleStorage_CopyFileMetadataAtIndex)
+* [EpicGames_TitleStorage_CopyFileMetadataByFilename](#EpicGames_TitleStorage_CopyFileMetadataByFilename)
+* [EpicGames_TitleStorage_DeleteCache](#EpicGames_TitleStorage_DeleteCache)
+* [EpicGames_TitleStorage_GetFileMetadataCount](#EpicGames_TitleStorage_GetFileMetadataCount)
+* [EpicGames_TitleStorage_QueryFile](#EpicGames_TitleStorage_QueryFile)
+* [EpicGames_TitleStorage_QueryFileList](#EpicGames_TitleStorage_QueryFileList)
+* [EpicGames_TitleStorage_ReadFile](#EpicGames_TitleStorage_ReadFile)
 * [EpicGames_TitleStorageFileTransferRequest_CancelRequest](#EpicGames_TitleStorageFileTransferRequest_CancelRequest)
 
 ## Structures
@@ -39,7 +39,7 @@
 
 > **:information_source: NOTE**
 >
-> Requires a previous call to [EpicGames_TitleStorage_QueryFileList](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\TitleStorage\EOS_TitleStorage_QueryFileList.htm) to store values in cache.
+> Requires a previous call to [EpicGames_TitleStorage_QueryFileList](#EpicGames_TitleStorage_QueryFileList) to store values in cache.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -94,7 +94,7 @@ for(var i = 0 ; i < count ; i ++)
 
 > **:information_source: NOTE**
 >
-> Requires a previous call to [EpicGames_TitleStorage_QueryFileList](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\TitleStorage\EOS_TitleStorage_QueryFileList.htm) to store values in cache.
+> Requires a previous call to [EpicGames_TitleStorage_QueryFileList](#EpicGames_TitleStorage_QueryFileList) to store values in cache.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -182,7 +182,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_TitleStorage_DeleteCache"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 
@@ -225,7 +225,7 @@ if(async_load[? "identifier"] = identifier)
 
 > **:information_source: NOTE**
 >
-> Requires a previous call to [EpicGames_TitleStorage_QueryFileList](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\TitleStorage\EOS_TitleStorage_QueryFileList.htm) to store values in cache.
+> Requires a previous call to [EpicGames_TitleStorage_QueryFileList](#EpicGames_TitleStorage_QueryFileList) to store values in cache.
 
 > **:eight_pointed_black_star: EXTERNAL**
 >
@@ -263,7 +263,7 @@ for(var i = 0 ; i < count ; i ++)
     Filename = struct.Filename;
 }
 ```
-  The above code will show an example of how the function should be used. After a successcull call to[EpicGames_TitleStorage_QueryFileList](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\TitleStorage\EOS_TitleStorage_QueryFileList.htm), the function [EpicGames_TitleStorage_GetFileMetadataCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\TitleStorage\EOS_TitleStorage_GetFileMetadataCount.htm) will return the number of entries in the query array which can then be accessed using the [EpicGames_TitleStorage_CopyFileMetadataAtIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\TitleStorage\EOS_TitleStorage_CopyFileMetadataAtIndex.htm) function.
+  The above code will show an example of how the function should be used. After a successcull call to[EpicGames_TitleStorage_QueryFileList](#EpicGames_TitleStorage_QueryFileList), the function [EpicGames_TitleStorage_GetFileMetadataCount](#EpicGames_TitleStorage_GetFileMetadataCount) will return the number of entries in the query array which can then be accessed using the [EpicGames_TitleStorage_CopyFileMetadataAtIndex](#EpicGames_TitleStorage_CopyFileMetadataAtIndex) function.
 
 
 <br><br>
@@ -314,7 +314,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_TitleStorage_QueryFile"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 
@@ -354,11 +354,11 @@ if(async_load[? "identifier"] = identifier)
 # <a name="EpicGames_TitleStorage_QueryFileList">EpicGames_TitleStorage_QueryFileList
 
   Query the file metadata, such as file names, size, and a MD5 hash of the data, for all files available for current user based on their settings (such as game role) and tags provided. This is not required before a file can be downloaded by name.
-  Once the callback has been fired with a successful [EpicGames Result](EpicGames_Result#Heading), it is possible to call one of the following functions:
+  Once the callback has been fired with a successful [EpicGames Result](#Heading), it is possible to call one of the following functions:
 
-* [EpicGames_TitleStorage_CopyFileMetadataAtIndex](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\TitleStorage\EOS_TitleStorage_CopyFileMetadataAtIndex.htm)
-* [EpicGames_TitleStorage_CopyFileMetadataByFilename](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\TitleStorage\EOS_TitleStorage_CopyFileMetadataByFilename.htm)
-* [EpicGames_TitleStorage_GetFileMetadataCount](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\TitleStorage\EOS_TitleStorage_GetFileMetadataCount.htm)
+* [EpicGames_TitleStorage_CopyFileMetadataAtIndex](#EpicGames_TitleStorage_CopyFileMetadataAtIndex)
+* [EpicGames_TitleStorage_CopyFileMetadataByFilename](#EpicGames_TitleStorage_CopyFileMetadataByFilename)
+* [EpicGames_TitleStorage_GetFileMetadataCount](#EpicGames_TitleStorage_GetFileMetadataCount)
 
   This is an asynchronous function that will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when the task is finished.
 
@@ -398,7 +398,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_TitleStorage_QueryFileList"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 
@@ -477,7 +477,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_TitleStorage_ReadFile"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 
@@ -554,7 +554,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_TitleStorageFileTransferRequest_CancelRequest"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 

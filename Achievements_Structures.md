@@ -18,7 +18,7 @@
 
 |Member|Type|Description|
 |----|----|----|
-|status|[EResult](EpicGames_Result#Heading)|The result value of the task|
+|status|[EResult](#Heading)|The result value of the task|
 |status_message|string|Text representation of the status code|
 |AchievementId|string|This achievement's unique identifier|
 |Progress|real|Progress towards completing this achievement (as a percentage)|
@@ -54,7 +54,7 @@
 
 |Member|Type|Description|
 |----|----|----|
-|status|[EResult](EpicGames_Result#Heading)|The result value of the task|
+|status|[EResult](#Heading)|The result value of the task|
 |status_message|string|Text representation of the status code|
 |AchievementId|string|Achievement ID that can be used to uniquely identify the achievement|
 |UnlockedDisplayName|string|Localized display name for the achievement when it has been unlocked|

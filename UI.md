@@ -10,12 +10,12 @@
 
   These functions are provided for handling title storage:
 
-* [EpicGames_UI_AddNotifyDisplaySettingsUpdated](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UI\EOS_UI_AddNotifyDisplaySettingsUpdated.htm)
-* [EpicGames_UI_GetFriendsVisible](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UI\EOS_UI_GetFriendsVisible.htm)
-* [EpicGames_UI_GetNotificationLocationPreference](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UI\EOS_UI_GetNotificationLocationPreference.htm)
-* [EpicGames_UI_HideFriends](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UI\EOS_UI_HideFriends.htm)
-* [EpicGames_UI_RemoveNotifyDisplaySettingsUpdated](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UI\EOS_UI_RemoveNotifyDisplaySettingsUpdated.htm)
-* [EpicGames_UI_SetDisplayPreference](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UI\EOS_UI_SetDisplayPreference.htm)
+* [EpicGames_UI_AddNotifyDisplaySettingsUpdated](#EpicGames_UI_AddNotifyDisplaySettingsUpdated)
+* [EpicGames_UI_GetFriendsVisible](#EpicGames_UI_GetFriendsVisible)
+* [EpicGames_UI_GetNotificationLocationPreference](#EpicGames_UI_GetNotificationLocationPreference)
+* [EpicGames_UI_HideFriends](#EpicGames_UI_HideFriends)
+* [EpicGames_UI_RemoveNotifyDisplaySettingsUpdated](#EpicGames_UI_RemoveNotifyDisplaySettingsUpdated)
+* [EpicGames_UI_SetDisplayPreference](#EpicGames_UI_SetDisplayPreference)
 * [EpicGames_UI_ShowFriends](#EpicGames_UI_ShowFriends)
 
 ## Constants
@@ -226,7 +226,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_UI_HideFriends"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 
@@ -281,7 +281,7 @@ EpicGames_UI_RemoveNotifyDisplaySettingsUpdated(id)
 
 |Argument|Type|Description|
 |----|----|----|
-|id|real|The handle representing the registered callback (return by [EpicGames_UI_AddNotifyDisplaySettingsUpdated](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UI\EOS_UI_AddNotifyDisplaySettingsUpdated.htm))|
+|id|real|The handle representing the registered callback (return by [EpicGames_UI_AddNotifyDisplaySettingsUpdated](#EpicGames_UI_AddNotifyDisplaySettingsUpdated))|
 
 <br>
 
@@ -302,7 +302,7 @@ handle = EpicGames_UI_AddNotifyDisplaySettingsUpdated()
 //...
 EpicGames_UI_RemoveNotifyDisplaySettingsUpdated(handle)
 ```
-  The code sample above enables the display settings update notifications ([EpicGames_UI_AddNotifyDisplaySettingsUpdated](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UI\EOS_UI_AddNotifyDisplaySettingsUpdated.htm)) and later disables them by refering to the previous generated handle.
+  The code sample above enables the display settings update notifications ([EpicGames_UI_AddNotifyDisplaySettingsUpdated](#EpicGames_UI_AddNotifyDisplaySettingsUpdated)) and later disables them by refering to the previous generated handle.
 
 
 <br><br>
@@ -342,7 +342,7 @@ struct
 
 |key|type|Description|
 |----|----|----|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 
 <br>
@@ -402,7 +402,7 @@ Asynchronous Social Event
 |Key|Type|Description|
 |----|----|----|
 |type|string|The string `"EpicGames_UI_ShowFriends"`|
-|status|[EResult](EpicGames_Result#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
+|status|[EResult](#Heading)|The status code for the operation. `EpicGames_Success` indicates that the operation succeeded; other codes indicate errors|
 |status_message|string|Text representation of the status code|
 |identifier|real|The asynchronous listener ID.|
 

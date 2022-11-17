@@ -6,7 +6,7 @@
 
   The UI Notification Location is used in the following function:
 
-* [EpicGames_UI_SetDisplayPreference](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UI\EOS_UI_SetDisplayPreference.htm)
+* [EpicGames_UI_SetDisplayPreference](UI#EpicGames_UI_SetDisplayPreference)
 
   Allows to change the positioning of the EOS notifications.
 
