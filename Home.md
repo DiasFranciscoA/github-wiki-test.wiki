@@ -39,7 +39,7 @@
 
   This extension API can return a large set of result constants depending on the function being called. These are the available result constants:
 
-* [EpicGames Results](EpicGames-Result)
+* [EpicGames Results](EpicGames_Result)
 
 
 <br><br>
