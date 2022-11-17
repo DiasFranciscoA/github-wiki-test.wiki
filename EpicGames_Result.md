@@ -34,7 +34,6 @@
 |`EpicGames_LimitExceeded`|A maximum limit was exceeded on the client, different from `EpicGames_TooManyRequests`|
 |`EpicGames_Disabled`|Feature or client ID performing the operation has been disabled.|
 |`EpicGames_DuplicateNotAllowed`|Duplicate entry not allowed|
-|`EpicGames_MissingParameters_DEPRECATED`|Required parameters are missing. DEPRECATED: This error is no longer used.|
 |`EpicGames_InvalidSandboxId`|Sandbox ID is invalid|
 |`EpicGames_TimedOut`|Request timed out|
 |`EpicGames_PartialResult`|A query returned some but not all of the requested results.|
@@ -147,7 +146,6 @@
 |`EpicGames_Connect_LinkAccountFailed`|EOS Auth Account link failure|
 |`EpicGames_Connect_ExternalServiceUnavailable`|EOS Auth External service for validation was unavailable|
 |`EpicGames_Connect_ExternalServiceConfigurationFailure`|EOS Auth External Service configuration failure with Dev Portal|
-|`EpicGames_Connect_LinkAccountFailedMissingNintendoIdAccount_DEPRECATED`|EOS Auth Account link failure. Tried to link Nintendo Network Service Account without first linking Nintendo Account. DEPRECATED: The requirement has been removed and this error is no longer used.|
 |`EpicGames_UI_SocialOverlayLoadError`|The social overlay page failed to load|
 |`EpicGames_Lobby_NotOwner`|Client has no permissions to modify this lobby|
 |`EpicGames_Lobby_InvalidLock`|Lobby lock required for operation|
