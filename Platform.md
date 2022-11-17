@@ -1,5 +1,4 @@
 <a id="top"></a>
-<a id="top"></a>
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -11,14 +10,14 @@
 
   These functions are provided for handling platform functionality:
 
-* [EpicGames_Platform_CheckForLauncherAndRestart](#EpicGames_Platform_CheckForLauncherAndRestart)
-* [EpicGames_Platform_GetActiveCountryCode](#EpicGames_Platform_GetActiveCountryCode)
-* [EpicGames_Platform_GetActiveLocaleCode](#EpicGames_Platform_GetActiveLocaleCode)
-* [EpicGames_Platform_GetOverrideCountryCode](#EpicGames_Platform_GetOverrideCountryCode)
-* [EpicGames_Platform_GetOverrideLocaleCode](#EpicGames_Platform_GetOverrideLocaleCode)
-* [EpicGames_Platform_Release](#EpicGames_Platform_Release)
-* [EpicGames_Platform_SetOverrideCountryCode](#EpicGames_Platform_SetOverrideCountryCode)
-* [EpicGames_Platform_SetOverrideLocaleCode](#EpicGames_Platform_SetOverrideLocaleCode)
+* [EpicGames_Platform_CheckForLauncherAndRestart](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Platform\EOS_Platform_CheckForLauncherAndRestart.htm)
+* [EpicGames_Platform_GetActiveCountryCode](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Platform\EOS_Platform_GetActiveCountryCode.htm)
+* [EpicGames_Platform_GetActiveLocaleCode](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Platform\EOS_Platform_GetActiveLocaleCode.htm)
+* [EpicGames_Platform_GetOverrideCountryCode](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Platform\EOS_Platform_GetOverrideCountryCode.htm)
+* [EpicGames_Platform_GetOverrideLocaleCode](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Platform\EOS_Platform_GetOverrideLocaleCode.htm)
+* [EpicGames_Platform_Release](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Platform\EOS_Platform_Release.htm)
+* [EpicGames_Platform_SetOverrideCountryCode](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Platform\EOS_Platform_SetOverrideCountryCode.htm)
+* [EpicGames_Platform_SetOverrideLocaleCode](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Platform\EOS_Platform_SetOverrideLocaleCode.htm)
 * [EpicGames_Platform_Tick](#EpicGames_Platform_Tick)
 
 

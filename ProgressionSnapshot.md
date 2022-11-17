@@ -1,5 +1,4 @@
 <a id="top"></a>
-<a id="top"></a>
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -12,10 +11,10 @@
 
   These functions are provided for handling progression snapshot:
 
-* [EpicGames_ProgressionSnapshot_AddProgression](#EpicGames_ProgressionSnapshot_AddProgression)
-* [EpicGames_ProgressionSnapshot_BeginSnapshot](#EpicGames_ProgressionSnapshot_BeginSnapshot)
-* [EpicGames_ProgressionSnapshot_DeleteSnapshot](#EpicGames_ProgressionSnapshot_DeleteSnapshot)
-* [EpicGames_ProgressionSnapshot_EndSnapshot](#EpicGames_ProgressionSnapshot_EndSnapshot)
+* [EpicGames_ProgressionSnapshot_AddProgression](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\ProgressionSnapshot\EOS_ProgressionSnapshot_AddProgression.htm)
+* [EpicGames_ProgressionSnapshot_BeginSnapshot](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\ProgressionSnapshot\EOS_ProgressionSnapshot_BeginSnapshot.htm)
+* [EpicGames_ProgressionSnapshot_DeleteSnapshot](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\ProgressionSnapshot\EOS_ProgressionSnapshot_DeleteSnapshot.htm)
+* [EpicGames_ProgressionSnapshot_EndSnapshot](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\ProgressionSnapshot\EOS_ProgressionSnapshot_EndSnapshot.htm)
 * [EpicGames_ProgressionSnapshot_SubmitSnapshot](#EpicGames_ProgressionSnapshot_SubmitSnapshot)
 
 
@@ -64,7 +63,7 @@ N/A
 identifier = EpicGames_ProgressionSnapshot_BeginSnapshot(local_UserId)
 EpicGames_ProgressionSnapshot_AddProgression(identifier, "PlayerName", "Hero");
 ```
-  The code sample above shows an example of how to create a snapshot ([EpicGames_ProgressionSnapshot_BeginSnapshot](#EpicGames_ProgressionSnapshot_BeginSnapshot)) and add a progression value to it.
+  The code sample above shows an example of how to create a snapshot ([EpicGames_ProgressionSnapshot_BeginSnapshot](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\ProgressionSnapshot\EOS_ProgressionSnapshot_BeginSnapshot.htm)) and add a progression value to it.
 
 
 <br><br>
@@ -115,7 +114,7 @@ real
 identifier = EpicGames_ProgressionSnapshot_BeginSnapshot(local_UserId)
 EpicGames_ProgressionSnapshot_AddProgression(identifier, "PlayerName", "Hero");
 ```
-  The code sample above shows how to create a snapshot and add a progression value to it ([EpicGames_ProgressionSnapshot_AddProgression](#EpicGames_ProgressionSnapshot_AddProgression)).
+  The code sample above shows how to create a snapshot and add a progression value to it ([EpicGames_ProgressionSnapshot_AddProgression](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\ProgressionSnapshot\EOS_ProgressionSnapshot_AddProgression.htm)).
 
 
 <br><br>

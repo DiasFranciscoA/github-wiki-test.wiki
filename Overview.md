@@ -19,21 +19,21 @@
 
   This extension API presents a variety of modules that can be used to push your game to the next level. These are the included modules:
 
-* [Achievements](Achievements#Achievements)
-* [Auth](Auth#Auth)
-* [Connect](Connect#Connect)
-* [Friends](Friends#Friends)
-* [Leaderboards](Leaderboards#Leaderboards)
-* [Metrics](Metrics#Metrics)
-* [Platform](Platform#Platform)
-* [PlayerDataStorage](PlayerDataStorage#Player_Data_Storage)
-* [ProgressionSnapshot](ProgressionSnapshot#Progression_Snapshot)
-* [Sanctions](Sanctions#Sanctions)
-* [Stats](Stats#Stats)
-* [TitleStorage](TitleStorage#Title_Storage)
-* [User Interface](UI#User_Interface)
-* [UserInfo](UserInfo#User_Info)
-* [Other](Other#Other) :eight_pointed_black_star: MISCELLANEOUS
+* [Achievements](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Achievements\Achievements.htm)
+* [Auth](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Auth\Auth.htm)
+* [Connect](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Connect\Connect.htm)
+* [Friends](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\Friends.htm)
+* [Leaderboards](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Leaderboards\Leaderboards.htm)
+* [Metrics](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Metrics\Metrics.htm)
+* [Platform](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Platform\Platform.htm)
+* [PlayerDataStorage](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\PlayerDataStorage\PlayerDataStorage.htm)
+* [ProgressionSnapshot](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\ProgressionSnapshot\ProgressionSnapshot.htm)
+* [Sanctions](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Sanctions\Sanctions.htm)
+* [Stats](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Stats\Stats.htm)
+* [TitleStorage](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\TitleStorage\TitleStorage.htm)
+* [User Interface](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UI\UI.htm)
+* [UserInfo](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UserInfo\UserInfo.htm)
+* [Other](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Others\Other.htm) :eight_pointed_black_star: MISCELLANEOUS
 
 ## Result Constants
 

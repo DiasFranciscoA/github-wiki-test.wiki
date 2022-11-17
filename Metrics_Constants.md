@@ -6,7 +6,7 @@
 
   These constants are used to describe the AccountId type are used by the following functions:
 
-* [EpicGames_Metrics_BeginPlayerSession](Metrics#EpicGames_Metrics_BeginPlayerSession)
+* [EpicGames_Metrics_BeginPlayerSession](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Metrics\EOS_Metrics_BeginPlayerSession.htm)
 * [EpicGames_Metrics_EndPlayerSession](Metrics#EpicGames_Metrics_EndPlayerSession)
 
 |EpicGames AccountId Type Constant|Description|
@@ -26,7 +26,7 @@
 
   These constants are used to describe the type of controller being used during the current player session, and are used by:
 
-* [EpicGames_Metrics_BeginPlayerSession](Metrics#EpicGames_Metrics_BeginPlayerSession)
+* [EpicGames_Metrics_BeginPlayerSession](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Metrics\EOS_Metrics_BeginPlayerSession.htm)
 
 |EpicGames AccountId Type Constant|Description|
 |----|----|

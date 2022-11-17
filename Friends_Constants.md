@@ -6,8 +6,8 @@
 
   These contants are used to describe the friendship status with a given account and are returned by the following functions:
 
-* [EpicGames_Friends_AddNotifyFriendsUpdate](Friends#EpicGames_Friends_AddNotifyFriendsUpdate) :information_source: CALLBACK
-* [EpicGames_Friends_GetStatus](Friends#EpicGames_Friends_GetStatus)
+* [EpicGames_Friends_AddNotifyFriendsUpdate](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\EOS_Friends_AddNotifyFriendsUpdate.htm) :information_source: CALLBACK
+* [EpicGames_Friends_GetStatus](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Friends\EOS_Friends_GetStatus.htm)
 
 |EpicGames Friendship Status Constant|Description|
 |----|----|

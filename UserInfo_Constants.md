@@ -6,7 +6,7 @@
 
   These constants are used to describe the type of an external account or connection and are used by the following functions:
 
-* [EpicGames_UserInfo_CopyExternalUserInfoByAccountType](UserInfo#EpicGames_UserInfo_CopyExternalUserInfoByAccountType)
+* [EpicGames_UserInfo_CopyExternalUserInfoByAccountType](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\UserInfo\EOS_UserInfo_CopyExternalUserInfoByAccountType.htm)
 
   This contants are also part of the [ExternalAccountInfo](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\EpicOnlineServices\Connect\Structures\ExternalAccountInfo.htm) struct.
 
