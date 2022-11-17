@@ -34,7 +34,6 @@
 |`EOS_LimitExceeded`|A maximum limit was exceeded on the client, different from `EOS_TooManyRequests`|
 |`EOS_Disabled`|Feature or client ID performing the operation has been disabled.|
 |`EOS_DuplicateNotAllowed`|Duplicate entry not allowed|
-|`EOS_MissingParameters_DEPRECATED`|Required parameters are missing. DEPRECATED: This error is no longer used.|
 |`EOS_InvalidSandboxId`|Sandbox ID is invalid|
 |`EOS_TimedOut`|Request timed out|
 |`EOS_PartialResult`|A query returned some but not all of the requested results.|
@@ -147,7 +146,6 @@
 |`EOS_Connect_LinkAccountFailed`|EOS Auth Account link failure|
 |`EOS_Connect_ExternalServiceUnavailable`|EOS Auth External service for validation was unavailable|
 |`EOS_Connect_ExternalServiceConfigurationFailure`|EOS Auth External Service configuration failure with Dev Portal|
-|`EOS_Connect_LinkAccountFailedMissingNintendoIdAccount_DEPRECATED`|EOS Auth Account link failure. Tried to link Nintendo Network Service Account without first linking Nintendo Account. DEPRECATED: The requirement has been removed and this error is no longer used.|
 |`EOS_UI_SocialOverlayLoadError`|The social overlay page failed to load|
 |`EOS_Lobby_NotOwner`|Client has no permissions to modify this lobby|
 |`EOS_Lobby_InvalidLock`|Lobby lock required for operation|
