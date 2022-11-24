@@ -88,14 +88,13 @@ Asynchronous Social Event
 |----|----|----|
 |type|string|`"GOG_User_DeleteUserData"`|
 |error|string|The error message; only if request failed :eight_pointed_black_star: OPTIONAL|
-|name|string|Name of the leaderboard|
 
 <br>
 
 **Example:**
 
 ```gml
-GOG_User_DeleteUserData("BestScoresLeaderboard")
+GOG_User_DeleteUserData("weapon")
 ```
   The code sample above starts a task for deleting user data, which results can be caught inside an [Async Social](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) event.
 
@@ -108,7 +107,7 @@ if (async_load[? "type"] == "GOG_User_DeleteUserData")
         exit
     }
     var name = async_load[?"name"]
-    show_debug_message(" FindLeaderboard SUCCESS")
+    show_debug_message(" DeleteUserData SUCCESS")
 }
 ```
   This code sample provides an example of handling the returned callback data.
