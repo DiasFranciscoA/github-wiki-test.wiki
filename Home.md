@@ -13,14 +13,14 @@
 
   Follow these guides to get yourself going on everything you need for your new game.
 
-* [Setup](#Setup_Guide)
+* [Setup](Setup)
 
 ## Management
 
   These functions provide general management features:
 
-* [GOG_GetError](#GOG_GetError)
-* [GOG_ProcessData](#GOG_ProcessData) :warning: REQUIRED
+* [GOG_GetError](GOG_GetError)
+* [GOG_ProcessData](GOG_ProcessData) :warning: REQUIRED
 
 ## Modules
 
