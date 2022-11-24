@@ -24,7 +24,7 @@
 
 ## Guides
 
-  Follow this [Setup](#Setup) guide to get started using our extension.
+  Follow this [Setup](Setup) guide to get started using our extension.
 
 ## Functions
 
