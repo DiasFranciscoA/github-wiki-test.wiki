@@ -4,7 +4,7 @@
 
 # <a name="GOG Extension">GOG Extension
 
-  ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/GOGbanner.jpg)
+  ![](https://github.com/YoYoGames/GMEXT-GOG/blob/main/docs/assets/GOGbanner.jpg)
 
   Cross-platform services that make it easier and faster for developers to successfully launch, operate, and scale high-quality games.
   See the [official page](https://docs.gog.com/galaxyapi/index.html) for more documentation
