@@ -2,37 +2,37 @@
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# <a name="GOG Extension">GOG Extension
+# <a name="H5_Games_Ads">H5 Games Ads
 
-  ![](https://github.com/YoYoGames/GMEXT-GOG/blob/main/docs/assets/GOGbanner.jpg)
+  H5 Games Ads let you grow your earnings by showing ads in your HTML5 (H5) games. H5 games can run in web browsers and also in WebViews on native apps. H5 Games Ads use the new H5 Games Ad Placement API. After you integrate the API into your H5 games, we show ads at the best moments for your users.
 
-  Cross-platform services that make it easier and faster for developers to successfully launch, operate, and scale high-quality games.
-  See the [official page](https://docs.gog.com/galaxyapi/index.html) for more documentation
+## Benefits
 
-## Setup
+  H5 Games Ads offer:
 
-  Follow these guides to get yourself going on everything you need for your new game.
+### High-performing formats
 
-* [Setup](Setup)
+* **Interstitials** : Full-screen ads that are displayed at natural breaks in your game, such as between levels. Users can choose to either click these ads or return to your game.
+* **Rewarded** : Ads that users can choose to interact with in exchange for in-game rewards.
 
-## Management
+### Cross-platform support
 
-  These functions provide general management features:
+* H5 Games Ads support embedding your game into a web page directly, as well as iframing your game into a different site.
+* H5 Games Ads also support app integration with AdMob, so that you can monetize your game with app ads when your H5 game is hosted in the webview of a mobile app (Android support only).
 
-* [GOG_GetError](GOG_GetError)
-* [GOG_ProcessData](GOG_ProcessData) :warning: REQUIRED
+  With H5 Games Ads, your games will be able to show ads on your site, on a webpage, or within an app WebView — all from a single API.
 
-## Modules
+## Guides
 
-  This extension API presents a variety of modules that can be used to push your game to the next level. These are the included modules:
+  Follow this [Setup](#Setup) guide to get started using our extension.
 
-* [Apps](Apps#Apps)
-* [Friends](Friends#Friends)
-* [Stats](Stats#Stats)
-* [Storage](Storage#Storage)
-* [Telemetry](Telemetry#Telemetry)
-* [User](User#User)
-* [Utils](Utils#Utils)
+## Functions
+
+  These functions are provided to interact with the H5 Games Ads API:
+
+* [H5GamesAds_Interstitial](Functions#H5GamesAds_Interstitial)
+* [H5GamesAds_RewardVideo](Functions#H5GamesAds_RewardVideo)
+* [H5GamesAds_Sound](Functions#H5GamesAds_Sound)
 
 
 <br><br>

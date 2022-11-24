@@ -2,22 +2,41 @@
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# <a name="Setup_Guide">Setup Guide
+# <a name="Setup">Setup
 
-  To use the GOG API extension you should follow these steps:
+1. Select HTML5 export<br>
+      ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/SelectHTML5.PNG)
 
-1. Import this GOG API extension into your project, if you haven&#39;t done that already.
-2. The GOG Launcher needs to be **installed** , **running** and with an account **logged in** ([official site](https://www.gog.com/galaxy)).
-3. Download GOG SDK (v1.150) from GOG&#39;s [developer portal](https://devportal.gog.com/welcome) and extract the contents of the zip into a directory of your choice (e.g.: `C:\GOG_sdk`).<br>
-      ![](https://github.com/YoYoGames/GMEXT-GOG/blob/main/docs/assets/gogSdkFolder.png)
+2. Build your project from within the IDE.<br>
+      ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/Build.PNG)
 
-4. To set up your game properties, double click on the GOG extension in your Asset Browser in the IDE.<br>
-      ![](https://github.com/YoYoGames/GMEXT-GOG/blob/main/docs/assets/gogAssetBrowser.png)
+3. Click the `Package as Zip` option and select an exporting path.<br>
+      ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/BuildOption.PNG)
 
-5. At the bottom of the extension widow you will find all the configurable options of the GOG extension.<br>
-      ![](https://github.com/YoYoGames/GMEXT-GOG/blob/main/docs/assets/gogExtOptions.png)
+4. Locate the exported zip file, unpack it and move the `index.html` to file to the included files of your project.<br>
+      ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/searchTheIndex.PNG)
 
-6. The options are split in two sections **Building Properties** and **Game Properties** . The first one is a folder path that should point to the extracted folder of step 3, the second section will allow you to configure all the settings that are required for running and publishing a game to GOG Store.
+5. Open the index and paste the following code between `` and `<body>`</body>:
+
+```gml
+   <script async=""  =""  =""  =""  data-ad-frequency-hint="30s"   =""  =""  ="" data-adbreak-test="on"  =""  =""  =""  src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=APPID"  =""  =""  =""  crossorigin="anonymous">
+       </script>
+
+       <script>
+          window.adsbygoogle = window.adsbygoogle || [];
+          var adBreak = adConfig = function(o) {adsbygoogle.push(o);}
+          adConfig({preloadAdBreaks: 'on'});
+       </script>
+```
+
+> **:information_source: NOTE**
+>
+> Replace &quot;APPID&quot; with your actual application ID.
+
+6. Go to `Game Options -> Platform Settings -> HTML5 -> Advanced` and select the new index.html:<br>
+      ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/SelectTheIndexInGM.PNG)
+
+7. Your project is now ready to use the H5 Game Ads extension.
 
 
 <br><br>
