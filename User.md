@@ -106,7 +106,6 @@ if (async_load[? "type"] == "GOG_User_DeleteUserData")
         show_debug_message(async_load[?"error"])
         exit
     }
-    var name = async_load[?"name"]
     show_debug_message(" DeleteUserData SUCCESS")
 }
 ```
