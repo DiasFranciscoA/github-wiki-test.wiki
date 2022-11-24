@@ -16,17 +16,21 @@
 4. Locate the exported zip file, unpack it and move the `index.html` to file to the included files of your project.<br>
       ![](https://github.com/DiasFranciscoA/github-wiki-test/blob/main/docs/assets/searchTheIndex.PNG)
 
-5. Open the index and paste the following code between `` and `<body>`</body>:
+5. Open the index and paste the following code between `</head>` and `<body>`:
 
 ```gml
-   <script async=""  =""  =""  =""  data-ad-frequency-hint="30s"   =""  =""  ="" data-adbreak-test="on"  =""  =""  =""  src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=APPID"  =""  =""  =""  crossorigin="anonymous">
-       </script>
-
-       <script>
-          window.adsbygoogle = window.adsbygoogle || [];
-          var adBreak = adConfig = function(o) {adsbygoogle.push(o);}
-          adConfig({preloadAdBreaks: 'on'});
-       </script>
+   <script async
+       data-ad-frequency-hint="30s"
+       data-adbreak-test="on"
+       src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=APPID"
+       crossorigin="anonymous">
+   </script>
+   
+   <script>
+      window.adsbygoogle = window.adsbygoogle || [];
+      var adBreak = adConfig = function(o) {adsbygoogle.push(o);}
+      adConfig({preloadAdBreaks: 'on'});
+   </script>
 ```
 
 > **:information_source: NOTE**
