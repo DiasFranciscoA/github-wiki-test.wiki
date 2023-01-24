@@ -4,7 +4,7 @@
 
 # <a name="Callbacks_&amp;_Async_Events">Callbacks &amp; Async Events
 
-There are two distinct ways of operating this API either using `callback methods` or `Async Events` you can choose your favourite and even mix and match them.
+There are two distinct ways of operating this API: either using `callback methods` or `Async Events`. You can choose your favourite flavour and even mix and match them.
 
 <br>
 
