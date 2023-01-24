@@ -4,6 +4,10 @@
 
 # <a name="Callbacks_&amp;_Async_Events">Callbacks &amp; Async Events
 
+There are two distinct ways of operating this API eithwe using Callback methods or Async Events you can choose your favourite and even mix and match them.
+
+<br>
+
 ## Callback Method
 
   Several functions in this library accept an optional **callback method** as an argument. If specified, it will be called when a response is received for the submitted request, and it will get two arguments: `_httpStatus` and `_result`, where `_httpStatus` is the status of the HTTP response and `_result` is a struct containing all information returned from the response.
@@ -20,6 +24,8 @@ gxc_profile_get_info( function(_status, _result)
 * **data** : This will be a struct containing all the data received as part of the response to your request. Note that it will be equal to `pointer_null` if the request resulted in one or more errors.
 * **errors** : This will be an array containing any errors that resulted in your request not being completed; for more information please see [Response Error Codes](Error_Codes).
 * **success** : This will be `true` if your request was successful, and `false` if it failed.
+
+<br>
 
 ## Async Social event
 
