@@ -55,9 +55,9 @@
 gxc_profile_get_info([callback]);
 ```
 
-|Argument|Description|
-|----|----|
-|callback|(Optional) A callback method which is called when an HTTP response is received|
+|Argument|Type|Description|
+|----|----|----|
+|callback|Function|A callback method which is called when an HTTP response is received :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
