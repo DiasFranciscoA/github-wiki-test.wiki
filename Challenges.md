@@ -57,16 +57,16 @@
 |Variable|Type|Value|
 |----|----|----|
 | **data** |Struct|A struct containing response data for the score submission request|
-| **errors** |Array<[Response Error Codes](#Response_Error_Codes)>|An array containing the errors that occurred for this request (see [Response Error Codes](#Response_Error_Codes))|
+| **errors** |Array<[Response Error Codes](Error_Codes)>|An array containing the errors that occurred for this request (see [Response Error Codes](Error_Codes))|
 
   It may have other variables too; see [Callbacks &amp; Async Events](Callbacks) for more information.
   The `data` struct contains the following variables:
 
 |Variable|Type|Value|
 |----|----|----|
-| **newBestScore** |boolean|Whether the submitted score was the new best score for the challenge|
+| **newBestScore** |Bool|Whether the submitted score was the new best score for the challenge|
 
-  The `errors` array contains structs indicating errors with the request. Each error struct will have a `code` variable containing an error message, all of which are listed [on this page](#Response_Error_Codes).
+  The `errors` array contains structs indicating errors with the request. Each error struct will have a `code` variable containing an error message, all of which are listed [on this page](Error_Codes).
 
 <br>
 
@@ -159,10 +159,10 @@ gxc_challenge_submit_score(global.otherScore, undefined, _options);
 
 |Variable|Type|Value|
 |----|----|----|
-| **page** |integer|The page number to return|
-| **pageSize** |integer|The maximum number of scores to return|
-| **challengeId** |string|The challenge ID to use (if not specified, defaults to the currently active challenge)|
-| **trackId** |string|The track ID to use (if not specified, defaults to the currently active track)|
+| **page** |Real|The page number to return|
+| **pageSize** |Real|The maximum number of scores to return|
+| **challengeId** |String|The challenge ID to use (if not specified, defaults to the currently active challenge)|
+| **trackId** |String|The track ID to use (if not specified, defaults to the currently active track)|
 
   See the example given at the bottom of this page for more information.
 
@@ -176,7 +176,7 @@ gxc_challenge_submit_score(global.otherScore, undefined, _options);
 | **challenge** |Struct.[Challenge](#Challenge)|A struct containing information on the currently active challenge (see [Challenge](#Challenge))|
 | **pagination** |Struct.[Pagination](General#Pagination)|A struct containing information on pagination|
 
-  If pagination options are specified, the response may include pagination-specific errors that occur due to invalid values; please see [Response Error Codes](#Response_Error_Codes) for information on such errors.
+  If pagination options are specified, the response may include pagination-specific errors that occur due to invalid values; please see [Response Error Codes](Error_Codes) for information on such errors.
 
 <br>
 
@@ -267,10 +267,10 @@ gxc_challenge_get_global_scores(function(_status, _result)
 
 |Variable|Type|Value|
 |----|----|----|
-| **page** |integer|The page number to return|
-| **pageSize** |integer|The maximum number of scores to return|
-| **challengeId** |string|The challenge ID to use (if not specified, defaults to the currently active challenge)|
-| **trackId** |string|The track ID to use (if not specified, defaults to the currently active track)|
+| **page** |Real|The page number to return|
+| **pageSize** |Real|The maximum number of scores to return|
+| **challengeId** |String|The challenge ID to use (if not specified, defaults to the currently active challenge)|
+| **trackId** |String|The track ID to use (if not specified, defaults to the currently active track)|
 
   See the example given at the bottom of this page for more information.
 
@@ -284,7 +284,7 @@ gxc_challenge_get_global_scores(function(_status, _result)
 | **challenge** |Struct.[Challenge](#Challenge)|A struct containing information on the currently active challenge (see [Challenge](#Challenge))|
 | **pagination** |Struct.[Pagination](General#Pagination)|A struct containing information on pagination (see [Pagination](General#Pagination))|
 
-  If pagination options are specified, the response may include pagination-specific errors that occur due to invalid values; please see [Response Error Codes](#Response_Error_Codes) for information on such errors.
+  If pagination options are specified, the response may include pagination-specific errors that occur due to invalid values; please see [Response Error Codes](Error_Codes) for information on such errors.
 
 <br>
 
@@ -375,9 +375,9 @@ gxc_challenge_get_user_scores(function(_status, _result)
 
 |Variable|Type|Value|
 |----|----|----|
-| **page** |integer|The page number to return|
-| **pageSize** |integer|The maximum number of challenges to return|
-| **trackId** |string|The track ID to use (if not specified, defaults to the currently active track)|
+| **page** |Real|The page number to return|
+| **pageSize** |Real|The maximum number of challenges to return|
+| **trackId** |String|The track ID to use (if not specified, defaults to the currently active track)|
 
   See the example given at the bottom of this page for more information.
 
@@ -387,10 +387,10 @@ gxc_challenge_get_user_scores(function(_status, _result)
 
 |Variable|Type|Value|
 |----|----|----|
-| **challenges** |array<[Challenge](#Challenge)>|An array containing structs for the challenges returned (see [Challenge](#Challenge))|
-| **pagination** |struct.[Pagination](General#Pagination)|A struct containing information on pagination (see [Pagination](General#Pagination))|
+| **challenges** |Array<[Challenge](#Challenge)>|An array containing structs for the challenges returned (see [Challenge](#Challenge))|
+| **pagination** |Struct.[Pagination](General#Pagination)|A struct containing information on pagination (see [Pagination](General#Pagination))|
 
-  If pagination options are specified, the response may include pagination-specific errors that occur due to invalid values; please see [Response Error Codes](#Response_Error_Codes) for information on such errors.
+  If pagination options are specified, the response may include pagination-specific errors that occur due to invalid values; please see [Response Error Codes](Error_Codes) for information on such errors.
 
 <br>
 
