@@ -172,8 +172,8 @@ gxc_challenge_submit_score(global.otherScore, undefined, _options);
 
 |Variable|Type|Value|
 |----|----|----|
-| **scores** |Array<[Score](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\Structs\Score.htm)>|An array containing structs as the scores; these will be sorted from best to worst (so the best score will be the first entry in this array, and the worst will be the last)|
-| **challenge** |Struct.[Challenge](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\Structs\Challenge.htm)|A struct containing information on the currently active challenge; for included variables see the table on [gxc_challenge_get_challenges](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\gxc_challenge_get_challenges.htm#challenge_variables)|
+| **scores** |Array<[Score](#Score)>|An array containing structs as the scores; these will be sorted from best to worst (so the best score will be the first entry in this array, and the worst will be the last)|
+| **challenge** |Struct.[Challenge](#Challenge)|A struct containing information on the currently active challenge (see [Challenge](#Challenge))|
 | **pagination** |Struct.[Pagination](General#Pagination)|A struct containing information on pagination|
 
   If pagination options are specified, the response may include pagination-specific errors that occur due to invalid values; please see [Response Error Codes](#Response_Error_Codes) for information on such errors.
@@ -280,8 +280,8 @@ gxc_challenge_get_global_scores(function(_status, _result)
 
 |Variable|Type|Value|
 |----|----|----|
-| **scores** |Array<[Score](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\Structs\Score.htm)>|An array containing structs as the scores; these will be sorted from best to worst (so the best score will be the first entry in the array, and the worst will be the last) (see [Score](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\Structs\Score.htm))|
-| **challenge** |Struct.[Challenge](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\Structs\Challenge.htm)|A struct containing information on the currently active challenge; for included variables see the table on [gxc_challenge_get_challenges](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\gxc_challenge_get_challenges.htm#challenge_variables) (see [Challenge](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\Structs\Challenge.htm))|
+| **scores** |Array<[Score](#Score)>|An array containing structs as the scores; these will be sorted from best to worst (so the best score will be the first entry in the array, and the worst will be the last) (see [Score](#Score))|
+| **challenge** |Struct.[Challenge](#Challenge)|A struct containing information on the currently active challenge (see [Challenge](#Challenge))|
 | **pagination** |Struct.[Pagination](General#Pagination)|A struct containing information on pagination (see [Pagination](General#Pagination))|
 
   If pagination options are specified, the response may include pagination-specific errors that occur due to invalid values; please see [Response Error Codes](#Response_Error_Codes) for information on such errors.
@@ -387,7 +387,7 @@ gxc_challenge_get_user_scores(function(_status, _result)
 
 |Variable|Type|Value|
 |----|----|----|
-| **challenges** |array<[Challenge](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\Structs\Challenge.htm)>|An array containing structs for the challenges returned (see [Challenge](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\Structs\Challenge.htm))|
+| **challenges** |array<[Challenge](#Challenge)>|An array containing structs for the challenges returned (see [Challenge](#Challenge))|
 | **pagination** |struct.[Pagination](General#Pagination)|A struct containing information on pagination (see [Pagination](General#Pagination))|
 
   If pagination options are specified, the response may include pagination-specific errors that occur due to invalid values; please see [Response Error Codes](#Response_Error_Codes) for information on such errors.
@@ -452,9 +452,9 @@ gxc_challenge_get_challenges(function(_status, _result)
 
   The Challenge struct is returned by all the function that query challenge data from the server as shown on the list below,
 
-* [gxc_challenge_get_challenges](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\gxc_challenge_get_challenges.htm)
-* [gxc_challenge_get_global_scores](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\gxc_challenge_get_global_scores.htm)
-* [gxc_challenge_get_user_scores](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\gxc_challenge_get_user_scores.htm)
+* [gxc_challenge_get_challenges](#gxc_challenge_get_challenges)
+* [gxc_challenge_get_global_scores](#gxc_challenge_get_global_scores)
+* [gxc_challenge_get_user_scores](#gxc_challenge_get_user_scores)
 
   The struct will contain the following variables:
 
@@ -488,8 +488,8 @@ gxc_challenge_get_challenges(function(_status, _result)
 
   The Score struct is returned by all the function that query score data from the server as shown on the list below,
 
-* [gxc_challenge_get_global_scores](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\gxc_challenge_get_global_scores.htm)
-* [gxc_challenge_get_user_scores](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\gxc_challenge_get_user_scores.htm)
+* [gxc_challenge_get_global_scores](#gxc_challenge_get_global_scores)
+* [gxc_challenge_get_user_scores](#gxc_challenge_get_user_scores)
 
   The struct will contain the following variables:
 
