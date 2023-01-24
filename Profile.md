@@ -45,7 +45,7 @@
 |Key|Type|Value|
 |----|----|----|
 | **data** |Struct.[Player](#Player)|A struct containing information about the current user (see [Player](#Player))|
-| **errors** |Array<[Response Error Codes](#Response_Error_Codes)>|An array containing the errors that occurred for this request (see [Response Error Codes](#Response_Error_Codes))|
+| **errors** |Array<[Response Error Codes](Error_Codes)>|An array containing the errors that occurred for this request (see [Response Error Codes](Error_Codes))|
 
 <br>
 
