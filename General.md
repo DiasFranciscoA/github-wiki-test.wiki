@@ -121,10 +121,10 @@ if (sprite_exists(user_sprite))
 
 |Variable|Type|Value|
 |----|----|----|
-| **currPage** |integer|The page number that was loaded|
-| **numPerPage** |integer|The number of challenges that are being loaded per page|
-| **totalItems** |integer|The total number of challenges for the game|
-| **totalPages** |integer|The total number of pages that are available for the given page size|
+| **currPage** |Real|The page number that was loaded|
+| **numPerPage** |Real|The number of challenges that are being loaded per page|
+| **totalItems** |Real|The total number of challenges for the game|
+| **totalPages** |Real|The total number of pages that are available for the given page size|
 
 
 <br><br>
