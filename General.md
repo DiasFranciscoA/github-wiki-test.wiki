@@ -8,7 +8,6 @@
 
   This module contains general GX.games functionality. These include general purpose functions and also structs that are reused across multiple modules.
 
-<br>
 
 ## Functions
 
@@ -16,7 +15,6 @@
 
 * [gxc_get_query_param](#gxc_get_query_param)
 
-<br>
 
 ## Structs
 
