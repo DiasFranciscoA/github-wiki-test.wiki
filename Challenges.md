@@ -37,7 +37,7 @@
 
 ## Overview
 
-  This function is used to submit a new score to the currently active challenge, for the user that is currently logged in. You specify the score value to submit to the challenge, and an optional callback method which is called when a response arrives from the server. As explained on the [Callbacks](#Callbacks_&amp;_Async_Events) page, if you don&#39;t specify this argument, an Async Social event will be triggered when a response is received.
+  This function is used to submit a new score to the currently active challenge, for the user that is currently logged in. You specify the score value to submit to the challenge, and an optional callback method which is called when a response arrives from the server. As explained on the [Callbacks](Callbacks) page, if you don&#39;t specify this argument, an Async Social event will be triggered when a response is received.
   The function will always return a request ID, which can be used to identify the request in an Async Social event if a callback method is not specified.
 
 ## Options
@@ -59,7 +59,7 @@
 | **data** |Struct|A struct containing response data for the score submission request|
 | **errors** |Array<[Response Error Codes](#Response_Error_Codes)>|An array containing the errors that occurred for this request (see [Response Error Codes](#Response_Error_Codes))|
 
-  It may have other variables too; see [Callbacks &amp; Async Events](#Callbacks_&amp;_Async_Events) for more information.
+  It may have other variables too; see [Callbacks &amp; Async Events](Callbacks) for more information.
   The `data` struct contains the following variables:
 
 |Variable|Type|Value|
@@ -150,7 +150,7 @@ gxc_challenge_submit_score(global.otherScore, undefined, _options);
 ## Overview
 
   This function is used to retrieve all the scores for the currently active challenge. Signing into GXC is not required for this function to work.
-  You specify an optional callback method which is called when a response arrives from the server. As explained on the [Callbacks](#Callbacks_&amp;_Async_Events) page, if you don&#39;t specify this argument, an Async Social event will be triggered when a response is received. You can also supply an optional struct as the second argument, containing parameters for pagination (returning only a specific amount of scores).
+  You specify an optional callback method which is called when a response arrives from the server. As explained on the [Callbacks](Callbacks) page, if you don&#39;t specify this argument, an Async Social event will be triggered when a response is received. You can also supply an optional struct as the second argument, containing parameters for pagination (returning only a specific amount of scores).
   The function will always return a request ID, which can be used to identify the request in an Async Social event if a callback method is not specified.
 
 ## Options
@@ -168,7 +168,7 @@ gxc_challenge_submit_score(global.otherScore, undefined, _options);
 
 ## Callback Result
 
-  As explained on the [Callbacks &amp; Async Events](#Callbacks_&amp;_Async_Events) page, the callback method will get a `_result` argument containing a `data` struct. The `data` struct for this function&#39;s response will contain the following variables:
+  As explained on the [Callbacks &amp; Async Events](Callbacks) page, the callback method will get a `_result` argument containing a `data` struct. The `data` struct for this function&#39;s response will contain the following variables:
 
 |Variable|Type|Value|
 |----|----|----|
@@ -258,7 +258,7 @@ gxc_challenge_get_global_scores(function(_status, _result)
 ## Overview
 
   This function is used to retrieve the current user&#39;s submitted scores for the currently active challenge. Signing into GXC is required for this function to work.
-  You specify an optional callback method which is called when a response arrives from the server. As explained on the [Callbacks](#Callbacks_&amp;_Async_Events) page, if you don&#39;t specify this argument, an Async Social event will be triggered when a response is received. You can also supply an optional struct as the second argument, containing parameters for pagination (returning only a specific amount of scores).
+  You specify an optional callback method which is called when a response arrives from the server. As explained on the [Callbacks](Callbacks) page, if you don&#39;t specify this argument, an Async Social event will be triggered when a response is received. You can also supply an optional struct as the second argument, containing parameters for pagination (returning only a specific amount of scores).
   The function will always return a request ID, which can be used to identify the request in an Async Social event if a callback method is not specified.
 
 ## Options
@@ -276,7 +276,7 @@ gxc_challenge_get_global_scores(function(_status, _result)
 
 ## Callback Result
 
-  As explained on the [Callbacks &amp; Async Events](#Callbacks_&amp;_Async_Events) page, the callback method will get a `_result` argument containing a `data` struct. The `data` struct for this function&#39;s response will contain the following variables:
+  As explained on the [Callbacks &amp; Async Events](Callbacks) page, the callback method will get a `_result` argument containing a `data` struct. The `data` struct for this function&#39;s response will contain the following variables:
 
 |Variable|Type|Value|
 |----|----|----|
@@ -366,7 +366,7 @@ gxc_challenge_get_user_scores(function(_status, _result)
 ## Overview
 
   This function is used to retrieve all the challenges that have been created for the game on the currently active track (or the one specified in options).
-  You specify an optional callback method which is called when a response arrives from the server. As explained on the [Callbacks](#Callbacks_&amp;_Async_Events) page, if you don&#39;t specify this argument, an Async Social event will be triggered when a response is received. You can also supply an optional struct as the second argument, containing parameters for pagination (returning only a specific amount of challenges).
+  You specify an optional callback method which is called when a response arrives from the server. As explained on the [Callbacks](Callbacks) page, if you don&#39;t specify this argument, an Async Social event will be triggered when a response is received. You can also supply an optional struct as the second argument, containing parameters for pagination (returning only a specific amount of challenges).
   The function will always return a request ID, which can be used to identify the request in an Async Social event if a callback method is not specified.
 
 ## Options
@@ -383,7 +383,7 @@ gxc_challenge_get_user_scores(function(_status, _result)
 
 ## Callback Result
 
-  As explained on the [Callbacks &amp; Async Events](#Callbacks_&amp;_Async_Events) page, the callback method will get a `_result` argument containing a `data` struct. The `data` struct for this function&#39;s response will contain the following variables:
+  As explained on the [Callbacks &amp; Async Events](Callbacks) page, the callback method will get a `_result` argument containing a `data` struct. The `data` struct for this function&#39;s response will contain the following variables:
 
 |Variable|Type|Value|
 |----|----|----|
