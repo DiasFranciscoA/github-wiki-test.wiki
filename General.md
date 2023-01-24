@@ -32,7 +32,7 @@
 
 # <a name="gxc_get_query_param">gxc_get_query_param
 
-  When your game is played on GXC, some extra parameters are passed into the URL of the game so they can be retrieved in-game. This function will return the value of the parameter specified in the first argument as a string.
+  When your game is played on GX.games, some extra parameters are passed into the URL of the game so they can be retrieved in-game. This function will return the value of the parameter specified in the first argument as a string.
   The following parameter keys can be specified in the `key` argument:
 
 |Key|Value|
