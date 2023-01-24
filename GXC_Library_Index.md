@@ -11,9 +11,9 @@
 
   Please look at the following sections for information on the different modules present in this library:
 
-* [General](General#General_Functions)
-* [Challenge](Challenge#Challenges)
-* [Profile](Profile#Profile_Functions)
+* [General](General#General)
+* [Challenge](Challenges#Challenges)
+* [Profile](Profile#Profile)
 
 ## Miscellaneous
 

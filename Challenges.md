@@ -6,7 +6,7 @@
 
 ## Overview
 
-  A GXC game can have several challenges, only one of which can be active when the game is being played. The functions given below are used to interact with the currently active challenge (if there is one).
+  A GX.games game can have several challenges, only one of which can be active when the game is being played. The functions given below are used to interact with the currently active challenge (if there is one).
   Note that the currently active challenge can be returned by calling `gxc_get_query_param("challenge")`.
 
 ## Functions
@@ -17,6 +17,13 @@
 * [gxc_challenge_get_global_scores](#gxc_challenge_get_global_scores)
 * [gxc_challenge_get_user_scores](#gxc_challenge_get_user_scores)
 * [gxc_challenge_get_challenges](#gxc_challenge_get_challenges)
+
+## Structs
+
+  The following structs are given for working with challenges:
+
+* [Challenge](#Challenge)
+* [Score](#Score)
 
 
 <br><br>
@@ -39,7 +46,7 @@
 
 |Variable|Type|Value|
 |----|----|----|
-| **challengeId** |string|The challenge ID to use (if not specified, defaults to the currently active challenge)|
+| **challengeId** |String|The challenge ID to use (if not specified, defaults to the currently active challenge)|
 
   See the example given at the bottom of this page for more information.
 
@@ -49,8 +56,8 @@
 
 |Variable|Type|Value|
 |----|----|----|
-| **data** |struct|A struct containing response data for the score submission request|
-| **errors** |array|An array containing the errors that occurred for this request|
+| **data** |Struct|A struct containing response data for the score submission request|
+| **errors** |Array<[Response Error Codes](#Response_Error_Codes)>|An array containing the errors that occurred for this request (see [Response Error Codes](#Response_Error_Codes))|
 
   It may have other variables too; see [Callbacks &amp; Async Events](#Callbacks_&amp;_Async_Events) for more information.
   The `data` struct contains the following variables:
@@ -69,11 +76,11 @@
 gxc_challenge_submit_score(score, [callback], [options]);
 ```
 
-|Argument|Description|
-|----|----|
-|score|The new score value for the currently active challenge; should be an integer, if a decimal value is provided it will be rounded|
-|callback|(Optional) A callback method which is called when an HTTP response is received|
-|options|(Optional) A struct containing options for the submission|
+|Argument|Type|Description|
+|----|----|----|
+|score|Real|The new score value for the currently active challenge; should be an integer, if a decimal value is provided it will be rounded|
+|callback|Function|A callback method which is called when an HTTP response is received :eight_pointed_black_star: OPTIONAL|
+|options|Struct|A struct containing options for pagination (see above) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -165,31 +172,9 @@ gxc_challenge_submit_score(global.otherScore, undefined, _options);
 
 |Variable|Type|Value|
 |----|----|----|
-| **scores** |array|An array containing structs as the scores; these will be sorted from best to worst (so the best score will be the first entry in this array, and the worst will be the last)|
-| **challenge** |struct|A struct containing information on the currently active challenge; for included variables see the table on [gxc_challenge_get_challenges](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challenge\gxc_challenge_get_challenges.htm#challenge_variables)|
-| **pagination** |struct|A struct containing information on pagination|
-
-  The `_result.data.scores` array will contain a struct for each score returned, where each score struct will contain the following variables:
-
-|Variable|Type|Value|
-|----|----|----|
-| **achievementDate** |string|The date and time when this score was submitted|
-| **countryCode** |string|The country code of the score submitter|
-| **player** |struct|A struct containing the following information about the submitter:|
-| **- avatarUrl** |string|A URL to the player's avatar|
-| **- userId** |string|The player's user ID|
-| **- username** |string|The player's username|
-| **score** |integer|The score value|
-| **scoreId** |integer|The ID of the submitted score|
-
-  The `_result.data.pagination` struct will contain the following variables:
-
-|Variable|Type|Value|
-|----|----|----|
-| **currPage** |integer|The page number that was loaded|
-| **numPerPage** |integer|The number of challenges that are being loaded per page|
-| **totalItems** |integer|The total number of challenges for the game|
-| **totalPages** |integer|The total number of pages that are available for the given page size|
+| **scores** |Array<[Score](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\Structs\Score.htm)>|An array containing structs as the scores; these will be sorted from best to worst (so the best score will be the first entry in this array, and the worst will be the last)|
+| **challenge** |Struct.[Challenge](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\Structs\Challenge.htm)|A struct containing information on the currently active challenge; for included variables see the table on [gxc_challenge_get_challenges](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\gxc_challenge_get_challenges.htm#challenge_variables)|
+| **pagination** |Struct.[Pagination](General#Pagination)|A struct containing information on pagination|
 
   If pagination options are specified, the response may include pagination-specific errors that occur due to invalid values; please see [Response Error Codes](#Response_Error_Codes) for information on such errors.
 
@@ -201,10 +186,10 @@ gxc_challenge_submit_score(global.otherScore, undefined, _options);
 gxc_challenge_get_global_scores([callback, options])
 ```
 
-|Argument|Description|
-|----|----|
-|callback|(Optional) A callback method which is called when an HTTP response is received|
-|options|(Optional) A struct containing options for pagination|
+|Argument|Type|Description|
+|----|----|----|
+|callback|Function|A callback method which is called when an HTTP response is received :eight_pointed_black_star: OPTIONAL|
+|options|Struct|A struct containing options for pagination (see above) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -295,31 +280,9 @@ gxc_challenge_get_global_scores(function(_status, _result)
 
 |Variable|Type|Value|
 |----|----|----|
-| **scores** |array|An array containing structs as the scores; these will be sorted from best to worst (so the best score will be the first entry in the array, and the worst will be the last)|
-| **challenge** |struct|A struct containing information on the currently active challenge; for included variables see the table on [gxc_challenge_get_challenges](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challenge\gxc_challenge_get_challenges.htm#challenge_variables)|
-| **pagination** |struct|A struct containing information on pagination|
-
-  The `_result.data.scores` array will contain a struct for each score returned, where each score struct will contain the following variables:
-
-|Variable|Type|Value|
-|----|----|----|
-| **achievementDate** |string|The date and time when this score was submitted|
-| **countryCode** |string|The country code of the score submitter|
-| **player** |struct|A struct containing the following information about the submitter:|
-| **- avatarUrl** |string|A URL to the player's avatar|
-| **- userId** |string|The player's user ID|
-| **- username** |string|The player's username|
-| **score** |integer|The score value|
-| **scoreId** |integer|The ID of the submitted score|
-
-  The `_result.data.pagination` struct will contain the following variables:
-
-|Variable|Type|Value|
-|----|----|----|
-| **currPage** |integer|The page number that was loaded|
-| **numPerPage** |integer|The number of challenges that are being loaded per page|
-| **totalItems** |integer|The total number of challenges for the game|
-| **totalPages** |integer|The total number of pages that are available for the given page size|
+| **scores** |Array<[Score](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\Structs\Score.htm)>|An array containing structs as the scores; these will be sorted from best to worst (so the best score will be the first entry in the array, and the worst will be the last) (see [Score](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\Structs\Score.htm))|
+| **challenge** |Struct.[Challenge](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\Structs\Challenge.htm)|A struct containing information on the currently active challenge; for included variables see the table on [gxc_challenge_get_challenges](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\gxc_challenge_get_challenges.htm#challenge_variables) (see [Challenge](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\Structs\Challenge.htm))|
+| **pagination** |Struct.[Pagination](General#Pagination)|A struct containing information on pagination (see [Pagination](General#Pagination))|
 
   If pagination options are specified, the response may include pagination-specific errors that occur due to invalid values; please see [Response Error Codes](#Response_Error_Codes) for information on such errors.
 
@@ -331,10 +294,10 @@ gxc_challenge_get_global_scores(function(_status, _result)
 gxc_challenge_get_user_scores([callback, options])
 ```
 
-|Argument|Description|
-|----|----|
-|callback|(Optional) A callback method which is called when an HTTP response is received|
-|options|(Optional) A struct containing options for pagination|
+|Argument|Type|Description|
+|----|----|----|
+|callback|Function|A callback method which is called when an HTTP response is received :eight_pointed_black_star: OPTIONAL|
+|options|Struct|A struct containing options for pagination (see above) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -424,37 +387,8 @@ gxc_challenge_get_user_scores(function(_status, _result)
 
 |Variable|Type|Value|
 |----|----|----|
-| **challenges** |array|An array containing structs for the challenges returned|
-| **pagination** |struct|A struct containing information on pagination|
-
-  The `_result.data.challenges` array will contain a struct for each challenge returned, where each challenge struct will contain the following variables:
-
-|Variable|Type|Value|
-|----|----|----|
-| **challengeId** |string|The ID of the challenge|
-| **coverArt** |string|A link to the cover art for the challenge|
-| **creationDate** |string|The date and time when the challenge was created|
-| **type** |string|The type of the challenge (e.g., "duration")|
-| **criteria** |string|The winning criteria for the challenge (e.g., "lowest_wins")|
-| **startsAt** |string|The date and time when the challenge starts (if timed)|
-| **endsAt** |string|The date and time when the challenge ends (if timed)|
-| **hasEnded** |boolean|Has the challenge ended? (if timed)|
-| **hasStarted** |boolean|Has the challenge started? (if timed)|
-| **isPublished** |boolean|Is the challenge published?|
-| **isTimedChallenge** |boolean|Is the challenge timed?|
-| **shortDescription** |string|The short description of the challenge|
-| **longDescription** |string|The long description of the challenge|
-| **name** |string|The name of the challenge|
-| **players** |integer|The amount of players who have submitted scores for this challenge|
-
-  The `_result.data.pagination` struct will contain the following variables:
-
-|Variable|Type|Value|
-|----|----|----|
-| **currPage** |integer|The page number that was loaded|
-| **numPerPage** |integer|The number of challenges that are being loaded per page|
-| **totalItems** |integer|The total number of challenges for the game|
-| **totalPages** |integer|The total number of pages that are available for the given page size|
+| **challenges** |array<[Challenge](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\Structs\Challenge.htm)>|An array containing structs for the challenges returned (see [Challenge](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\Structs\Challenge.htm))|
+| **pagination** |struct.[Pagination](General#Pagination)|A struct containing information on pagination (see [Pagination](General#Pagination))|
 
   If pagination options are specified, the response may include pagination-specific errors that occur due to invalid values; please see [Response Error Codes](#Response_Error_Codes) for information on such errors.
 
@@ -466,10 +400,10 @@ gxc_challenge_get_user_scores(function(_status, _result)
 gxc_challenge_get_challenges([callback, options])
 ```
 
-|Argument|Description|
-|----|----|
-|callback|(Optional) A callback method which is called when an HTTP response is received|
-|options|(Optional) A struct containing options for pagination|
+|Argument|Type|Description|
+|----|----|----|
+|callback|Function|A callback method which is called when an HTTP response is received :eight_pointed_black_star: OPTIONAL|
+|options|Struct|A struct containing options for pagination (see above) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -505,6 +439,67 @@ gxc_challenge_get_challenges(function(_status, _result)
 
 ```
   The above code requests the first 10 challenges for the current game to be retrieved, and once they are successfully returned, loops through the array and prints the name of each challenge to the output log.
+
+
+<br><br>
+
+---
+
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+# <a name="Challenge">Challenge
+
+  The Challenge struct is returned by all the function that query challenge data from the server as shown on the list below,
+
+* [gxc_challenge_get_challenges](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\gxc_challenge_get_challenges.htm)
+* [gxc_challenge_get_global_scores](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\gxc_challenge_get_global_scores.htm)
+* [gxc_challenge_get_user_scores](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\gxc_challenge_get_user_scores.htm)
+
+  The struct will contain the following variables:
+
+|Variable|Type|Value|
+|----|----|----|
+| **challengeId** |String|The ID of the challenge|
+| **coverArt** |String|A link to the cover art for the challenge|
+| **creationDate** |String|The date and time when the challenge was created|
+| **type** |String|The type of the challenge (e.g., "duration")|
+| **criteria** |String|The winning criteria for the challenge (e.g., "lowest_wins")|
+| **startsAt** |String|The date and time when the challenge starts (if timed)|
+| **endsAt** |String|The date and time when the challenge ends (if timed)|
+| **hasEnded** |Bool|Has the challenge ended? (if timed)|
+| **hasStarted** |Bool|Has the challenge started? (if timed)|
+| **isPublished** |Bool|Is the challenge published?|
+| **isTimedChallenge** |Bool|Is the challenge timed?|
+| **shortDescription** |String|The short description of the challenge|
+| **longDescription** |String|The long description of the challenge|
+| **name** |String|The name of the challenge|
+| **players** |Real|The amount of players who have submitted scores for this challenge|
+
+
+<br><br>
+
+---
+
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+# <a name="Score">Score
+
+  The Score struct is returned by all the function that query score data from the server as shown on the list below,
+
+* [gxc_challenge_get_global_scores](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\gxc_challenge_get_global_scores.htm)
+* [gxc_challenge_get_user_scores](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Challengess\gxc_challenge_get_user_scores.htm)
+
+  The struct will contain the following variables:
+
+|Variable|Type|Value|
+|----|----|----|
+| **achievementDate** |String|The date and time when this score was submitted|
+| **countryCode** |String|The country code of the score submitter|
+| **player** |Struct.[Player](Profile#Player)|A struct containing the following information about the submitter:|
+| **score** |Real|The score value|
+| **scoreId** |Real|The ID of the submitted score|
 
 
 <br><br>

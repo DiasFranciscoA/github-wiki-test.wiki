@@ -2,11 +2,23 @@
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
-# <a name="General_Functions">General Functions
+# <a name="General">General
+
+## Overview
+
+  This module contains general GX.games functionality. These include general purpose functions and also structs that are reused across multiple modules.
+
+## Functions
 
   This asset contains the following general functions:
 
 * [gxc_get_query_param](#gxc_get_query_param)
+
+## Structs
+
+  This asset contains the following general structs:
+
+* [Pagination](#Pagination)
 
 
 <br><br>
@@ -40,9 +52,9 @@
 gxc_get_query_param(key);
 ```
 
-|Argument|Description|
-|----|----|
-|key|The parameter key to get the value of|
+|Argument|Type|Description|
+|----|----|----|
+|key|String|The parameter key to get the value of|
 
 <br>
 
@@ -88,6 +100,31 @@ if (sprite_exists(user_sprite))
   The &quot;Create event&quot; code above retrieves the username and avatar URL for the current user, then uses `sprite_add()` to download the avatar image through the given URL and stores its new ID in a variable. In the Draw event, it checks whether the user sprite exists (which will be `true` after it has been downloaded) and if it does, draws the sprite along with the username.
 
 > **NOTE** : Due to CORS, you will not be able to load the avatar image when the game is running locally. For it to work you are required to have uploaded your game to GXC and run it from there.
+
+
+<br><br>
+
+---
+
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+# <a name="Pagination">Pagination
+
+  The Pagination struct is returned by all the function that query data from the server as shown on the list below,
+
+* [gxc_challenge_get_challenges](Challenges#gxc_challenge_get_challenges)
+* [gxc_challenge_get_global_scores](Challenges#gxc_challenge_get_global_scores)
+* [gxc_challenge_get_user_scores](Challenges#gxc_challenge_get_user_scores)
+
+  This struct will contain the following variables:
+
+|Variable|Type|Value|
+|----|----|----|
+| **currPage** |integer|The page number that was loaded|
+| **numPerPage** |integer|The number of challenges that are being loaded per page|
+| **totalItems** |integer|The total number of challenges for the game|
+| **totalPages** |integer|The total number of pages that are available for the given page size|
 
 
 <br><br>
