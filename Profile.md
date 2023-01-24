@@ -32,7 +32,7 @@
 
 ## Overview
 
-  This function is used to retrieve information about the current user&#39;s profile. You can specify an optional callback method which is called when a response arrives from the server. As explained on the [Callbacks](#Callbacks_&amp;_Async_Events) page, if you don&#39;t specify this argument, an Async Social event will be triggered when a response is received.
+  This function is used to retrieve information about the current user&#39;s profile. You can specify an optional callback method which is called when a response arrives from the server. As explained on the [Callbacks](Callbacks) page, if you don&#39;t specify this argument, an Async Social event will be triggered when a response is received.
 
 > **NOTE** : The data retrieved using this function is more readily available in the URL parameters, which can be retrieved using `[gxc_get_query_param()](General#gxc_get_query_param)`. (Note that URL parameters only work when the game is being played on GXC and not locally.)
 
@@ -45,7 +45,7 @@
 |Key|Type|Value|
 |----|----|----|
 | **data** |Struct.[Player](#Player)|A struct containing information about the current user (see [Player](#Player))|
-| **errors** |Array<[Response Error Codes](#Response_Error_Codes)>|An array containing the errors that occurred for this request (see[Response Error Codes](#Response_Error_Codes) )|
+| **errors** |Array<[Response Error Codes](#Response_Error_Codes)>|An array containing the errors that occurred for this request (see [Response Error Codes](#Response_Error_Codes))|
 
 <br>
 
