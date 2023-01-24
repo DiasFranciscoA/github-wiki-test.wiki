@@ -8,11 +8,15 @@
 
   This module contains general GX.games functionality. These include general purpose functions and also structs that are reused across multiple modules.
 
+<br>
+
 ## Functions
 
   This asset contains the following general functions:
 
 * [gxc_get_query_param](#gxc_get_query_param)
+
+<br>
 
 ## Structs
 
