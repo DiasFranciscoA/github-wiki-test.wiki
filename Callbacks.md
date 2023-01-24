@@ -18,7 +18,7 @@ gxc_profile_get_info( function(_status, _result)
   The `_result` struct will contain the following variables:
 
 * **data** : This will be a struct containing all the data received as part of the response to your request. Note that it will be equal to `pointer_null` if the request resulted in one or more errors.
-* **errors** : This will be an array containing any errors that resulted in your request not being completed; for more information please see [Response Error Codes](#Response_Error_Codes).
+* **errors** : This will be an array containing any errors that resulted in your request not being completed; for more information please see [Response Error Codes](Error_Codes).
 * **success** : This will be `true` if your request was successful, and `false` if it failed.
 
 ## Async Social event
