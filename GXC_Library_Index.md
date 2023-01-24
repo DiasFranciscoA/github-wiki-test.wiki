@@ -19,10 +19,10 @@
 
   Please also read the following pages containing crucial information on the GXC library:
 
-* [Config Script](#Config_Script)
-* [Callbacks &amp; Async Events](#Callbacks_&amp;_Async_Events)
-* [Response Error Codes](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GXC_API\Error_Codes.htm#main_header)
-* [Library Errors](#Library_Errors)
+* [Config Script](Config_Script)
+* [Callbacks &amp; Async Events](Callbacks)
+* [Response Error Codes](Error_Codes)
+* [Library Errors](Library_Errors)
 
 
 <br><br>
