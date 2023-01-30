@@ -25,7 +25,7 @@
 
   Extra information regarding the data storage functions:
 
-* [Operations Table](DataStorage_Other#Operations_Table)
+* [Operations Table](#Operations_Table)
 
 
 <br><br>
@@ -476,7 +476,7 @@ GameJolt_DataStorage_Update(key, data, operation, [callback_success], [callback_
 |----|----|----|
 |key|string|The identifier key of the data|
 |data|real/string/struct|The data value used by the operation|
-|operation|string|The operation to be performed with the provided data (see [Operations Table](DataStorage_Other#Operations_Table))|
+|operation|string|The operation to be performed with the provided data (see [Operations Table](#Operations_Table))|
 |callback_success|method|The callback function executed if the request succeeds :eight_pointed_black_star: OPTIONAL|
 |callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
@@ -531,7 +531,7 @@ GameJolt_DataStorage_Update_Global(key, data, operation,  [callback_success], [c
 |----|----|----|
 |key|string|The identifier key of the data|
 |data|real/string/struct|The data value used by the operation|
-|operation|string|The operation to be performed with the provided data (see [Operations Table](DataStorage_Other#Operations_Table))|
+|operation|string|The operation to be performed with the provided data (see [Operations Table](#Operations_Table))|
 |callback_success|method|The callback function executed if the request succeeds :eight_pointed_black_star: OPTIONAL|
 |callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
@@ -560,6 +560,30 @@ GameJolt_DataStorage_Update("gameoverCount", 1, "add"
 )
 ```
   In the code sample above we perform an action to update a key (`"gameoverCount"`) from the **global data storage** using the `"add"` operation and passing a given amount `1`. We then provide two methods that will display the success of failure of the task.
+
+
+<br><br>
+
+---
+
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+# <a name="Operations_Table">Operations Table
+
+  This is a table of operations that the developer can perform on data stored inside the GameJolt cloud storage system. These operation are to be used with the functions:
+
+* [GameJolt_DataStorage_Update](#GameJolt_DataStorage_Update)
+* [GameJolt_DataStorage_Update_Global](#GameJolt_DataStorage_Update_Global)
+
+|Operation|Description|
+|----|----|
+|`"add"`|Adds the `value` to the current data store item (reals only).|
+|`"subtract"`|Subtracts the `value` from the current data store item (reals only).|
+|`"multiply"`|Multiplies the `value` by the current data store item (reals only).|
+|`"divide"`|Divides the current data store item by the `value` (reals only).|
+|`"append"`|Appends the `value` to the current data store item.|
+|`"prepend"`|Prepends the `value` to the current data store item.|
 
 
 <br><br>

@@ -19,7 +19,7 @@
 
   Extra details on structs that are returned as trophy fetching results:
 
-* [TrophyData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Trophies\Structs\TrophyData.htm)
+* [TrophyData](#TrophyData)
 
 
 <br><br>
@@ -31,7 +31,7 @@
 
 # <a name="GameJolt_Trophies_Fetch">GameJolt_Trophies_Fetch
 
-  This function fetches a trophy data (see [TrophyData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Trophies\Structs\TrophyData.htm)).
+  This function fetches a trophy data (see [TrophyData](#TrophyData)).
   This is an asynchronous function that will trigger either the `callback_success` method (if task is successful) or the `callback_failed` method (if task fails).
 
 <br>
@@ -45,7 +45,7 @@ GameJolt_Trophies_Fetch(trophy_id, [callback_success], [callback_failed])
 |Argument|Type|Description|
 |----|----|----|
 |trophy_id|real|The trophy identifier|
-|callback_success|method|The callback function executed if the request succeeds (a [TrophyData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Trophies\Structs\TrophyData.htm) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|method|The callback function executed if the request succeeds (a [TrophyData](#TrophyData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
 |callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
@@ -75,7 +75,7 @@ GameJolt_Trophies_Fetch(myTropyID,
     });
 
 ```
-  The code sample above will fetch a single trophy data (see [TrophyData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Trophies\Structs\TrophyData.htm)) and print it to the debugger if the task succeeds.
+  The code sample above will fetch a single trophy data (see [TrophyData](#TrophyData)) and print it to the debugger if the task succeeds.
 
 
 <br><br>
@@ -87,7 +87,7 @@ GameJolt_Trophies_Fetch(myTropyID,
 
 # <a name="GameJolt_Trophies_Fetch_All">GameJolt_Trophies_Fetch_All
 
-  This function fetches an array of trophy data (see [TrophyData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Trophies\Structs\TrophyData.htm)).
+  This function fetches an array of trophy data (see [TrophyData](#TrophyData)).
   This is an asynchronous function that will trigger either the `callback_success` method (if task is successful) or the `callback_failed` method (if task fails).
 
 <br>
@@ -101,7 +101,7 @@ GameJolt_Trophies_Fetch_All(achieved, [callback_success], [callback_failed])
 |Argument|Type|Description|
 |----|----|----|
 |achieved|boolean|Whether or not to fetch only achieved trophies|
-|callback_success|method|The callback function executed if the request succeeds (array of [TrophyData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Trophies\Structs\TrophyData.htm) structs is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|method|The callback function executed if the request succeeds (array of [TrophyData](#TrophyData) structs is passed as argument) :eight_pointed_black_star: OPTIONAL|
 |callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
@@ -133,7 +133,7 @@ GameJolt_Trophies_Fetch_All(true,
     });
 
 ```
-  The code sample above will fetch all achieved trophies (see [TrophyData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Trophies\Structs\TrophyData.htm)) and print it to the debugger if the task succeeds.
+  The code sample above will fetch all achieved trophies (see [TrophyData](#TrophyData)) and print it to the debugger if the task succeeds.
 
 
 <br><br>
@@ -224,6 +224,32 @@ if (completeGame == true)
     GameJolt_Trophies_Update(trophyID, function() { show_message_async("You reached the end of the game!"); });
 ```
   The code sample above checks if the user completed tjat game it updates the current trophy and prints a congratulations message.
+
+
+<br><br>
+
+---
+
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+# <a name="TrophyData">TrophyData
+
+  This struct is returned as an async result of the call to the following API function calls:
+
+* [GameJolt_Trophies_Fetch](#GameJolt_Trophies_Fetch)
+* [GameJolt_Trophies_Fetch_All](#GameJolt_Trophies_Fetch_All)
+
+  and it contains details that describe a trophy.
+
+|Property|Type|Description|
+|----|----|----|
+|id|real|The ID of the trophy.|
+|title|string|The title of the trophy on the site.|
+|description|string|The trophy description text.|
+|difficulty|string|Either `"Bronze"`, `"Silver"`, `"Gold"` or `"Platinum"`.|
+|image_url|string|The URL of the trophy's thumbnail image.|
+|achieved|boolean/ string|Date/time when the trophy was achieved by the user, or `false` they haven't achieved it yet.|
 
 
 <br><br>

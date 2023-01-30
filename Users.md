@@ -22,7 +22,7 @@
 
   Extra details on structs that are returned as user fetching results:
 
-* [UserData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Users\Structs\UserData.htm)
+* [UserData](#UserData)
 
 
 <br><br>
@@ -34,7 +34,7 @@
 
 # <a name="GameJolt_User_FetchMe">GameJolt_User_FetchMe
 
-  This function fetches the logged user data (see [UserData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Users\Structs\UserData.htm)).
+  This function fetches the logged user data (see [UserData](#UserData)).
   This is an asynchronous function that will trigger either the `callback_success` method (if task is successful) or the `callback_failed` method (if task fails).
 
 <br>
@@ -47,7 +47,7 @@ GameJolt_User_FetchMe([callback_success], [callback_failed])
 
 |Argument|Type|Description|
 |----|----|----|
-|callback_success|method|The callback function executed if the request succeeds (a [UserData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Users\Structs\UserData.htm) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|method|The callback function executed if the request succeeds (a [UserData](#UserData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
 |callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
@@ -87,7 +87,7 @@ GameJolt_User_FetchMe(
     });
 
 ```
-  The code above will fetch the current logged user data (see [UserData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Users\Structs\UserData.htm)) and after successfully retrieving it it starts loading the `avatar_url` of the user (using the function [sprite_add](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_add.htm)) if it fails it prints an asynchronous message with the error.
+  The code above will fetch the current logged user data (see [UserData](#UserData)) and after successfully retrieving it it starts loading the `avatar_url` of the user (using the function [sprite_add](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_add.htm)) if it fails it prints an asynchronous message with the error.
 
   <br>
 
@@ -101,7 +101,7 @@ GameJolt_User_FetchMe(
 
 # <a name="GameJolt_User_FetchWithUserID">GameJolt_User_FetchWithUserID
 
-  This function fetches the user data of a specific user id (see [UserData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Users\Structs\UserData.htm)).
+  This function fetches the user data of a specific user id (see [UserData](#UserData)).
   This is an asynchronous function that will trigger either the `callback_success` method (if task is successful) or the `callback_failed` method (if task fails).
 
 > **:information_source: TIP**
@@ -119,7 +119,7 @@ GameJolt_User_FetchWithUserID(user_id, [callback_success], [callback_failed])
 |Argument|Type|Description|
 |----|----|----|
 |user_id|string|The player's user id|
-|callback_success|method|The callback function executed if the request succeeds (a [UserData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Users\Structs\UserData.htm) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|method|The callback function executed if the request succeeds (a [UserData](#UserData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
 |callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
@@ -159,7 +159,7 @@ GameJolt_User_FetchWithUserID(32323,
     });
 
 ```
-  The code above will fetch the user data (see [UserData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Users\Structs\UserData.htm)) of a given user id (you can get the user ids of friends using the [GameJolt_Friends](Friends#GameJolt_Friends) function) and after successfully retrieving it it starts loading the `avatar_url` of the user (using the function [sprite_add](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_add.htm)) if it fails it prints an asynchronous message with the error.
+  The code above will fetch the user data (see [UserData](#UserData)) of a given user id (you can get the user ids of friends using the [GameJolt_Friends](Friends#GameJolt_Friends) function) and after successfully retrieving it it starts loading the `avatar_url` of the user (using the function [sprite_add](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_add.htm)) if it fails it prints an asynchronous message with the error.
 
 
 <br><br>
@@ -171,7 +171,7 @@ GameJolt_User_FetchWithUserID(32323,
 
 # <a name="GameJolt_User_FetchWithUserName">GameJolt_User_FetchWithUserName
 
-  This function fetches the user data of a specific username  (see [UserData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Users\Structs\UserData.htm)).
+  This function fetches the user data of a specific username  (see [UserData](#UserData)).
   This is an asynchronous function that will trigger either the `callback_success` method (if task is successful) or the `callback_failed` method (if task fails).
 
 <br>
@@ -185,7 +185,7 @@ GameJolt_User_FetchWithUserName(username, [callback_success], [callback_failed])
 |Argument|Type|Description|
 |----|----|----|
 |username|string|The player's username|
-|callback_success|method|The callback function executed if the request succeeds (a [UserData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Users\Structs\UserData.htm) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|method|The callback function executed if the request succeeds (a [UserData](#UserData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
 |callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
@@ -225,7 +225,7 @@ GameJolt_User_FetchWithUserID("gameMaster",
     });
 
 ```
-  The code above will fetch the user data (see [UserData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Users\Structs\UserData.htm)) of a given `username` and after successfully retrieving it it starts loading the `avatar_url` of the user (using the function [sprite_add](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_add.htm)) if it fails it prints an asynchronous message with the error.
+  The code above will fetch the user data (see [UserData](#UserData)) of a given `username` and after successfully retrieving it it starts loading the `avatar_url` of the user (using the function [sprite_add](https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_add.htm)) if it fails it prints an asynchronous message with the error.
 
 
 <br><br>
@@ -400,6 +400,39 @@ if (GameJolt_User_IsLogged())
     GameJolt_User_LogOut()
 ```
   The code sample above will check if the user is currently logged in (using the [GameJolt_User_IsLogged](#GameJolt_User_IsLogged) function) and if so it logs the user out.
+
+
+<br><br>
+
+---
+
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+# <a name="UserData">UserData
+
+  This struct is returned as an async result of the call to the following API function calls:
+
+* [GameJolt_User_FetchMe](#GameJolt_User_FetchMe)
+* [GameJolt_User_FetchWithUserID](#GameJolt_User_FetchWithUserID)
+* [GameJolt_User_FetchWithUserName](#GameJolt_User_FetchWithUserName)
+
+  and it contains details that describe a user.
+
+|Property|Type|Description|
+|----|----|----|
+|id|real|The ID of the user.|
+|type|string|The type of user. Can be `"User"`, `"Developer"`, `"Moderator"`, or `"Administrator"`.|
+|username|string|The user's username.|
+|avatar_url|string|The URL of the user's avatar.|
+|signed_up|string|How long ago the user signed up (example: `"1 year ago"`)|
+|signed_up_timestamp|real|The timestamp (in seconds) of when the user signed up.|
+|last_logged_in|string|How long ago the user was last logged in. Will be `"Online Now"` if the user is currently online. (example: `"2 minutes ago"`)|
+|last_logged_in_timestamp|real|The timestamp (in seconds) of when the user was last logged in.|
+|status|string|`"Active"` if the user is still a member of the site. `"Banned"` if they've been banned.|
+|developer_name|string|The user's display name.|
+|developer_website|string|The user's website (or empty string if not specified)|
+|developer_description|string|The user's profile markdown description.|
 
 
 <br><br>

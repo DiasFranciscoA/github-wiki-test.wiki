@@ -24,7 +24,7 @@
 
   Extra details on structs that are returned as score fetching results:
 
-* [ScoreData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Scores\Structs\ScoreData.htm)
+* [ScoreData](#ScoreData)
 
 
 <br><br>
@@ -154,7 +154,7 @@ GameJolt_Scores_Fetch(table_id, limit, [callback_success], [callback_failed])
 |----|----|----|
 |table_id|real|The ID of the score table to submit to.|
 |limit|real|The number of scores you'd like to return.|
-|callback_success|method|The callback function executed if the request succeeds (an array of [ScoreData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Scores\Structs\ScoreData.htm) structs is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|method|The callback function executed if the request succeeds (an array of [ScoreData](#ScoreData) structs is passed as argument) :eight_pointed_black_star: OPTIONAL|
 |callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
@@ -214,7 +214,7 @@ GameJolt_Scores_Fetch_BetterThan(table_id, better_than, limit, [callback_success
 |table_id|real|The ID of the score table to submit to.|
 |better_than|real|Fetch only scores better than this score sort value.|
 |limit|real|The number of scores you'd like to return.|
-|callback_success|method|The callback function executed if the request succeeds (an array of [ScoreData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Scores\Structs\ScoreData.htm) structs is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|method|The callback function executed if the request succeeds (an array of [ScoreData](#ScoreData) structs is passed as argument) :eight_pointed_black_star: OPTIONAL|
 |callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
@@ -272,7 +272,7 @@ GameJolt_Scores_Fetch_Guest(table_id, guest, [callback_success], [callback_faile
 |Argument|Type|Description|
 |----|----|----|
 |table_id|real|The ID of the score table|
-|callback_success|method|The callback function executed if the request succeeds (a [ScoreData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Scores\Structs\ScoreData.htm) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|method|The callback function executed if the request succeeds (a [ScoreData](#ScoreData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
 |callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
@@ -302,7 +302,7 @@ GameJolt_Scores_Fetch_Guest(668889, "guestName123", function(scoreData) {
 })
 
 ```
-  The code above will fetch a [ScoreData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Scores\Structs\ScoreData.htm) struct from the given `table_id` that is associated with the guest `"guestName123"` and on success collect all the data that is presented in the struct.
+  The code above will fetch a [ScoreData](#ScoreData) struct from the given `table_id` that is associated with the guest `"guestName123"` and on success collect all the data that is presented in the struct.
 
 
 <br><br>
@@ -328,7 +328,7 @@ GameJolt_Scores_Fetch_Me(table_id, [callback_success], [callback_failed])
 |Argument|Type|Description|
 |----|----|----|
 |table_id|real|The ID of the score table|
-|callback_success|method|The callback function executed if the request succeeds (a [ScoreData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Scores\Structs\ScoreData.htm) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|method|The callback function executed if the request succeeds (a [ScoreData](#ScoreData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
 |callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
@@ -358,7 +358,7 @@ GameJolt_Scores_Fetch_Guest(668889, function(scoreData) {
 })
 
 ```
-  The code above will fetch a [ScoreData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Scores\Structs\ScoreData.htm) struct from the given `table_id` that is associated with the currently logged user and on success collect all the data that is presented in the struct.
+  The code above will fetch a [ScoreData](#ScoreData) struct from the given `table_id` that is associated with the currently logged user and on success collect all the data that is presented in the struct.
 
 
 <br><br>
@@ -386,7 +386,7 @@ GameJolt_Scores_Fetch_WorseThan(table_id, worse_than, limit, [callback_success],
 |table_id|real|The ID of the score table to submit to.|
 |worse_than|real|Fetch only scores worse than this score sort value.|
 |limit|real|The number of scores you'd like to return.|
-|callback_success|method|The callback function executed if the request succeeds (an array of [ScoreData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Scores\Structs\ScoreData.htm) structs is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|method|The callback function executed if the request succeeds (an array of [ScoreData](#ScoreData) structs is passed as argument) :eight_pointed_black_star: OPTIONAL|
 |callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
@@ -518,6 +518,37 @@ GameJolt_Scores_Tables(function(array)
 )
 ```
   In the code sample above we perform a fetch action to retrieve all the score `table_id`s associated with this game. We then provide two methods: the success method will display the array of existing table ids and the failure method will show a message with the error information.
+
+
+<br><br>
+
+---
+
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+# <a name="ScoreData">ScoreData
+
+  This struct is returned as an async result of the call to the following API function calls:
+
+* [GameJolt_Scores_Fetch](#GameJolt_Scores_Fetch)
+* [GameJolt_Scores_Fetch_BetterThan](#GameJolt_Scores_Fetch_BetterThan)
+* [GameJolt_Scores_Fetch_Guest](#GameJolt_Scores_Fetch_Guest)
+* [GameJolt_Scores_Fetch_Me](#GameJolt_Scores_Fetch_Me)
+* [GameJolt_Scores_Fetch_WorseThan](#GameJolt_Scores_Fetch_WorseThan)
+
+  and it contains details that describe a score.
+
+|Property|Type|Description|
+|----|----|----|
+|score|string|The score string (example: `"234 Coins"`)|
+|sort|real|The score's numerical sort value.|
+|extra_data|string|Any extra data associated with the score (example: `"Level 2"`)|
+|user|string|If this is a user score, this is the display name for the user.|
+|user_id|real|If this is a user score, this is the user's ID.|
+|guest|string|If this is a guest score, this is the guest's submitted name.|
+|stored|string|Returns when the score was logged by the user (example: `"1 week ago"`)|
+|stored_timestamp|real|Returns the timestamp (in seconds) of when the score was logged by the user.|
 
 
 <br><br>

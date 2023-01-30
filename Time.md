@@ -16,7 +16,7 @@
 
   Extra details on structs that are returned as time fetching results:
 
-* [TimeData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Time\Structs\TimeData.htm)
+* [TimeData](#TimeData)
 
 
 <br><br>
@@ -41,7 +41,7 @@ GameJolt_Time([callback_success], [callback_failed])
 
 |Argument|Type|Description|
 |----|----|----|
-|callback_success|method|The callback function executed if the request succeeds (a [TimeData](E:\Source\YoYoExtensionDocumentation\YoYoExtensionDocumentation_RoboHelp\contents\GameJolt\API\Functions\Time\Structs\TimeData.htm) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|method|The callback function executed if the request succeeds (a [TimeData](#TimeData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
 |callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
@@ -76,6 +76,33 @@ GameJolt_Time(function(timeData)
 
 ```
   The code sample above queries the time for the Game Jolt server and if it is too late show a sleeping message.
+
+
+<br><br>
+
+---
+
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+# <a name="TimeData">TimeData
+
+  This struct is returned as an async result of the call to the following API function calls:
+
+* [GameJolt_Time](#GameJolt_Time)
+
+  and it contains details that describe the current time.
+
+|Property|Type|Description|
+|----|----|----|
+|timestamp|real|The UNIX time stamp (in seconds) representing the server's time.|
+|timezone|string|The timezone of the server (example: `"America/New_York"`)|
+|year|real|The current year.|
+|month|real|The current month.|
+|day|real|The day of the month.|
+|hour|real|The hour of the day.|
+|minute|real|The minute of the hour.|
+|second|real|The seconds of the minute.|
 
 
 <br><br>
