@@ -13,8 +13,8 @@
 
   Follow these guides to get yourself going on everything you need for your new game.
 
-* [GameJolt Setup](#GameJolt_Setup)
-* [Project Setup](#Project_Setup)
+* [GameJolt Setup](GameJolt_Setup)
+* [Project Setup](Project_Setup)
 
 ## Modules
 
