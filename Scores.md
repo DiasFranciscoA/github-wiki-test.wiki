@@ -53,8 +53,8 @@ GameJolt_Scores_Add(table_id, score, sort, extra_data, [callback_success], [call
 |score|string|This is a string value associated with the score.|
 |sort|real|This is a numerical sorting value associated with the score. All sorting will be based on this number.|
 |extra_data|string|If there's any extra data you would like to store as a string, you can use this variable.|
-|callback_success|method|The callback function executed when the request succeeds :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed when the request succeeds :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -105,8 +105,8 @@ GameJolt_Scores_Add_Guest(guest, table_id, score, sort, extra_data, [callback_su
 |score|string|This is a string value associated with the score.|
 |sort|real|This is a numerical sorting value associated with the score. All sorting will be based on this number.|
 |extra_data|string|If there's any extra data you would like to store as a string, you can use this variable.|
-|callback_success|method|The callback function executed when the request succeeds :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed when the request succeeds :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -154,8 +154,8 @@ GameJolt_Scores_Fetch(table_id, limit, [callback_success], [callback_failed])
 |----|----|----|
 |table_id|real|The ID of the score table to submit to.|
 |limit|real|The number of scores you'd like to return.|
-|callback_success|method|The callback function executed if the request succeeds (an array of [ScoreData](#ScoreData) structs is passed as argument) :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds (an array of [ScoreData](#ScoreData) structs is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -214,8 +214,8 @@ GameJolt_Scores_Fetch_BetterThan(table_id, better_than, limit, [callback_success
 |table_id|real|The ID of the score table to submit to.|
 |better_than|real|Fetch only scores better than this score sort value.|
 |limit|real|The number of scores you'd like to return.|
-|callback_success|method|The callback function executed if the request succeeds (an array of [ScoreData](#ScoreData) structs is passed as argument) :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds (an array of [ScoreData](#ScoreData) structs is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -272,8 +272,8 @@ GameJolt_Scores_Fetch_Guest(table_id, guest, [callback_success], [callback_faile
 |Argument|Type|Description|
 |----|----|----|
 |table_id|real|The ID of the score table|
-|callback_success|method|The callback function executed if the request succeeds (a [ScoreData](#ScoreData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds (a [ScoreData](#ScoreData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -328,8 +328,8 @@ GameJolt_Scores_Fetch_Me(table_id, [callback_success], [callback_failed])
 |Argument|Type|Description|
 |----|----|----|
 |table_id|real|The ID of the score table|
-|callback_success|method|The callback function executed if the request succeeds (a [ScoreData](#ScoreData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds (a [ScoreData](#ScoreData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -386,8 +386,8 @@ GameJolt_Scores_Fetch_WorseThan(table_id, worse_than, limit, [callback_success],
 |table_id|real|The ID of the score table to submit to.|
 |worse_than|real|Fetch only scores worse than this score sort value.|
 |limit|real|The number of scores you'd like to return.|
-|callback_success|method|The callback function executed if the request succeeds (an array of [ScoreData](#ScoreData) structs is passed as argument) :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds (an array of [ScoreData](#ScoreData) structs is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -445,8 +445,8 @@ GameJolt_Scores_Rank(table_id, sort, [callback_success], [callback_failed])
 |----|----|----|
 |table_id|real|The ID of the score table to submit to.|
 |sort|real|This is a numerical sorting value associated with the score. All sorting will be based on this number.|
-|callback_success|method|The callback function executed if the request succeeds (a rank value is passed as argument) :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds (a rank value is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -491,8 +491,8 @@ GameJolt_Scores_Tables([callback_success], [callback_failed])
 
 |Argument|Type|Description|
 |----|----|----|
-|callback_success|method|The callback function executed if the request succeeds (array of `table_id` is passed as argument) :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds (array of `table_id` is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 

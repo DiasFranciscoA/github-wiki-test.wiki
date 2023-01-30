@@ -41,8 +41,8 @@ GameJolt_Time([callback_success], [callback_failed])
 
 |Argument|Type|Description|
 |----|----|----|
-|callback_success|method|The callback function executed if the request succeeds (a [TimeData](#TimeData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds (a [TimeData](#TimeData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 

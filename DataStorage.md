@@ -51,8 +51,8 @@ GameJolt_DataStorage_Fetch(key, [callback_success], [callback_failed])
 |Argument|Type|Description|
 |----|----|----|
 |key|string|The identifier key of the data|
-|callback_success|method|The callback function executed if the request succeeds (value is passed as argument) :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds (value is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -103,8 +103,8 @@ GameJolt_DataStorage_Fetch_Global(key, [callback_success], [callback_failed])
 |Argument|Type|Description|
 |----|----|----|
 |key|string|The identifier key of the data|
-|callback_success|method|The callback function executed if the request succeeds (value is passed as argument) :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds (value is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -155,8 +155,8 @@ GameJolt_DataStorage_GetKeys(pattern, [callback_success], [callback_failed])
 |Argument|Type|Description|
 |----|----|----|
 |pattern|string|The pattern to apply when querying existing keys|
-|callback_success|method|The callback function executed if the request succeeds (arrays of strings is passed as argument) :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds (arrays of strings is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -208,8 +208,8 @@ GameJolt_DataStorage_GetKeys_Global(pattern, [callback_success], [callback_faile
 |Argument|Type|Description|
 |----|----|----|
 |pattern|string|The pattern to apply when querying existing keys|
-|callback_success|method|The callback function executed if the request succeeds (arrays of strings is passed as argument) :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds (arrays of strings is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -261,8 +261,8 @@ GameJolt_DataStorage_Remove(key, [callback_success], [callback_failed])
 |Argument|Type|Description|
 |----|----|----|
 |key|string|The identifier key of the data|
-|callback_success|method|The callback function executed if the request succeeds :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -314,8 +314,8 @@ GameJolt_DataStorage_Remove_Global(key, [callback_success], [callback_failed])
 |Argument|Type|Description|
 |----|----|----|
 |key|string|The identifier key of the data|
-|callback_success|method|The callback function executed if the request succeeds :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -368,8 +368,8 @@ GameJolt_DataStorage_Set(key, data, [callback_success], [callback_failed])
 |----|----|----|
 |key|string|The identifier key of the data|
 |data|real/string/struct|The data value to associate with the provided key|
-|callback_success|method|The callback function executed if the request succeeds :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -422,8 +422,8 @@ GameJolt_DataStorage_Set_Global(key, data, [callback_success], [callback_failed]
 |----|----|----|
 |key|string|The identifier key of the data|
 |data|real/string/struct|The data value to associate with the provided key|
-|callback_success|method|The callback function executed if the request succeeds :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -477,8 +477,8 @@ GameJolt_DataStorage_Update(key, data, operation, [callback_success], [callback_
 |key|string|The identifier key of the data|
 |data|real/string/struct|The data value used by the operation|
 |operation|string|The operation to be performed with the provided data (see [Operations Table](#Operations_Table))|
-|callback_success|method|The callback function executed if the request succeeds :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -532,8 +532,8 @@ GameJolt_DataStorage_Update_Global(key, data, operation,  [callback_success], [c
 |key|string|The identifier key of the data|
 |data|real/string/struct|The data value used by the operation|
 |operation|string|The operation to be performed with the provided data (see [Operations Table](#Operations_Table))|
-|callback_success|method|The callback function executed if the request succeeds :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 

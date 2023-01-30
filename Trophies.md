@@ -45,8 +45,8 @@ GameJolt_Trophies_Fetch(trophy_id, [callback_success], [callback_failed])
 |Argument|Type|Description|
 |----|----|----|
 |trophy_id|real|The trophy identifier|
-|callback_success|method|The callback function executed if the request succeeds (a [TrophyData](#TrophyData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds (a [TrophyData](#TrophyData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -101,8 +101,8 @@ GameJolt_Trophies_Fetch_All(achieved, [callback_success], [callback_failed])
 |Argument|Type|Description|
 |----|----|----|
 |achieved|boolean|Whether or not to fetch only achieved trophies|
-|callback_success|method|The callback function executed if the request succeeds (array of [TrophyData](#TrophyData) structs is passed as argument) :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds (array of [TrophyData](#TrophyData) structs is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -159,8 +159,8 @@ GameJolt_Trophies_Remove(trophy_id, [callback_success], [callback_failed])
 |Argument|Type|Description|
 |----|----|----|
 |trophy_id|string|The trophy identifier|
-|callback_success|method|The callback function executed when the request succeeds :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed when the request succeeds :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -204,8 +204,8 @@ GameJolt_Trophies_Update(trophy_id, [callback_success], [callback_failed])
 |gument|Type|Description|
 |----|----|----|
 |trophy_id|string|The trophy identifier|
-|callback_success|method|The callback function executed when the request succeeds :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed when the request succeeds :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 

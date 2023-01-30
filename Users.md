@@ -47,8 +47,8 @@ GameJolt_User_FetchMe([callback_success], [callback_failed])
 
 |Argument|Type|Description|
 |----|----|----|
-|callback_success|method|The callback function executed if the request succeeds (a [UserData](#UserData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds (a [UserData](#UserData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -119,8 +119,8 @@ GameJolt_User_FetchWithUserID(user_id, [callback_success], [callback_failed])
 |Argument|Type|Description|
 |----|----|----|
 |user_id|string|The player's user id|
-|callback_success|method|The callback function executed if the request succeeds (a [UserData](#UserData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds (a [UserData](#UserData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -185,8 +185,8 @@ GameJolt_User_FetchWithUserName(username, [callback_success], [callback_failed])
 |Argument|Type|Description|
 |----|----|----|
 |username|string|The player's username|
-|callback_success|method|The callback function executed if the request succeeds (a [UserData](#UserData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed if the request succeeds (a [UserData](#UserData) struct is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
@@ -297,8 +297,8 @@ GameJolt_User_LogIn(user_name, game_token, [callback_success], [callback_failed]
 |----|----|----|
 |user_name|string|The user's username.|
 |game_token|string|The user's token.|
-|callback_success|method|The callback function executed when the request succeeds :eight_pointed_black_star: OPTIONAL|
-|callback_failed|method|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
+|callback_success|function|The callback function executed when the request succeeds :eight_pointed_black_star: OPTIONAL|
+|callback_failed|function|The callback function executed if the request fails (error message is passed as argument) :eight_pointed_black_star: OPTIONAL|
 
 <br>
 
