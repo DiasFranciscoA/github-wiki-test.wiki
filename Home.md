@@ -4,6 +4,7 @@
 
 # <a name="GameJolt_Extension">GameJolt Extension
 
+  <img class="center" width="1041" src="images/GameJolt_Logo.png">
   ![GameJolt Logo](images/GameJolt_Logo.png)
 
   By implementing the Game Jolt Game API you can add trophies, leaderboards, cloud data storage, and sessions to your games to get players coming back for more!
